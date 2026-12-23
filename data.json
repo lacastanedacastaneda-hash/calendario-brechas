@@ -1,5 +1,47 @@
 [
  {
+  "fecha": "2026-12-23",
+  "nombre": "Universidad Camilo José Cela",
+  "riesgo": "A",
+  "datos": "DNI, expediente y claves",
+  "url": "https://brechas.es/brecha/ucjc-2026-12-23/"
+ },
+ {
+  "fecha": "2026-12-23",
+  "nombre": "Universidad Carlos III de Madrid",
+  "riesgo": "M",
+  "datos": "Acceso a datos sin confirmar",
+  "url": "https://brechas.es/brecha/uc3m-2026-12-23/"
+ },
+ {
+  "fecha": "2026-12-23",
+  "nombre": "Heymondo",
+  "riesgo": "A",
+  "datos": "DNI o pasaporte y correo",
+  "url": "https://brechas.es/brecha/heymondo-2026-12-23/"
+ },
+ {
+  "fecha": "2026-12-23",
+  "nombre": "Endesa",
+  "riesgo": "A",
+  "datos": "DNI y contacto",
+  "url": "https://brechas.es/brecha/endesa-2026-12-23/"
+ },
+ {
+  "fecha": "2026-12-23",
+  "nombre": "Emma",
+  "riesgo": "M",
+  "datos": "Contacto y pedidos",
+  "url": "https://brechas.es/brecha/emma-2026-12-23/"
+ },
+ {
+  "fecha": "2026-12-23",
+  "nombre": "Druni",
+  "riesgo": "A",
+  "datos": "DNI, dirección y contacto",
+  "url": "https://brechas.es/brecha/druni-2026-12-23/"
+ },
+ {
   "fecha": "2026-12-22",
   "nombre": "wecity",
   "riesgo": "A",
@@ -72,7 +114,7 @@
  {
   "fecha": "2026-12-22",
   "nombre": "Cajamar",
-  "riesgo": "M",
+  "riesgo": "A",
   "datos": "Datos personales sin detallar",
   "url": "https://brechas.es/brecha/cajamar-2026-12-22/"
  },
