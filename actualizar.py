@@ -5,9 +5,10 @@ API = "https://brechas.es/mcp"
 RIESGO = {"very_high": "MA", "high": "A", "medium": "M", "low": "B"}
 
 def pagina(desde, offset):
+    filtro = {"dateFrom": desde} if desde else {}
     cuerpo = {"jsonrpc": "2.0", "id": 1, "method": "tools/call", "params": {
         "name": "search_breaches",
-        "arguments": {"dateFrom": desde, "limit": 20, "offset": offset}}}
+        "arguments": {**filtro, "limit": 20, "offset": offset}}}
     req = urllib.request.Request(API, json.dumps(cuerpo).encode(), {
         "Content-Type": "application/json", "Accept": "application/json, text/event-stream",
         "User-Agent": "calendario-brechas (GitHub Actions)"})
@@ -19,7 +20,9 @@ def pagina(desde, offset):
 
 def main():
     actual = {b["url"]: b for b in json.load(open("data.json", encoding="utf-8"))}
-    desde = max("2026-12-01", (dt.date.today() - dt.timedelta(days=45)).isoformat())
+    # Sin historial anterior a diciembre de 2026 se descarga el registro completo.
+    completo = not any(b["fecha"] < "2026-12-01" for b in actual.values())
+    desde = None if completo else (dt.date.today() - dt.timedelta(days=45)).isoformat()
     offset, vistas = 0, 0
     while offset is not None:
         res = pagina(desde, offset)

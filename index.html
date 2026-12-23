@@ -2,19 +2,20 @@
 <style>:root{--b:#f6f3ee;--c:#fff;--t:#1d2430;--m:#667085;--d:#8f1d2c;--g:#1f5c43}@media(prefers-color-scheme:dark){:root{--b:#10151d;--c:#1b2330;--t:#eef1f5;--m:#a0abbb}}
 body{margin:0;background:var(--b);color:var(--t);font:15px/1.4 system-ui,sans-serif}main{max-width:640px;margin:auto;padding:16px}h1{font-size:22px;margin:4px 0}p{color:var(--m);margin:4px 0 14px}
 #g{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}button{aspect-ratio:1;border:0;border-radius:10px;background:var(--d);color:#fff;font:700 24px Georgia,serif;cursor:pointer}button:nth-child(even){background:var(--g)}button small{display:block;font:12px system-ui}button.o{background:var(--c);color:var(--t)}button.s{outline:3px solid #d9a520}button:disabled{opacity:.4;cursor:default}
-article{background:var(--c);border-radius:10px;padding:10px 12px;margin-top:8px}article a{color:inherit;font-weight:700}article div{color:var(--m)}em{float:right;font-style:normal;font-size:12px;padding:1px 8px;border-radius:9px;color:#fff}.MA{background:#b42318}.A{background:#c4570c}.M{background:#8a6d00}.B{background:#2e7d4f}h2{font-size:18px;margin:20px 0 0}nav{display:flex;gap:8px;align-items:center;justify-content:space-between;margin-bottom:10px}nav button{aspect-ratio:auto;padding:4px 14px;font-size:18px}h1 img{width:34px;vertical-align:middle}</style></head><body><main><h1><img src="icon.svg" alt=""> Calendario de brechas</h1><p id="p">Cargando…</p><nav><button id="a">‹</button><strong id="m"></strong><button id="s">›</button></nav><div id="g"></div><div id="v" aria-live="polite"></div></main>
+article{background:var(--c);border-radius:10px;padding:10px 12px;margin-top:8px}article a{color:inherit;font-weight:700}article div{color:var(--m)}em{float:right;font-style:normal;font-size:12px;padding:1px 8px;border-radius:9px;color:#fff}.MA{background:#b42318}.A{background:#c4570c}.M{background:#8a6d00}.B{background:#2e7d4f}h2{font-size:18px;margin:20px 0 0}nav{display:flex;gap:8px;align-items:center;justify-content:space-between;margin-bottom:10px}nav button{aspect-ratio:auto;padding:4px 14px;font-size:18px}h1 img{width:34px;vertical-align:middle}select{font:700 16px system-ui;background:var(--c);color:var(--t);border:0;border-radius:8px;padding:6px 10px}body:not(.navidad) button{background:#1e4e8c}body:not(.navidad) button:nth-child(even){background:#4b3f8f}body:not(.navidad) button.o{background:var(--c)}</style></head><body><main><h1><img src="icon.svg" alt=""> Calendario de brechas</h1><p id="p">Cargando…</p><nav><button id="a">‹</button><select id="m" aria-label="Mes"></select><button id="s">›</button></nav><div id="g"></div><div id="v" aria-live="polite"></div></main>
 <script>const N={MA:"Muy alto",A:"Alto",M:"Medio",B:"Bajo"},O=["MA","A","M","B"];
 const E=t=>String(t).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const hoy=new Intl.DateTimeFormat("sv-SE",{timeZone:"Europe/Madrid"}).format(new Date());
-let D=[],mes;
-function pinta(){g.innerHTML=v.innerHTML="";const[y,n]=mes.split("-").map(Number);
-m.textContent=new Date(y,n-1,1).toLocaleDateString("es-ES",{month:"long",year:"numeric"});
-a.disabled=mes<="2026-12";s.disabled=mes>=hoy.slice(0,7);
+let D=[],mes,ini;
+function pinta(){g.innerHTML=v.innerHTML="";const[y,n]=mes.split("-").map(Number),nav=mes.endsWith("-12"),ico=nav?"icon.svg":"icon-mes.svg";
+document.body.classList.toggle("navidad",nav);document.querySelector("h1 img").src=ico;
+m.value=mes;a.disabled=mes<=ini;s.disabled=mes>=hoy.slice(0,7);
 for(let d=1;d<=new Date(y,n,0).getDate();d++){const f=mes+"-"+String(d).padStart(2,"0"),l=D.filter(x=>x.fecha==f),b=document.createElement("button");
-b.innerHTML=d+'<small><img src="icon.svg" alt="" width="34" height="34"></small>';b.disabled=f>hoy;
+b.innerHTML=d+'<small><img src="'+ico+'" alt="" width="34" height="34"></small>';b.disabled=f>hoy;
 b.onclick=()=>{document.querySelectorAll(".s").forEach(e=>e.classList.remove("s"));b.classList.add("o","s");b.querySelector("small").textContent=l.length+(l.length==1?" brecha":" brechas");
 v.innerHTML="<h2>Día "+d+" · "+l.length+"</h2>"+(l.length?l.sort((p,q)=>O.indexOf(p.riesgo)-O.indexOf(q.riesgo)).map(x=>`<article><em class="${E(x.riesgo)}">${N[x.riesgo]}</em><a href="${x.url.startsWith("https://brechas.es/")?E(x.url):"#"}" target="_blank" rel="noopener">${E(x.nombre)}</a><div>${E(x.datos)}</div></article>`).join(""):"<article>Ninguna brecha registrada este día.</article>");v.scrollIntoView({behavior:"smooth",block:"nearest"})};g.append(b)}}
 function mueve(k){const[y,n]=mes.split("-").map(Number),t=new Date(Date.UTC(y,n-1+k,1));mes=t.toISOString().slice(0,7);pinta()}
-a.onclick=()=>mueve(-1);s.onclick=()=>mueve(1);
-fetch("data.json",{cache:"no-store"}).then(r=>r.json()).then(j=>{D=j;mes=hoy.slice(0,7);
+m.onchange=()=>{mes=m.value;pinta()};a.onclick=()=>mueve(-1);s.onclick=()=>mueve(1);
+fetch("data.json",{cache:"no-store"}).then(r=>r.json()).then(j=>{D=j;mes=hoy.slice(0,7);ini=D.reduce((x,b)=>b.fecha<x?b.fecha:x,hoy).slice(0,7);
+for(let t=mes;t>=ini;){const[y,n]=t.split("-").map(Number);m.add(new Option(new Date(y,n-1,1).toLocaleDateString("es-ES",{month:"long",year:"numeric"}),t));t=new Date(Date.UTC(y,n-2,1)).toISOString().slice(0,7)}
 const u=D.reduce((x,b)=>b.fecha>x?b.fecha:x,"");p.innerHTML='Toca un día para abrirlo. Fuente: <a href="https://brechas.es/" style="color:inherit">brechas.es</a> (registro no oficial; el riesgo es su estimación). Última brecha: '+E(u.split("-").reverse().join("/"))+".";pinta()}).catch(()=>p.textContent="No se han podido cargar los datos.");</script></body></html>
