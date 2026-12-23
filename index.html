@@ -11,7 +11,7 @@ function pinta(){g.innerHTML=v.innerHTML="";const[y,n]=mes.split("-").map(Number
 m.textContent=new Date(y,n-1,1).toLocaleDateString("es-ES",{month:"long",year:"numeric"});
 a.disabled=mes<="2026-12";s.disabled=mes>=hoy.slice(0,7);
 for(let d=1;d<=new Date(y,n,0).getDate();d++){const f=mes+"-"+String(d).padStart(2,"0"),l=D.filter(x=>x.fecha==f),b=document.createElement("button");
-b.innerHTML=d+"<small>"+(f>hoy?"🔒":"🎁")+"</small>";b.disabled=f>hoy;
+b.innerHTML=d+'<small><img src="icon.svg" alt="" width="34" height="34"></small>';b.disabled=f>hoy;
 b.onclick=()=>{document.querySelectorAll(".s").forEach(e=>e.classList.remove("s"));b.classList.add("o","s");b.querySelector("small").textContent=l.length+(l.length==1?" brecha":" brechas");
 v.innerHTML="<h2>Día "+d+" · "+l.length+"</h2>"+(l.length?l.sort((p,q)=>O.indexOf(p.riesgo)-O.indexOf(q.riesgo)).map(x=>`<article><em class="${E(x.riesgo)}">${N[x.riesgo]}</em><a href="${x.url.startsWith("https://brechas.es/")?E(x.url):"#"}" target="_blank" rel="noopener">${E(x.nombre)}</a><div>${E(x.datos)}</div></article>`).join(""):"<article>Ninguna brecha registrada este día.</article>");v.scrollIntoView({behavior:"smooth",block:"nearest"})};g.append(b)}}
 function mueve(k){const[y,n]=mes.split("-").map(Number),t=new Date(Date.UTC(y,n-1+k,1));mes=t.toISOString().slice(0,7);pinta()}
