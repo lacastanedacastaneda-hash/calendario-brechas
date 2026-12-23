@@ -1,6 +1,55 @@
 [
  {
   "fecha": "2026-12-22",
+  "nombre": "wecity",
+  "riesgo": "A",
+  "datos": "Posible DNI y cuenta bancaria",
+  "url": "https://brechas.es/brecha/wecity-2026-12-22/"
+ },
+ {
+  "fecha": "2026-12-22",
+  "nombre": "Universitat Politècnica de València",
+  "riesgo": "A",
+  "datos": "Posibles contraseñas de acceso",
+  "url": "https://brechas.es/brecha/upv-2026-12-22/"
+ },
+ {
+  "fecha": "2026-12-22",
+  "nombre": "Procomobel",
+  "riesgo": "A",
+  "datos": "Contacto, pedidos y contraseñas",
+  "url": "https://brechas.es/brecha/procomobel-2026-12-22/"
+ },
+ {
+  "fecha": "2026-12-22",
+  "nombre": "Occident",
+  "riesgo": "M",
+  "datos": "Nombre y tipo de póliza",
+  "url": "https://brechas.es/brecha/occident-2026-12-22/"
+ },
+ {
+  "fecha": "2026-12-22",
+  "nombre": "NACEX",
+  "riesgo": "A",
+  "datos": "DNI, dirección y contacto",
+  "url": "https://brechas.es/brecha/nacex-2026-12-22/"
+ },
+ {
+  "fecha": "2026-12-22",
+  "nombre": "Muziker",
+  "riesgo": "A",
+  "datos": "Contacto, pedidos y posible IBAN",
+  "url": "https://brechas.es/brecha/muziker-2026-12-22/"
+ },
+ {
+  "fecha": "2026-12-22",
+  "nombre": "Muchocamping",
+  "riesgo": "A",
+  "datos": "NIF, dirección y compras",
+  "url": "https://brechas.es/brecha/muchocamping-2026-12-22/"
+ },
+ {
+  "fecha": "2026-12-22",
   "nombre": "Mapfre",
   "riesgo": "A",
   "datos": "DNI y pólizas",
@@ -15,38 +64,17 @@
  },
  {
   "fecha": "2026-12-22",
-  "nombre": "AEOL Service",
+  "nombre": "GOfit",
   "riesgo": "A",
-  "datos": "DNI de alumnos y profesores",
-  "url": "https://brechas.es/brecha/aeol-2026-12-22/"
+  "datos": "DNI, domicilio y contacto",
+  "url": "https://brechas.es/brecha/gofit-2026-12-22/"
  },
  {
   "fecha": "2026-12-22",
-  "nombre": "Muchocamping",
-  "riesgo": "A",
-  "datos": "NIF, dirección y compras",
-  "url": "https://brechas.es/brecha/muchocamping-2026-12-22/"
- },
- {
-  "fecha": "2026-12-22",
-  "nombre": "Muziker",
-  "riesgo": "A",
-  "datos": "Contacto, pedidos y posible IBAN",
-  "url": "https://brechas.es/brecha/muziker-2026-12-22/"
- },
- {
-  "fecha": "2026-12-22",
-  "nombre": "Occident",
+  "nombre": "Cajamar",
   "riesgo": "M",
-  "datos": "Nombre y tipo de póliza",
-  "url": "https://brechas.es/brecha/occident-2026-12-22/"
- },
- {
-  "fecha": "2026-12-22",
-  "nombre": "wecity",
-  "riesgo": "A",
-  "datos": "Posible DNI y cuenta bancaria",
-  "url": "https://brechas.es/brecha/wecity-2026-12-22/"
+  "datos": "Datos personales sin detallar",
+  "url": "https://brechas.es/brecha/cajamar-2026-12-22/"
  },
  {
   "fecha": "2026-12-22",
@@ -57,45 +85,24 @@
  },
  {
   "fecha": "2026-12-22",
-  "nombre": "Procomobel",
-  "riesgo": "A",
-  "datos": "Contacto, pedidos y contraseñas",
-  "url": "https://brechas.es/brecha/procomobel-2026-12-22/"
- },
- {
-  "fecha": "2026-12-22",
   "nombre": "Alpinestars",
   "riesgo": "M",
   "datos": "Contacto y compras",
   "url": "https://brechas.es/brecha/alpinestars-2026-12-22/"
  },
  {
-  "fecha": "2026-12-21",
-  "nombre": "Five Guys",
-  "riesgo": "MA",
-  "datos": "Nóminas, bajas y DNI de empleados",
-  "url": "https://brechas.es/brecha/fiveguys-2026-12-21/"
- },
- {
-  "fecha": "2026-12-21",
-  "nombre": "Consorcio de Aguas de Fuerteventura",
+  "fecha": "2026-12-22",
+  "nombre": "AEOL Service",
   "riesgo": "A",
-  "datos": "Un documento y cuenta bancaria",
-  "url": "https://brechas.es/brecha/caaf-2026-12-21/"
+  "datos": "DNI de alumnos y profesores",
+  "url": "https://brechas.es/brecha/aeol-2026-12-22/"
  },
  {
   "fecha": "2026-12-21",
-  "nombre": "Diputación de Badajoz",
+  "nombre": "Yepoda",
   "riesgo": "M",
-  "datos": "Datos sin confirmar",
-  "url": "https://brechas.es/brecha/diputacionbadajoz-2026-12-21/"
- },
- {
-  "fecha": "2026-12-21",
-  "nombre": "Kutxabank",
-  "riesgo": "M",
-  "datos": "Datos de formulario de contacto",
-  "url": "https://brechas.es/brecha/kutxabank-2026-12-21/"
+  "datos": "Contacto y pedidos",
+  "url": "https://brechas.es/brecha/yepoda-2026-12-21/"
  },
  {
   "fecha": "2026-12-21",
@@ -113,17 +120,24 @@
  },
  {
   "fecha": "2026-12-21",
-  "nombre": "Yepoda",
+  "nombre": "Kutxabank",
   "riesgo": "M",
-  "datos": "Contacto y pedidos",
-  "url": "https://brechas.es/brecha/yepoda-2026-12-21/"
+  "datos": "Datos de formulario de contacto",
+  "url": "https://brechas.es/brecha/kutxabank-2026-12-21/"
  },
  {
   "fecha": "2026-12-21",
-  "nombre": "Brico Dépôt",
+  "nombre": "Five Guys",
+  "riesgo": "MA",
+  "datos": "Nóminas, bajas y DNI de empleados",
+  "url": "https://brechas.es/brecha/fiveguys-2026-12-21/"
+ },
+ {
+  "fecha": "2026-12-21",
+  "nombre": "Diputación de Badajoz",
   "riesgo": "M",
-  "datos": "Email y pedidos",
-  "url": "https://brechas.es/brecha/bricodepot-2026-12-21/"
+  "datos": "Datos sin confirmar",
+  "url": "https://brechas.es/brecha/diputacionbadajoz-2026-12-21/"
  },
  {
   "fecha": "2026-12-21",
@@ -133,25 +147,18 @@
   "url": "https://brechas.es/brecha/dgt-2026-12-21/"
  },
  {
-  "fecha": "2026-12-19",
-  "nombre": "Ayuntamiento de Murcia",
-  "riesgo": "M",
-  "datos": "Datos sin confirmar",
-  "url": "https://brechas.es/brecha/ayuntamientomurcia-2026-12-19/"
+  "fecha": "2026-12-21",
+  "nombre": "Consorcio de Aguas de Fuerteventura",
+  "riesgo": "A",
+  "datos": "Un documento y cuenta bancaria",
+  "url": "https://brechas.es/brecha/caaf-2026-12-21/"
  },
  {
-  "fecha": "2026-12-19",
-  "nombre": "Patagonia",
-  "riesgo": "M",
-  "datos": "Contacto, país y pedidos",
-  "url": "https://brechas.es/brecha/patagonia-2026-12-19/"
- },
- {
-  "fecha": "2026-12-19",
-  "nombre": "That's English!",
-  "riesgo": "B",
-  "datos": "Email",
-  "url": "https://brechas.es/brecha/thatsenglish-2026-12-19/"
+  "fecha": "2026-12-21",
+  "nombre": "Brico Dépôt",
+  "riesgo": "A",
+  "datos": "Email y pedidos",
+  "url": "https://brechas.es/brecha/bricodepot-2026-12-21/"
  },
  {
   "fecha": "2026-12-19",
@@ -162,10 +169,10 @@
  },
  {
   "fecha": "2026-12-19",
-  "nombre": "Ayuntamiento de El Ejido",
-  "riesgo": "A",
-  "datos": "DNI y datos laborales",
-  "url": "https://brechas.es/brecha/elejido-2026-12-19/"
+  "nombre": "That’s English!",
+  "riesgo": "B",
+  "datos": "Email",
+  "url": "https://brechas.es/brecha/thatsenglish-2026-12-19/"
  },
  {
   "fecha": "2026-12-19",
@@ -175,11 +182,25 @@
   "url": "https://brechas.es/brecha/redes-2026-12-19/"
  },
  {
-  "fecha": "2026-12-18",
-  "nombre": "Rolex",
+  "fecha": "2026-12-19",
+  "nombre": "Patagonia",
+  "riesgo": "M",
+  "datos": "Contacto, país y pedidos",
+  "url": "https://brechas.es/brecha/patagonia-2026-12-19/"
+ },
+ {
+  "fecha": "2026-12-19",
+  "nombre": "Ayuntamiento de El Ejido",
   "riesgo": "A",
-  "datos": "DNI, dirección y contacto",
-  "url": "https://brechas.es/brecha/rolex-2026-12-18/"
+  "datos": "DNI y datos laborales",
+  "url": "https://brechas.es/brecha/elejido-2026-12-19/"
+ },
+ {
+  "fecha": "2026-12-19",
+  "nombre": "Ayuntamiento de Murcia",
+  "riesgo": "M",
+  "datos": "Datos sin confirmar",
+  "url": "https://brechas.es/brecha/ayuntamientomurcia-2026-12-19/"
  },
  {
   "fecha": "2026-12-18",
@@ -190,10 +211,17 @@
  },
  {
   "fecha": "2026-12-18",
-  "nombre": "Clínica Asensio Odontología Avanzada",
-  "riesgo": "MA",
-  "datos": "Citas y tipo de tratamiento",
-  "url": "https://brechas.es/brecha/asensio-2026-12-18/"
+  "nombre": "Rolex",
+  "riesgo": "A",
+  "datos": "DNI, dirección y contacto",
+  "url": "https://brechas.es/brecha/rolex-2026-12-18/"
+ },
+ {
+  "fecha": "2026-12-18",
+  "nombre": "Renfe",
+  "riesgo": "A",
+  "datos": "Contacto y contraseñas protegidas",
+  "url": "https://brechas.es/brecha/renfe-2026-12-18/"
  },
  {
   "fecha": "2026-12-18",
@@ -204,6 +232,13 @@
  },
  {
   "fecha": "2026-12-18",
+  "nombre": "Hispanitas",
+  "riesgo": "M",
+  "datos": "Contacto, cuenta y pedidos",
+  "url": "https://brechas.es/brecha/hispanitas-2026-12-18/"
+ },
+ {
+  "fecha": "2026-12-18",
   "nombre": "Grupo Marcos Automoción",
   "riesgo": "M",
   "datos": "Datos sin confirmar",
@@ -211,10 +246,17 @@
  },
  {
   "fecha": "2026-12-18",
-  "nombre": "Hispanitas",
+  "nombre": "GLS",
   "riesgo": "M",
-  "datos": "Contacto, cuenta y pedidos",
-  "url": "https://brechas.es/brecha/hispanitas-2026-12-18/"
+  "datos": "Contacto y dirección postal",
+  "url": "https://brechas.es/brecha/gls-2026-12-18/"
+ },
+ {
+  "fecha": "2026-12-18",
+  "nombre": "Forus",
+  "riesgo": "A",
+  "datos": "Nombre, email, DNI e IBAN",
+  "url": "https://brechas.es/brecha/forus-2026-12-18/"
  },
  {
   "fecha": "2026-12-18",
@@ -232,24 +274,10 @@
  },
  {
   "fecha": "2026-12-18",
-  "nombre": "Forus",
-  "riesgo": "A",
-  "datos": "Nombre, email, DNI e IBAN",
-  "url": "https://brechas.es/brecha/forus-2026-12-18/"
- },
- {
-  "fecha": "2026-12-18",
-  "nombre": "GLS",
-  "riesgo": "M",
-  "datos": "Contacto y dirección postal",
-  "url": "https://brechas.es/brecha/gls-2026-12-18/"
- },
- {
-  "fecha": "2026-12-18",
-  "nombre": "Renfe",
-  "riesgo": "A",
-  "datos": "Contacto y contraseñas protegidas",
-  "url": "https://brechas.es/brecha/renfe-2026-12-18/"
+  "nombre": "Clínica Asensio Odontología Avanzada",
+  "riesgo": "MA",
+  "datos": "Citas y tipo de tratamiento",
+  "url": "https://brechas.es/brecha/asensio-2026-12-18/"
  },
  {
   "fecha": "2026-12-18",
@@ -260,17 +288,17 @@
  },
  {
   "fecha": "2026-12-17",
+  "nombre": "Todos Tus Libros",
+  "riesgo": "A",
+  "datos": "Contacto, NIF y contraseña cifrada",
+  "url": "https://brechas.es/brecha/todostuslibros-2026-12-17/"
+ },
+ {
+  "fecha": "2026-12-17",
   "nombre": "Institut Marquès",
   "riesgo": "MA",
   "datos": "Posible acceso a datos médicos",
   "url": "https://brechas.es/brecha/institutmarques-2026-12-17/"
- },
- {
-  "fecha": "2026-12-17",
-  "nombre": "Grifols",
-  "riesgo": "M",
-  "datos": "Datos sin confirmar",
-  "url": "https://brechas.es/brecha/grifols-2026-12-17/"
  },
  {
   "fecha": "2026-12-17",
@@ -281,17 +309,17 @@
  },
  {
   "fecha": "2026-12-17",
+  "nombre": "Grifols",
+  "riesgo": "M",
+  "datos": "Datos sin confirmar",
+  "url": "https://brechas.es/brecha/grifols-2026-12-17/"
+ },
+ {
+  "fecha": "2026-12-17",
   "nombre": "Agencia Tributaria",
   "riesgo": "A",
   "datos": "Nombre vinculado a un NIF",
   "url": "https://brechas.es/brecha/agenciatributaria-2026-12-17/"
- },
- {
-  "fecha": "2026-12-17",
-  "nombre": "Todos Tus Libros",
-  "riesgo": "A",
-  "datos": "Contacto, NIF y contraseña cifrada",
-  "url": "https://brechas.es/brecha/todostuslibros-2026-12-17/"
  },
  {
   "fecha": "2026-12-16",
@@ -302,10 +330,17 @@
  },
  {
   "fecha": "2026-12-16",
-  "nombre": "Barceló Hotel Group",
+  "nombre": "Port Hotels",
   "riesgo": "M",
-  "datos": "Contacto y reservas",
-  "url": "https://brechas.es/brecha/barcelo-2026-12-16/"
+  "datos": "Nombre y reservas",
+  "url": "https://brechas.es/brecha/porthotels-2026-12-16/"
+ },
+ {
+  "fecha": "2026-12-16",
+  "nombre": "Milanuncios",
+  "riesgo": "M",
+  "datos": "Email y dirección de envío",
+  "url": "https://brechas.es/brecha/milanuncios-2026-12-16/"
  },
  {
   "fecha": "2026-12-16",
@@ -316,24 +351,10 @@
  },
  {
   "fecha": "2026-12-16",
-  "nombre": "Dosfarma",
-  "riesgo": "M",
-  "datos": "Nombre, email y teléfono",
-  "url": "https://brechas.es/brecha/dosfarma-2026-12-16/"
- },
- {
-  "fecha": "2026-12-16",
   "nombre": "Hostelworld",
   "riesgo": "M",
   "datos": "Contacto y reservas",
   "url": "https://brechas.es/brecha/hostelworld-2026-12-16/"
- },
- {
-  "fecha": "2026-12-16",
-  "nombre": "Booking.com",
-  "riesgo": "A",
-  "datos": "Documento de identidad y selfie",
-  "url": "https://brechas.es/brecha/booking-2026-12-16/"
  },
  {
   "fecha": "2026-12-16",
@@ -344,17 +365,24 @@
  },
  {
   "fecha": "2026-12-16",
-  "nombre": "Port Hotels",
+  "nombre": "Dosfarma",
   "riesgo": "M",
-  "datos": "Nombre y reservas",
-  "url": "https://brechas.es/brecha/porthotels-2026-12-16/"
+  "datos": "Nombre, email y teléfono",
+  "url": "https://brechas.es/brecha/dosfarma-2026-12-16/"
  },
  {
   "fecha": "2026-12-16",
-  "nombre": "Aena",
+  "nombre": "Booking.com",
+  "riesgo": "A",
+  "datos": "Documento de identidad y selfie",
+  "url": "https://brechas.es/brecha/booking-2026-12-16/"
+ },
+ {
+  "fecha": "2026-12-16",
+  "nombre": "Barceló Hotel Group",
   "riesgo": "M",
-  "datos": "Contacto y matrícula",
-  "url": "https://brechas.es/brecha/aena-2026-12-16/"
+  "datos": "Contacto y reservas",
+  "url": "https://brechas.es/brecha/barcelo-2026-12-16/"
  },
  {
   "fecha": "2026-12-16",
@@ -365,17 +393,10 @@
  },
  {
   "fecha": "2026-12-16",
-  "nombre": "Milanuncios",
+  "nombre": "Aena",
   "riesgo": "M",
-  "datos": "Email y dirección de envío",
-  "url": "https://brechas.es/brecha/milanuncios-2026-12-16/"
- },
- {
-  "fecha": "2026-12-15",
-  "nombre": "Mondo Convenienza",
-  "riesgo": "M",
-  "datos": "Contacto, direcciones e importe",
-  "url": "https://brechas.es/brecha/mondoconvenienza-2026-12-15/"
+  "datos": "Contacto y matrícula",
+  "url": "https://brechas.es/brecha/aena-2026-12-16/"
  },
  {
   "fecha": "2026-12-15",
@@ -386,10 +407,24 @@
  },
  {
   "fecha": "2026-12-15",
-  "nombre": "Alda Hotels",
+  "nombre": "Nuek",
+  "riesgo": "M",
+  "datos": "Robo de datos sin confirmar",
+  "url": "https://brechas.es/brecha/nuek-2026-12-15/"
+ },
+ {
+  "fecha": "2026-12-15",
+  "nombre": "Mondo Convenienza",
+  "riesgo": "M",
+  "datos": "Contacto, direcciones e importe",
+  "url": "https://brechas.es/brecha/mondoconvenienza-2026-12-15/"
+ },
+ {
+  "fecha": "2026-12-15",
+  "nombre": "JYSK",
   "riesgo": "A",
-  "datos": "Documento, contacto y reserva",
-  "url": "https://brechas.es/brecha/alda-2026-12-15/"
+  "datos": "Contacto y facturas de empresa",
+  "url": "https://brechas.es/brecha/jysk-2026-12-15/"
  },
  {
   "fecha": "2026-12-15",
@@ -400,17 +435,10 @@
  },
  {
   "fecha": "2026-12-15",
-  "nombre": "Nuek",
-  "riesgo": "M",
-  "datos": "Robo de datos sin confirmar",
-  "url": "https://brechas.es/brecha/nuek-2026-12-15/"
- },
- {
-  "fecha": "2026-12-15",
-  "nombre": "JYSK",
+  "nombre": "Alda Hotels",
   "riesgo": "A",
-  "datos": "Contacto y facturas de empresa",
-  "url": "https://brechas.es/brecha/jysk-2026-12-15/"
+  "datos": "Documento, contacto y reserva",
+  "url": "https://brechas.es/brecha/alda-2026-12-15/"
  },
  {
   "fecha": "2026-12-14",
@@ -421,17 +449,10 @@
  },
  {
   "fecha": "2026-12-14",
-  "nombre": "Douglas",
-  "riesgo": "M",
-  "datos": "Contacto y perfil de cliente",
-  "url": "https://brechas.es/brecha/douglas-2026-12-14/"
- },
- {
-  "fecha": "2026-12-14",
-  "nombre": "Emasesa",
-  "riesgo": "M",
-  "datos": "Email, nombre y puesto",
-  "url": "https://brechas.es/brecha/emasesa-2026-12-14/"
+  "nombre": "Redsys",
+  "riesgo": "MA",
+  "datos": "Tarjeta, caducidad y CVV",
+  "url": "https://brechas.es/brecha/redsys-2026-12-14/"
  },
  {
   "fecha": "2026-12-14",
@@ -442,14 +463,21 @@
  },
  {
   "fecha": "2026-12-14",
-  "nombre": "Redsys",
-  "riesgo": "MA",
-  "datos": "Tarjeta, caducidad y CVV",
-  "url": "https://brechas.es/brecha/redsys-2026-12-14/"
+  "nombre": "Emasesa",
+  "riesgo": "M",
+  "datos": "Email, nombre y puesto",
+  "url": "https://brechas.es/brecha/emasesa-2026-12-14/"
+ },
+ {
+  "fecha": "2026-12-14",
+  "nombre": "Douglas",
+  "riesgo": "M",
+  "datos": "Contacto y perfil de cliente",
+  "url": "https://brechas.es/brecha/douglas-2026-12-14/"
  },
  {
   "fecha": "2026-12-13",
-  "nombre": "Colegio de Arquitectos de Murcia",
+  "nombre": "Colegio de Arquitectos de la Región de Murcia",
   "riesgo": "M",
   "datos": "Datos sin confirmar",
   "url": "https://brechas.es/brecha/coamu-2026-12-13/"
@@ -460,13 +488,6 @@
   "riesgo": "M",
   "datos": "Contacto, dirección y envíos",
   "url": "https://brechas.es/brecha/seur-2026-12-12/"
- },
- {
-  "fecha": "2026-12-11",
-  "nombre": "Fisersa",
-  "riesgo": "A",
-  "datos": "DNI, dirección y contacto",
-  "url": "https://brechas.es/brecha/fisersa-2026-12-11/"
  },
  {
   "fecha": "2026-12-11",
@@ -481,13 +502,6 @@
   "riesgo": "A",
   "datos": "NIF, email y teléfono",
   "url": "https://brechas.es/brecha/unicaja-2026-12-11/"
- },
- {
-  "fecha": "2026-12-11",
-  "nombre": "Creditilia",
-  "riesgo": "A",
-  "datos": "DNI, IBAN y contacto",
-  "url": "https://brechas.es/brecha/creditilia-2026-12-11/"
  },
  {
   "fecha": "2026-12-11",
@@ -516,6 +530,20 @@
   "riesgo": "MA",
   "datos": "DNI, contacto e historial médico",
   "url": "https://brechas.es/brecha/hmhospitales-2026-12-11/"
+ },
+ {
+  "fecha": "2026-12-11",
+  "nombre": "Fisersa",
+  "riesgo": "A",
+  "datos": "DNI, dirección y contacto",
+  "url": "https://brechas.es/brecha/fisersa-2026-12-11/"
+ },
+ {
+  "fecha": "2026-12-11",
+  "nombre": "Creditilia",
+  "riesgo": "A",
+  "datos": "DNI, IBAN y contacto",
+  "url": "https://brechas.es/brecha/creditilia-2026-12-11/"
  },
  {
   "fecha": "2026-12-10",
@@ -554,6 +582,13 @@
  },
  {
   "fecha": "2026-12-04",
+  "nombre": "Vox",
+  "riesgo": "M",
+  "datos": "Fichero interno de afiliados",
+  "url": "https://brechas.es/brecha/vox-2026-12-04/"
+ },
+ {
+  "fecha": "2026-12-04",
   "nombre": "UFD",
   "riesgo": "A",
   "datos": "DNI, dirección y CUPS",
@@ -565,13 +600,6 @@
   "riesgo": "M",
   "datos": "Nombre o email",
   "url": "https://brechas.es/brecha/diocesisbilbao-2026-12-04/"
- },
- {
-  "fecha": "2026-12-04",
-  "nombre": "Vox",
-  "riesgo": "M",
-  "datos": "Fichero interno de afiliados",
-  "url": "https://brechas.es/brecha/vox-2026-12-04/"
  },
  {
   "fecha": "2026-12-02",
@@ -589,13 +617,6 @@
  },
  {
   "fecha": "2026-12-01",
-  "nombre": "Eurostars Hotel Company",
-  "riesgo": "A",
-  "datos": "Reserva, contacto y un documento",
-  "url": "https://brechas.es/brecha/eurostars-2026-12-01/"
- },
- {
-  "fecha": "2026-12-01",
   "nombre": "Vincci Hoteles",
   "riesgo": "M",
   "datos": "Reserva y estancia",
@@ -603,16 +624,23 @@
  },
  {
   "fecha": "2026-12-01",
-  "nombre": "Dingus",
-  "riesgo": "A",
-  "datos": "Documento, contacto y reservas",
-  "url": "https://brechas.es/brecha/dingus-2026-12-01/"
- },
- {
-  "fecha": "2026-12-01",
   "nombre": "pCloud",
   "riesgo": "M",
   "datos": "Email y copia cifrada de contraseñas",
   "url": "https://brechas.es/brecha/pcloud-2026-12-01/"
+ },
+ {
+  "fecha": "2026-12-01",
+  "nombre": "Eurostars Hotel Company",
+  "riesgo": "A",
+  "datos": "Reserva, contacto y un documento",
+  "url": "https://brechas.es/brecha/eurostars-2026-12-01/"
+ },
+ {
+  "fecha": "2026-12-01",
+  "nombre": "Dingus",
+  "riesgo": "A",
+  "datos": "Documento, contacto y reservas",
+  "url": "https://brechas.es/brecha/dingus-2026-12-01/"
  }
 ]
