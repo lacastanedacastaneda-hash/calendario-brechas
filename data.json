@@ -642,5 +642,2910 @@
   "riesgo": "A",
   "datos": "Documento, contacto y reservas",
   "url": "https://brechas.es/brecha/dingus-2026-12-01/"
+ },
+ {
+  "fecha": "2026-11-30",
+  "nombre": "Funtastyc",
+  "riesgo": "A",
+  "datos": "Contacto y posibles claves",
+  "url": "https://brechas.es/brecha/funtastyc-2026-11-30/"
+ },
+ {
+  "fecha": "2026-11-27",
+  "nombre": "Grosso Napoletano",
+  "riesgo": "B",
+  "datos": "Correo electrónico",
+  "url": "https://brechas.es/brecha/grossonapoletano-2026-11-27/"
+ },
+ {
+  "fecha": "2026-11-26",
+  "nombre": "Renta 4",
+  "riesgo": "M",
+  "datos": "Datos de identificación",
+  "url": "https://brechas.es/brecha/renta4-2026-11-26/"
+ },
+ {
+  "fecha": "2026-11-26",
+  "nombre": "GVC Gaesco",
+  "riesgo": "M",
+  "datos": "Credenciales sin contraseña",
+  "url": "https://brechas.es/brecha/gvcgaesco-2026-11-26/"
+ },
+ {
+  "fecha": "2026-11-26",
+  "nombre": "DomusVi",
+  "riesgo": "MA",
+  "datos": "DNI, banco y salud",
+  "url": "https://brechas.es/brecha/domusvi-2026-11-26/"
+ },
+ {
+  "fecha": "2026-11-25",
+  "nombre": "SNIPES",
+  "riesgo": "A",
+  "datos": "Contacto, direcciones y facturas",
+  "url": "https://brechas.es/brecha/snipes-2026-11-25/"
+ },
+ {
+  "fecha": "2026-11-24",
+  "nombre": "K-tuin",
+  "riesgo": "A",
+  "datos": "DNI, contacto y pedidos",
+  "url": "https://brechas.es/brecha/ktuin-2026-11-24/"
+ },
+ {
+  "fecha": "2026-11-24",
+  "nombre": "Deichmann",
+  "riesgo": "A",
+  "datos": "Contacto, direcciones y facturas",
+  "url": "https://brechas.es/brecha/deichmann-2026-11-24/"
+ },
+ {
+  "fecha": "2026-11-23",
+  "nombre": "LaLiga",
+  "riesgo": "A",
+  "datos": "Correo, DNI y teléfono",
+  "url": "https://brechas.es/brecha/laliga-2026-11-23/"
+ },
+ {
+  "fecha": "2026-11-23",
+  "nombre": "Junta de Andalucía",
+  "riesgo": "MA",
+  "datos": "Notas y turno de discapacidad",
+  "url": "https://brechas.es/brecha/juntaandalucia-2026-11-23/"
+ },
+ {
+  "fecha": "2026-11-23",
+  "nombre": "Diputación de Cádiz",
+  "riesgo": "MA",
+  "datos": "DNI, patología y adaptación",
+  "url": "https://brechas.es/brecha/diputacioncadiz-2026-11-23/"
+ },
+ {
+  "fecha": "2026-11-23",
+  "nombre": "Consejo General de Colegios de Fisioterapeutas",
+  "riesgo": "M",
+  "datos": "Correo y teléfonos",
+  "url": "https://brechas.es/brecha/cgcfe-2026-11-23/"
+ },
+ {
+  "fecha": "2026-11-21",
+  "nombre": "Quirónsalud",
+  "riesgo": "B",
+  "datos": "Correo electrónico",
+  "url": "https://brechas.es/brecha/quironsalud-2026-11-21/"
+ },
+ {
+  "fecha": "2026-11-20",
+  "nombre": "Wine is Social",
+  "riesgo": "A",
+  "datos": "NIF, clave protegida y tarjeta parcial",
+  "url": "https://brechas.es/brecha/wineissocial-2026-11-20/"
+ },
+ {
+  "fecha": "2026-11-20",
+  "nombre": "Pelayo",
+  "riesgo": "A",
+  "datos": "Contacto, pólizas e IBAN",
+  "url": "https://brechas.es/brecha/pelayo-2026-11-20/"
+ },
+ {
+  "fecha": "2026-11-20",
+  "nombre": "Grupo Educare",
+  "riesgo": "A",
+  "datos": "DNI y firma de padres, alumnos",
+  "url": "https://brechas.es/brecha/grupoeducare-2026-11-20/"
+ },
+ {
+  "fecha": "2026-11-19",
+  "nombre": "GAME",
+  "riesgo": "M",
+  "datos": "Contacto y pedidos",
+  "url": "https://brechas.es/brecha/game-2026-11-19/"
+ },
+ {
+  "fecha": "2026-11-19",
+  "nombre": "Fundación ”la Caixa”",
+  "riesgo": "B",
+  "datos": "Correo electrónico",
+  "url": "https://brechas.es/brecha/fundacionlacaixa-2026-11-19/"
+ },
+ {
+  "fecha": "2026-11-18",
+  "nombre": "winrar.es",
+  "riesgo": "A",
+  "datos": "NIF, clave protegida y contacto",
+  "url": "https://brechas.es/brecha/winrar-2026-11-18/"
+ },
+ {
+  "fecha": "2026-11-17",
+  "nombre": "Torcal Autoescuelas",
+  "riesgo": "A",
+  "datos": "DNI, contraseña y contacto",
+  "url": "https://brechas.es/brecha/torcal-2026-11-17/"
+ },
+ {
+  "fecha": "2026-11-17",
+  "nombre": "IES Montevil",
+  "riesgo": "A",
+  "datos": "DNI de alumnado y familias",
+  "url": "https://brechas.es/brecha/iesmontevil-2026-11-17/"
+ },
+ {
+  "fecha": "2026-11-13",
+  "nombre": "Hotmart",
+  "riesgo": "M",
+  "datos": "Nombre, correo y dispositivo",
+  "url": "https://brechas.es/brecha/hotmart-2026-11-13/"
+ },
+ {
+  "fecha": "2026-11-12",
+  "nombre": "Smartbox",
+  "riesgo": "M",
+  "datos": "Nombre y correo",
+  "url": "https://brechas.es/brecha/smartbox-2026-11-12/"
+ },
+ {
+  "fecha": "2026-11-10",
+  "nombre": "MPM Software",
+  "riesgo": "A",
+  "datos": "DNI, nacimiento y carné",
+  "url": "https://brechas.es/brecha/mpmsoftware-2026-11-10/"
+ },
+ {
+  "fecha": "2026-11-08",
+  "nombre": "Iberostar",
+  "riesgo": "M",
+  "datos": "Contacto y reservas",
+  "url": "https://brechas.es/brecha/iberostar-2026-11-08/"
+ },
+ {
+  "fecha": "2026-11-07",
+  "nombre": "Ayuntamiento de La Laguna",
+  "riesgo": "M",
+  "datos": "Datos por confirmar tras el ataque",
+  "url": "https://brechas.es/brecha/lalaguna-2026-11-07/"
+ },
+ {
+  "fecha": "2026-11-06",
+  "nombre": "Noray",
+  "riesgo": "M",
+  "datos": "Contacto y reservas",
+  "url": "https://brechas.es/brecha/noray-2026-11-06/"
+ },
+ {
+  "fecha": "2026-11-05",
+  "nombre": "Landmar Hotels",
+  "riesgo": "M",
+  "datos": "Contacto y datos de la reserva",
+  "url": "https://brechas.es/brecha/landmar-2026-11-05/"
+ },
+ {
+  "fecha": "2026-11-03",
+  "nombre": "Ebroker",
+  "riesgo": "A",
+  "datos": "DNI, IBAN y contacto",
+  "url": "https://brechas.es/brecha/ebroker-2026-11-03/"
+ },
+ {
+  "fecha": "2026-10-30",
+  "nombre": "Pepper Finance",
+  "riesgo": "A",
+  "datos": "DNI, nacimiento y contacto",
+  "url": "https://brechas.es/brecha/pepper-2026-10-30/"
+ },
+ {
+  "fecha": "2026-10-29",
+  "nombre": "Servicio Extremeño de Salud",
+  "riesgo": "MA",
+  "datos": "Información clínica",
+  "url": "https://brechas.es/brecha/ses-2026-10-29/"
+ },
+ {
+  "fecha": "2026-10-27",
+  "nombre": "Sered Hosting",
+  "riesgo": "A",
+  "datos": "DNI, contacto y credenciales",
+  "url": "https://brechas.es/brecha/sered-2026-10-27/"
+ },
+ {
+  "fecha": "2026-10-27",
+  "nombre": "Giants Gaming Esports",
+  "riesgo": "M",
+  "datos": "Nombre, correo, teléfono e IP",
+  "url": "https://brechas.es/brecha/giants-2026-10-27/"
+ },
+ {
+  "fecha": "2026-10-21",
+  "nombre": "Fundación CUDECA",
+  "riesgo": "A",
+  "datos": "Contacto y posible cuenta bancaria",
+  "url": "https://brechas.es/brecha/cudeca-2026-10-21/"
+ },
+ {
+  "fecha": "2026-10-20",
+  "nombre": "Club Natació Montjuïc",
+  "riesgo": "M",
+  "datos": "Correo y datos de usuarios",
+  "url": "https://brechas.es/brecha/cnmontjuic-2026-10-20/"
+ },
+ {
+  "fecha": "2026-10-16",
+  "nombre": "Colegio de Médicos de Tenerife",
+  "riesgo": "M",
+  "datos": "Posibles datos de colegiados",
+  "url": "https://brechas.es/brecha/medicostenerife-2026-10-16/"
+ },
+ {
+  "fecha": "2026-10-16",
+  "nombre": "Domoblock",
+  "riesgo": "A",
+  "datos": "Nombre, dirección e IBAN",
+  "url": "https://brechas.es/brecha/domoblock-2026-10-16/"
+ },
+ {
+  "fecha": "2026-10-14",
+  "nombre": "TMB",
+  "riesgo": "MA",
+  "datos": "Informes médicos y DNI",
+  "url": "https://brechas.es/brecha/tmb-2026-10-14/"
+ },
+ {
+  "fecha": "2026-10-10",
+  "nombre": "Levante UD",
+  "riesgo": "MA",
+  "datos": "DNI, salud y biometría",
+  "url": "https://brechas.es/brecha/levanteud-2026-10-10/"
+ },
+ {
+  "fecha": "2026-10-02",
+  "nombre": "LDLC",
+  "riesgo": "M",
+  "datos": "Contacto y datos de cliente",
+  "url": "https://brechas.es/brecha/ldlc-2026-10-02/"
+ },
+ {
+  "fecha": "2026-10-02",
+  "nombre": "Colegio de Arquitectos de León",
+  "riesgo": "M",
+  "datos": "Posibles datos de colegiados",
+  "url": "https://brechas.es/brecha/arquitectosleon-2026-10-02/"
+ },
+ {
+  "fecha": "2026-09-29",
+  "nombre": "BitFactura",
+  "riesgo": "A",
+  "datos": "NIF, contacto, IBAN y facturas",
+  "url": "https://brechas.es/brecha/bitfactura-2026-09-29/"
+ },
+ {
+  "fecha": "2026-09-29",
+  "nombre": "Adif",
+  "riesgo": "A",
+  "datos": "DNI, empleo y datos económicos",
+  "url": "https://brechas.es/brecha/adif-2026-09-29/"
+ },
+ {
+  "fecha": "2026-09-25",
+  "nombre": "Renfe",
+  "riesgo": "MA",
+  "datos": "DNI, viajes y aptitud médica",
+  "url": "https://brechas.es/brecha/renfe-2026-09-25/"
+ },
+ {
+  "fecha": "2026-09-22",
+  "nombre": "Hoy Voy",
+  "riesgo": "A",
+  "datos": "DNI, contacto y domicilio",
+  "url": "https://brechas.es/brecha/hoyvoy-2026-09-22/"
+ },
+ {
+  "fecha": "2026-09-22",
+  "nombre": "Generalitat de Catalunya",
+  "riesgo": "A",
+  "datos": "Nombre, pasaporte y ayudas",
+  "url": "https://brechas.es/brecha/generalitat-2026-09-22/"
+ },
+ {
+  "fecha": "2026-09-19",
+  "nombre": "GEiEG",
+  "riesgo": "MA",
+  "datos": "Identidad, banco y salud",
+  "url": "https://brechas.es/brecha/geieg-2026-09-19/"
+ },
+ {
+  "fecha": "2026-09-17",
+  "nombre": "Vodafone",
+  "riesgo": "M",
+  "datos": "Números de teléfono",
+  "url": "https://brechas.es/brecha/vodafone-2026-09-17/"
+ },
+ {
+  "fecha": "2026-09-17",
+  "nombre": "Urbanitae",
+  "riesgo": "A",
+  "datos": "DNI, dirección y actividad",
+  "url": "https://brechas.es/brecha/urbanitae-2026-09-17/"
+ },
+ {
+  "fecha": "2026-09-17",
+  "nombre": "RCD Espanyol",
+  "riesgo": "A",
+  "datos": "Documento e IBAN de socios",
+  "url": "https://brechas.es/brecha/espanyol-2026-09-17/"
+ },
+ {
+  "fecha": "2026-09-15",
+  "nombre": "Revolut",
+  "riesgo": "A",
+  "datos": "Documentos, rostro e IBAN",
+  "url": "https://brechas.es/brecha/revolut-2026-09-15/"
+ },
+ {
+  "fecha": "2026-09-11",
+  "nombre": "Vodafone",
+  "riesgo": "A",
+  "datos": "Datos de clientes cifrados",
+  "url": "https://brechas.es/brecha/vodafone-2026-09-11/"
+ },
+ {
+  "fecha": "2026-09-10",
+  "nombre": "Junta de Andalucía",
+  "riesgo": "M",
+  "datos": "Solicitudes de ayudas de la PAC",
+  "url": "https://brechas.es/brecha/juntaandalucia-2026-09-10/"
+ },
+ {
+  "fecha": "2026-09-04",
+  "nombre": "Gobierno de Cantabria",
+  "riesgo": "A",
+  "datos": "DNI, contacto y fotos de alumnos",
+  "url": "https://brechas.es/brecha/cantabria-2026-09-04/"
+ },
+ {
+  "fecha": "2026-09-03",
+  "nombre": "Prisión Puig de les Basses",
+  "riesgo": "M",
+  "datos": "Contacto y matrículas",
+  "url": "https://brechas.es/brecha/puigdelesbasses-2026-09-03/"
+ },
+ {
+  "fecha": "2026-08-28",
+  "nombre": "Ayuntamiento de Velilla de San Antonio",
+  "riesgo": "A",
+  "datos": "Identidad, banco y documentos",
+  "url": "https://brechas.es/brecha/velilla-2026-08-28/"
+ },
+ {
+  "fecha": "2026-08-27",
+  "nombre": "Ayuntamiento de Barcelona",
+  "riesgo": "M",
+  "datos": "Nombre, placa, destino y turno",
+  "url": "https://brechas.es/brecha/barcelona-2026-08-27/"
+ },
+ {
+  "fecha": "2026-08-22",
+  "nombre": "Universidad Católica de Ávila",
+  "riesgo": "A",
+  "datos": "DNI e historial académico",
+  "url": "https://brechas.es/brecha/ucav-2026-08-22/"
+ },
+ {
+  "fecha": "2026-08-20",
+  "nombre": "Eurostars Hotel Company",
+  "riesgo": "A",
+  "datos": "Reserva y algunos documentos",
+  "url": "https://brechas.es/brecha/eurostars-2026-08-20/"
+ },
+ {
+  "fecha": "2026-08-18",
+  "nombre": "Gobierno de Castilla-La Mancha",
+  "riesgo": "M",
+  "datos": "Tipo de datos sin confirmar",
+  "url": "https://brechas.es/brecha/castillalamancha-2026-08-18/"
+ },
+ {
+  "fecha": "2026-08-11",
+  "nombre": "TuLotero",
+  "riesgo": "A",
+  "datos": "Fotos del DNI y selfies",
+  "url": "https://brechas.es/brecha/tulotero-2026-08-11/"
+ },
+ {
+  "fecha": "2026-08-10",
+  "nombre": "Steam",
+  "riesgo": "M",
+  "datos": "Nombre, dirección y teléfono",
+  "url": "https://brechas.es/brecha/steam-2026-08-10/"
+ },
+ {
+  "fecha": "2026-07-28",
+  "nombre": "Flexicar",
+  "riesgo": "M",
+  "datos": "Datos de formularios web",
+  "url": "https://brechas.es/brecha/flexicar-2026-07-28/"
+ },
+ {
+  "fecha": "2026-07-25",
+  "nombre": "Junta de Andalucía",
+  "riesgo": "A",
+  "datos": "Claves y datos educativos",
+  "url": "https://brechas.es/brecha/juntaandalucia-2026-07-25/"
+ },
+ {
+  "fecha": "2026-07-24",
+  "nombre": "Colegio de Administradores de Fincas de Málaga y Melilla",
+  "riesgo": "A",
+  "datos": "Datos fiscales y cuentas",
+  "url": "https://brechas.es/brecha/cafmalaga-2026-07-24/"
+ },
+ {
+  "fecha": "2026-07-22",
+  "nombre": "Universidad de Málaga",
+  "riesgo": "MA",
+  "datos": "DNI, correo y discapacidad",
+  "url": "https://brechas.es/brecha/uma-2026-07-22/"
+ },
+ {
+  "fecha": "2026-07-22",
+  "nombre": "Ayuntamiento de Castellet i la Gornal",
+  "riesgo": "A",
+  "datos": "DNI y fecha de nacimiento",
+  "url": "https://brechas.es/brecha/castelletilagornal-2026-07-22/"
+ },
+ {
+  "fecha": "2026-07-17",
+  "nombre": "Hoteles Servigroup",
+  "riesgo": "M",
+  "datos": "Contacto y datos de la reserva",
+  "url": "https://brechas.es/brecha/servigroup-2026-07-17/"
+ },
+ {
+  "fecha": "2026-07-16",
+  "nombre": "Guardia Civil",
+  "riesgo": "A",
+  "datos": "DNI y estancias en hoteles",
+  "url": "https://brechas.es/brecha/guardiacivil-2026-07-16/"
+ },
+ {
+  "fecha": "2026-07-16",
+  "nombre": "23andMe",
+  "riesgo": "MA",
+  "datos": "Datos genéticos y de salud",
+  "url": "https://brechas.es/brecha/23andme-2026-07-16/"
+ },
+ {
+  "fecha": "2026-07-15",
+  "nombre": "ECG Médica",
+  "riesgo": "MA",
+  "datos": "Informes médicos y DNI",
+  "url": "https://brechas.es/brecha/ecgmedica-2026-07-15/"
+ },
+ {
+  "fecha": "2026-07-15",
+  "nombre": "Add4u",
+  "riesgo": "A",
+  "datos": "Datos sin confirmar",
+  "url": "https://brechas.es/brecha/add4u-2026-07-15/"
+ },
+ {
+  "fecha": "2026-07-10",
+  "nombre": "Lidl",
+  "riesgo": "M",
+  "datos": "Contacto y nacimiento",
+  "url": "https://brechas.es/brecha/lidl-2026-07-10/"
+ },
+ {
+  "fecha": "2026-07-03",
+  "nombre": "Acosol",
+  "riesgo": "A",
+  "datos": "DNI, contrato y posible IBAN",
+  "url": "https://brechas.es/brecha/acosol-2026-07-03/"
+ },
+ {
+  "fecha": "2026-06-30",
+  "nombre": "Leroy Merlin",
+  "riesgo": "A",
+  "datos": "DNI, contacto y domicilio",
+  "url": "https://brechas.es/brecha/leroymerlin-2026-06-30/"
+ },
+ {
+  "fecha": "2026-06-25",
+  "nombre": "Ayuntamiento de Ciudad Real",
+  "riesgo": "M",
+  "datos": "Datos de usuarios y matrículas",
+  "url": "https://brechas.es/brecha/ciudadreal-2026-06-25/"
+ },
+ {
+  "fecha": "2026-06-23",
+  "nombre": "ElParking",
+  "riesgo": "A",
+  "datos": "Contacto, matrícula y DNI",
+  "url": "https://brechas.es/brecha/elparking-2026-06-23/"
+ },
+ {
+  "fecha": "2026-06-18",
+  "nombre": "Lemmon",
+  "riesgo": "A",
+  "datos": "Nombre, teléfono y DNI",
+  "url": "https://brechas.es/brecha/lemmon-2026-06-18/"
+ },
+ {
+  "fecha": "2026-06-09",
+  "nombre": "Guardia Civil",
+  "riesgo": "M",
+  "datos": "Datos de unas 50.000 personas",
+  "url": "https://brechas.es/brecha/guardiacivil-2026-06-09/"
+ },
+ {
+  "fecha": "2026-06-09",
+  "nombre": "Federació d’Entitats Excursionistes de Catalunya",
+  "riesgo": "A",
+  "datos": "DNI, contacto y n.º de licencia",
+  "url": "https://brechas.es/brecha/feec-2026-06-09/"
+ },
+ {
+  "fecha": "2026-06-05",
+  "nombre": "Olipes",
+  "riesgo": "M",
+  "datos": "Nombre, teléfono y correo",
+  "url": "https://brechas.es/brecha/olipes-2026-06-05/"
+ },
+ {
+  "fecha": "2026-06-01",
+  "nombre": "Iberia",
+  "riesgo": "A",
+  "datos": "Contacto, claves y vuelos",
+  "url": "https://brechas.es/brecha/iberia-2026-06-01/"
+ },
+ {
+  "fecha": "2026-05-26",
+  "nombre": "Ayuntamiento de Paracuellos de Jarama",
+  "riesgo": "MA",
+  "datos": "DNI, cuentas y discapacidad",
+  "url": "https://brechas.es/brecha/paracuellos-2026-05-26/"
+ },
+ {
+  "fecha": "2026-05-26",
+  "nombre": "Hospital El Bierzo",
+  "riesgo": "MA",
+  "datos": "Historias clínicas e informes",
+  "url": "https://brechas.es/brecha/hospitalelbierzo-2026-05-26/"
+ },
+ {
+  "fecha": "2026-05-20",
+  "nombre": "Konecta",
+  "riesgo": "A",
+  "datos": "DNI, pasaporte y contacto",
+  "url": "https://brechas.es/brecha/konecta-2026-05-20/"
+ },
+ {
+  "fecha": "2026-05-19",
+  "nombre": "Santalucía",
+  "riesgo": "A",
+  "datos": "DNI, domicilio y contacto",
+  "url": "https://brechas.es/brecha/santalucia-2026-05-19/"
+ },
+ {
+  "fecha": "2026-05-12",
+  "nombre": "Ayuntamiento de Valdemoro",
+  "riesgo": "M",
+  "datos": "Datos por confirmar tras el ataque",
+  "url": "https://brechas.es/brecha/valdemoro-2026-05-12/"
+ },
+ {
+  "fecha": "2026-05-10",
+  "nombre": "Ayuntamiento de Montmeló",
+  "riesgo": "M",
+  "datos": "Datos municipales sin detallar",
+  "url": "https://brechas.es/brecha/montmelo-2026-05-10/"
+ },
+ {
+  "fecha": "2026-05-06",
+  "nombre": "Universitat Oberta de Catalunya",
+  "riesgo": "M",
+  "datos": "Nombre, correo y mensajes",
+  "url": "https://brechas.es/brecha/uoc-2026-05-06/"
+ },
+ {
+  "fecha": "2026-05-06",
+  "nombre": "Universidad Europea",
+  "riesgo": "M",
+  "datos": "Nombre, correo y mensajes",
+  "url": "https://brechas.es/brecha/universidadeuropea-2026-05-06/"
+ },
+ {
+  "fecha": "2026-05-06",
+  "nombre": "Ahorramas",
+  "riesgo": "M",
+  "datos": "Datos de empleados",
+  "url": "https://brechas.es/brecha/ahorramas-2026-05-06/"
+ },
+ {
+  "fecha": "2026-05-05",
+  "nombre": "Décimas",
+  "riesgo": "A",
+  "datos": "DNI, correo y nacimiento",
+  "url": "https://brechas.es/brecha/decimas-2026-05-05/"
+ },
+ {
+  "fecha": "2026-05-04",
+  "nombre": "Naturgy",
+  "riesgo": "A",
+  "datos": "DNI, contratos y datos bancarios",
+  "url": "https://brechas.es/brecha/naturgy-2026-05-04/"
+ },
+ {
+  "fecha": "2026-04-27",
+  "nombre": "Iberdrola",
+  "riesgo": "A",
+  "datos": "DNI, contacto y contrato",
+  "url": "https://brechas.es/brecha/iberdrola-2026-04-27/"
+ },
+ {
+  "fecha": "2026-04-22",
+  "nombre": "Rituals",
+  "riesgo": "M",
+  "datos": "Contacto, dirección y nacimiento",
+  "url": "https://brechas.es/brecha/rituals-2026-04-22/"
+ },
+ {
+  "fecha": "2026-04-16",
+  "nombre": "Inditex",
+  "riesgo": "M",
+  "datos": "Correo y pedidos, sin nombres",
+  "url": "https://brechas.es/brecha/inditex-2026-04-16/"
+ },
+ {
+  "fecha": "2026-04-15",
+  "nombre": "TokApp",
+  "riesgo": "A",
+  "datos": "Contacto y datos de acceso",
+  "url": "https://brechas.es/brecha/tokapp-2026-04-15/"
+ },
+ {
+  "fecha": "2026-04-14",
+  "nombre": "Helvetia Caser",
+  "riesgo": "A",
+  "datos": "Identidad, contacto y cuenta",
+  "url": "https://brechas.es/brecha/helvetiacaser-2026-04-14/"
+ },
+ {
+  "fecha": "2026-04-13",
+  "nombre": "Booking.com",
+  "riesgo": "M",
+  "datos": "Contacto y datos de reservas",
+  "url": "https://brechas.es/brecha/booking-2026-04-13/"
+ },
+ {
+  "fecha": "2026-04-13",
+  "nombre": "Basic-Fit",
+  "riesgo": "A",
+  "datos": "Contacto, DNI y cuenta bancaria",
+  "url": "https://brechas.es/brecha/basicfit-2026-04-13/"
+ },
+ {
+  "fecha": "2026-04-12",
+  "nombre": "Real Federación Española de Golf",
+  "riesgo": "A",
+  "datos": "Identidad, contacto y banco",
+  "url": "https://brechas.es/brecha/rfegolf-2026-04-12/"
+ },
+ {
+  "fecha": "2026-04-08",
+  "nombre": "Junta de Andalucía",
+  "riesgo": "A",
+  "datos": "DNI, teléfono y correo",
+  "url": "https://brechas.es/brecha/juntaandalucia-2026-04-08/"
+ },
+ {
+  "fecha": "2026-04-02",
+  "nombre": "ClickRent",
+  "riesgo": "A",
+  "datos": "DNI, pasaporte y permiso",
+  "url": "https://brechas.es/brecha/clickrent-2026-04-02/"
+ },
+ {
+  "fecha": "2026-03-27",
+  "nombre": "Gobierno de Castilla-La Mancha",
+  "riesgo": "M",
+  "datos": "Alumnado, familias y docentes",
+  "url": "https://brechas.es/brecha/castillalamancha-2026-03-27/"
+ },
+ {
+  "fecha": "2026-03-19",
+  "nombre": "Universidad Carlos III de Madrid",
+  "riesgo": "M",
+  "datos": "Correo y nombre de usuario",
+  "url": "https://brechas.es/brecha/uc3m-2026-03-19/"
+ },
+ {
+  "fecha": "2026-03-18",
+  "nombre": "Diputación Provincial de Huesca",
+  "riesgo": "M",
+  "datos": "Datos personales de bomberos",
+  "url": "https://brechas.es/brecha/diputacionhuesca-2026-03-18/"
+ },
+ {
+  "fecha": "2026-03-18",
+  "nombre": "Cecotec",
+  "riesgo": "A",
+  "datos": "DNI, teléfono y dirección",
+  "url": "https://brechas.es/brecha/cecotec-2026-03-18/"
+ },
+ {
+  "fecha": "2026-03-16",
+  "nombre": "Eholo Health",
+  "riesgo": "MA",
+  "datos": "Notas de sesión y DNI",
+  "url": "https://brechas.es/brecha/eholo-2026-03-16/"
+ },
+ {
+  "fecha": "2026-03-09",
+  "nombre": "Ayuntamiento de Sanxenxo",
+  "riesgo": "M",
+  "datos": "Posible acceso a archivos internos",
+  "url": "https://brechas.es/brecha/sanxenxo-2026-03-09/"
+ },
+ {
+  "fecha": "2026-03-09",
+  "nombre": "MGS Seguros",
+  "riesgo": "A",
+  "datos": "NIF, contacto e IBAN",
+  "url": "https://brechas.es/brecha/mgs-2026-03-09/"
+ },
+ {
+  "fecha": "2026-03-04",
+  "nombre": "Hyundai",
+  "riesgo": "M",
+  "datos": "Contacto, nacimiento y bastidor",
+  "url": "https://brechas.es/brecha/hyundai-2026-03-04/"
+ },
+ {
+  "fecha": "2026-03-04",
+  "nombre": "Cruz Roja Española",
+  "riesgo": "MA",
+  "datos": "DNI y reproducción asistida",
+  "url": "https://brechas.es/brecha/cruzroja-2026-03-04/"
+ },
+ {
+  "fecha": "2026-03-02",
+  "nombre": "Ayuntamiento de Algeciras",
+  "riesgo": "M",
+  "datos": "Nombre, nacimiento y puesto",
+  "url": "https://brechas.es/brecha/algeciras-2026-03-02/"
+ },
+ {
+  "fecha": "2026-02-25",
+  "nombre": "Consell Insular de Formentera",
+  "riesgo": "M",
+  "datos": "Datos de trámites",
+  "url": "https://brechas.es/brecha/formentera-2026-02-25/"
+ },
+ {
+  "fecha": "2026-02-18",
+  "nombre": "Ayuntamiento de Gérgal",
+  "riesgo": "A",
+  "datos": "DNI, pasaporte y dirección",
+  "url": "https://brechas.es/brecha/gergal-2026-02-18/"
+ },
+ {
+  "fecha": "2026-02-11",
+  "nombre": "Ayuntamiento de Villanueva del Río y Minas",
+  "riesgo": "A",
+  "datos": "DNI, nómina y cuenta bancaria",
+  "url": "https://brechas.es/brecha/villanuevadelrio-2026-02-11/"
+ },
+ {
+  "fecha": "2026-02-05",
+  "nombre": "Ministerio de Ciencia, Innovación y Universidades",
+  "riesgo": "M",
+  "datos": "Homologaciones de títulos",
+  "url": "https://brechas.es/brecha/ministeriociencia-2026-02-05/"
+ },
+ {
+  "fecha": "2026-02-04",
+  "nombre": "Ayuntamiento de Barcelona",
+  "riesgo": "A",
+  "datos": "Documento y datos de contacto",
+  "url": "https://brechas.es/brecha/barcelona-2026-02-04/"
+ },
+ {
+  "fecha": "2026-02-01",
+  "nombre": "Ayuntamiento de Beniel",
+  "riesgo": "A",
+  "datos": "DNI, contacto y Seguridad Social",
+  "url": "https://brechas.es/brecha/beniel-2026-02-01/"
+ },
+ {
+  "fecha": "2026-01-21",
+  "nombre": "PcComponentes",
+  "riesgo": "A",
+  "datos": "DNI, contacto y dirección",
+  "url": "https://brechas.es/brecha/pccomponentes-2026-01-21/"
+ },
+ {
+  "fecha": "2026-01-16",
+  "nombre": "SegurCaixa Adeslas",
+  "riesgo": "A",
+  "datos": "Nombre, NIF e IBAN",
+  "url": "https://brechas.es/brecha/adeslas-2026-01-16/"
+ },
+ {
+  "fecha": "2026-01-13",
+  "nombre": "Universidad de Cádiz",
+  "riesgo": "A",
+  "datos": "Nombre, DNI y correo",
+  "url": "https://brechas.es/brecha/universidadcadiz-2026-01-13/"
+ },
+ {
+  "fecha": "2026-01-13",
+  "nombre": "Eurail",
+  "riesgo": "MA",
+  "datos": "Pasaporte y quizá IBAN y salud",
+  "url": "https://brechas.es/brecha/eurail-2026-01-13/"
+ },
+ {
+  "fecha": "2026-01-12",
+  "nombre": "Endesa",
+  "riesgo": "A",
+  "datos": "DNI, contacto e IBAN",
+  "url": "https://brechas.es/brecha/endesa-2026-01-12/"
+ },
+ {
+  "fecha": "2026-01-12",
+  "nombre": "Colegio Ntra. Sra. de la Caridad del Cobre",
+  "riesgo": "MA",
+  "datos": "Expedientes y datos de salud",
+  "url": "https://brechas.es/brecha/caridaddelcobre-2026-01-12/"
+ },
+ {
+  "fecha": "2026-01-05",
+  "nombre": "Ledger",
+  "riesgo": "M",
+  "datos": "Datos de contacto y pedidos",
+  "url": "https://brechas.es/brecha/ledger-2026-01-05/"
+ },
+ {
+  "fecha": "2025-12-31",
+  "nombre": "Centauro Rent a Car",
+  "riesgo": "A",
+  "datos": "DNI, pasaporte y permiso",
+  "url": "https://brechas.es/brecha/centauro-2025-12-31/"
+ },
+ {
+  "fecha": "2025-12-27",
+  "nombre": "Notin",
+  "riesgo": "A",
+  "datos": "Posibles DNI y escrituras",
+  "url": "https://brechas.es/brecha/notin-2025-12-27/"
+ },
+ {
+  "fecha": "2025-12-11",
+  "nombre": "Coolmod",
+  "riesgo": "M",
+  "datos": "Nombre, teléfono y correo",
+  "url": "https://brechas.es/brecha/coolmod-2025-12-11/"
+ },
+ {
+  "fecha": "2025-12-09",
+  "nombre": "Vadequímica",
+  "riesgo": "MA",
+  "datos": "Datos de tarjeta bancaria",
+  "url": "https://brechas.es/brecha/vadequimica-2025-12-09/"
+ },
+ {
+  "fecha": "2025-12-09",
+  "nombre": "AEMPS",
+  "riesgo": "MA",
+  "datos": "Datos de salud de pacientes",
+  "url": "https://brechas.es/brecha/aemps-2025-12-09/"
+ },
+ {
+  "fecha": "2025-12-04",
+  "nombre": "Sprinter",
+  "riesgo": "A",
+  "datos": "DNI, contacto y domicilio",
+  "url": "https://brechas.es/brecha/sprinter-2025-12-04/"
+ },
+ {
+  "fecha": "2025-12-04",
+  "nombre": "Alcampo",
+  "riesgo": "M",
+  "datos": "Contacto e historial de compra",
+  "url": "https://brechas.es/brecha/alcampo-2025-12-04/"
+ },
+ {
+  "fecha": "2025-12-03",
+  "nombre": "Travel Club",
+  "riesgo": "M",
+  "datos": "Nombre, correo y nacimiento",
+  "url": "https://brechas.es/brecha/travelclub-2025-12-03/"
+ },
+ {
+  "fecha": "2025-11-30",
+  "nombre": "Gobierno de Canarias",
+  "riesgo": "M",
+  "datos": "Nombre y motivo del pleito laboral",
+  "url": "https://brechas.es/brecha/canarias-2025-11-30/"
+ },
+ {
+  "fecha": "2025-11-28",
+  "nombre": "Marlex",
+  "riesgo": "M",
+  "datos": "Datos sin confirmar",
+  "url": "https://brechas.es/brecha/marlex-2025-11-28/"
+ },
+ {
+  "fecha": "2025-11-28",
+  "nombre": "Iberia",
+  "riesgo": "M",
+  "datos": "Nombre, correo e Iberia Club",
+  "url": "https://brechas.es/brecha/iberia-2025-11-28/"
+ },
+ {
+  "fecha": "2025-11-28",
+  "nombre": "Fundación de la Universidad Autónoma de Madrid",
+  "riesgo": "A",
+  "datos": "DNI y cuenta bancaria",
+  "url": "https://brechas.es/brecha/fuam-2025-11-28/"
+ },
+ {
+  "fecha": "2025-11-11",
+  "nombre": "Ayuntamiento de Salamanca",
+  "riesgo": "A",
+  "datos": "DNI, dirección y contacto",
+  "url": "https://brechas.es/brecha/salamanca-2025-11-11/"
+ },
+ {
+  "fecha": "2025-11-07",
+  "nombre": "Federación Española de Baloncesto",
+  "riesgo": "A",
+  "datos": "Claves de clubes y árbitros",
+  "url": "https://brechas.es/brecha/feb-2025-11-07/"
+ },
+ {
+  "fecha": "2025-11-06",
+  "nombre": "UGT Servicios Públicos",
+  "riesgo": "M",
+  "datos": "Correos y contactos del sindicato",
+  "url": "https://brechas.es/brecha/ugtsp-2025-11-06/"
+ },
+ {
+  "fecha": "2025-11-06",
+  "nombre": "ING España",
+  "riesgo": "A",
+  "datos": "Posibles DNI, contacto e IBAN",
+  "url": "https://brechas.es/brecha/ing-2025-11-06/"
+ },
+ {
+  "fecha": "2025-11-05",
+  "nombre": "Generalitat de Catalunya",
+  "riesgo": "A",
+  "datos": "Nombre, DNI y cursos",
+  "url": "https://brechas.es/brecha/generalitat-2025-11-05/"
+ },
+ {
+  "fecha": "2025-10-23",
+  "nombre": "Bizum",
+  "riesgo": "M",
+  "datos": "Teléfono, nombre e iniciales",
+  "url": "https://brechas.es/brecha/bizum-2025-10-23/"
+ },
+ {
+  "fecha": "2025-10-20",
+  "nombre": "Servicios Financieros Carrefour",
+  "riesgo": "A",
+  "datos": "DNI y datos del préstamo",
+  "url": "https://brechas.es/brecha/financieracarrefour-2025-10-20/"
+ },
+ {
+  "fecha": "2025-10-15",
+  "nombre": "Mango",
+  "riesgo": "M",
+  "datos": "Nombre, correo y teléfono",
+  "url": "https://brechas.es/brecha/mango-2025-10-15/"
+ },
+ {
+  "fecha": "2025-10-14",
+  "nombre": "Ayuntamiento de la Vila Joiosa",
+  "riesgo": "A",
+  "datos": "DNI, nacimiento y padrón",
+  "url": "https://brechas.es/brecha/vilajoiosa-2025-10-14/"
+ },
+ {
+  "fecha": "2025-10-12",
+  "nombre": "Ayuntamiento de Burgos",
+  "riesgo": "MA",
+  "datos": "DNI, contacto y tarjeta parcial",
+  "url": "https://brechas.es/brecha/burgos-2025-10-12/"
+ },
+ {
+  "fecha": "2025-10-02",
+  "nombre": "Cruz Roja Española",
+  "riesgo": "A",
+  "datos": "Datos bancarios y de afiliación",
+  "url": "https://brechas.es/brecha/cruzroja-2025-10-02/"
+ },
+ {
+  "fecha": "2025-09-22",
+  "nombre": "Madrileña Red de Gas",
+  "riesgo": "M",
+  "datos": "Identidad, contacto y CUPS",
+  "url": "https://brechas.es/brecha/madrilenaredgas-2025-09-22/"
+ },
+ {
+  "fecha": "2025-09-19",
+  "nombre": "Atulado Energía",
+  "riesgo": "A",
+  "datos": "DNI, contrato e IBAN",
+  "url": "https://brechas.es/brecha/atulado-2025-09-19/"
+ },
+ {
+  "fecha": "2025-09-10",
+  "nombre": "PSOE",
+  "riesgo": "A",
+  "datos": "Usuario y contraseña",
+  "url": "https://brechas.es/brecha/psoe-2025-09-10/"
+ },
+ {
+  "fecha": "2025-09-09",
+  "nombre": "Plex",
+  "riesgo": "A",
+  "datos": "Correo, usuario y clave cifrada",
+  "url": "https://brechas.es/brecha/plex-2025-09-09/"
+ },
+ {
+  "fecha": "2025-08-27",
+  "nombre": "Consell Comarcal del Solsonès",
+  "riesgo": "M",
+  "datos": "Posibles datos de trámites",
+  "url": "https://brechas.es/brecha/solsones-2025-08-27/"
+ },
+ {
+  "fecha": "2025-08-27",
+  "nombre": "Grupo Bonatel",
+  "riesgo": "A",
+  "datos": "DNI y contacto de la plantilla",
+  "url": "https://brechas.es/brecha/grupobonatel-2025-08-27/"
+ },
+ {
+  "fecha": "2025-08-27",
+  "nombre": "Ayuntamiento de Elche",
+  "riesgo": "A",
+  "datos": "Datos de servicios municipales",
+  "url": "https://brechas.es/brecha/elche-2025-08-27/"
+ },
+ {
+  "fecha": "2025-08-05",
+  "nombre": "Pandora",
+  "riesgo": "M",
+  "datos": "Nombre y correo",
+  "url": "https://brechas.es/brecha/pandora-2025-08-05/"
+ },
+ {
+  "fecha": "2025-07-23",
+  "nombre": "Gobierno de Aragón",
+  "riesgo": "A",
+  "datos": "DNI, contacto y situación laboral",
+  "url": "https://brechas.es/brecha/aragon-2025-07-23/"
+ },
+ {
+  "fecha": "2025-06-27",
+  "nombre": "Ciudad Autónoma de Melilla",
+  "riesgo": "A",
+  "datos": "Claves y archivos compartidos",
+  "url": "https://brechas.es/brecha/melilla-2025-06-27/"
+ },
+ {
+  "fecha": "2025-06-26",
+  "nombre": "Educación de Castilla y León",
+  "riesgo": "A",
+  "datos": "DNI y contacto de familias",
+  "url": "https://brechas.es/brecha/educacioncyl-2025-06-26/"
+ },
+ {
+  "fecha": "2025-06-25",
+  "nombre": "ACCIÓ",
+  "riesgo": "M",
+  "datos": "Identidad y contacto",
+  "url": "https://brechas.es/brecha/accio-2025-06-25/"
+ },
+ {
+  "fecha": "2025-06-13",
+  "nombre": "Asefa",
+  "riesgo": "MA",
+  "datos": "Contacto, IBAN y datos de salud",
+  "url": "https://brechas.es/brecha/asefa-2025-06-13/"
+ },
+ {
+  "fecha": "2025-06-11",
+  "nombre": "Clarity Energy",
+  "riesgo": "A",
+  "datos": "Identidad, contacto e IBAN",
+  "url": "https://brechas.es/brecha/clarity-2025-06-11/"
+ },
+ {
+  "fecha": "2025-06-05",
+  "nombre": "InfoJobs",
+  "riesgo": "M",
+  "datos": "Contacto y perfil laboral",
+  "url": "https://brechas.es/brecha/infojobs-2025-06-05/"
+ },
+ {
+  "fecha": "2025-06-04",
+  "nombre": "Carrefour",
+  "riesgo": "A",
+  "datos": "DNI, contacto y credenciales",
+  "url": "https://brechas.es/brecha/carrefour-2025-06-04/"
+ },
+ {
+  "fecha": "2025-06-04",
+  "nombre": "Alvea Soluciones Tecnológicas",
+  "riesgo": "A",
+  "datos": "Nombre y DNI de candidatos",
+  "url": "https://brechas.es/brecha/alvea-2025-06-04/"
+ },
+ {
+  "fecha": "2025-05-28",
+  "nombre": "Ayuntamiento de Níjar",
+  "riesgo": "M",
+  "datos": "Datos sin confirmar",
+  "url": "https://brechas.es/brecha/nijar-2025-05-28/"
+ },
+ {
+  "fecha": "2025-05-28",
+  "nombre": "Adidas",
+  "riesgo": "M",
+  "datos": "Contacto, sexo y nacimiento",
+  "url": "https://brechas.es/brecha/adidas-2025-05-28/"
+ },
+ {
+  "fecha": "2025-05-26",
+  "nombre": "Boston Scientific",
+  "riesgo": "M",
+  "datos": "Datos personales sin detallar",
+  "url": "https://brechas.es/brecha/bostonscientific-2025-05-26/"
+ },
+ {
+  "fecha": "2025-05-21",
+  "nombre": "Senado",
+  "riesgo": "M",
+  "datos": "Portafirmas y documentos internos",
+  "url": "https://brechas.es/brecha/senado-2025-05-21/"
+ },
+ {
+  "fecha": "2025-05-21",
+  "nombre": "RC Deportivo",
+  "riesgo": "M",
+  "datos": "Identidad y contacto",
+  "url": "https://brechas.es/brecha/deportivo-2025-05-21/"
+ },
+ {
+  "fecha": "2025-05-17",
+  "nombre": "CableMóvil (Xfera Móviles)",
+  "riesgo": "M",
+  "datos": "Identidad y contacto",
+  "url": "https://brechas.es/brecha/cablemovil-2025-05-17/"
+ },
+ {
+  "fecha": "2025-05-08",
+  "nombre": "Clece Seguridad",
+  "riesgo": "A",
+  "datos": "DNI y control penitenciario",
+  "url": "https://brechas.es/brecha/cleceseguridad-2025-05-08/"
+ },
+ {
+  "fecha": "2025-05-05",
+  "nombre": "Audax Renovables",
+  "riesgo": "A",
+  "datos": "Contacto, contrato e IBAN",
+  "url": "https://brechas.es/brecha/audax-2025-05-05/"
+ },
+ {
+  "fecha": "2025-05-01",
+  "nombre": "Principado de Asturias",
+  "riesgo": "A",
+  "datos": "DNI, domicilio y prestación",
+  "url": "https://brechas.es/brecha/asturias-2025-05-01/"
+ },
+ {
+  "fecha": "2025-04-29",
+  "nombre": "Ayuntamiento de Beniparrell",
+  "riesgo": "MA",
+  "datos": "DNI, contacto y salud",
+  "url": "https://brechas.es/brecha/beniparrell-2025-04-29/"
+ },
+ {
+  "fecha": "2025-04-24",
+  "nombre": "Indigo",
+  "riesgo": "M",
+  "datos": "Contacto, dirección y matrícula",
+  "url": "https://brechas.es/brecha/indigo-2025-04-24/"
+ },
+ {
+  "fecha": "2025-04-23",
+  "nombre": "Aigües de Mataró",
+  "riesgo": "A",
+  "datos": "DNI, IBAN y exclusión social",
+  "url": "https://brechas.es/brecha/aiguesmataro-2025-04-23/"
+ },
+ {
+  "fecha": "2025-04-16",
+  "nombre": "Ertzaintza",
+  "riesgo": "A",
+  "datos": "Foto, nombre y ficha policial",
+  "url": "https://brechas.es/brecha/ertzaintza-2025-04-16/"
+ },
+ {
+  "fecha": "2025-04-10",
+  "nombre": "Coop57",
+  "riesgo": "A",
+  "datos": "Identidad, claves y movimientos",
+  "url": "https://brechas.es/brecha/coop57-2025-04-10/"
+ },
+ {
+  "fecha": "2025-04-08",
+  "nombre": "ATA",
+  "riesgo": "M",
+  "datos": "Nombre, contacto y nacimiento",
+  "url": "https://brechas.es/brecha/ata-2025-04-08/"
+ },
+ {
+  "fecha": "2025-04-07",
+  "nombre": "Pere Claver Grup",
+  "riesgo": "A",
+  "datos": "Datos de 180 personas atendidas",
+  "url": "https://brechas.es/brecha/pereclaver-2025-04-07/"
+ },
+ {
+  "fecha": "2025-04-04",
+  "nombre": "Servicio Andaluz de Salud",
+  "riesgo": "A",
+  "datos": "Nombre, contacto y parte del DNI",
+  "url": "https://brechas.es/brecha/sas-2025-04-04/"
+ },
+ {
+  "fecha": "2025-04-04",
+  "nombre": "RESA",
+  "riesgo": "A",
+  "datos": "DNI, contacto e IBAN",
+  "url": "https://brechas.es/brecha/resa-2025-04-04/"
+ },
+ {
+  "fecha": "2025-03-27",
+  "nombre": "Medano4you",
+  "riesgo": "M",
+  "datos": "Contacto y reserva",
+  "url": "https://brechas.es/brecha/medano4you-2025-03-27/"
+ },
+ {
+  "fecha": "2025-03-27",
+  "nombre": "Hospital Clínic de Barcelona",
+  "riesgo": "MA",
+  "datos": "Correo y dato de cirugía",
+  "url": "https://brechas.es/brecha/hospitalclinic-2025-03-27/"
+ },
+ {
+  "fecha": "2025-03-27",
+  "nombre": "Consum",
+  "riesgo": "M",
+  "datos": "Nombre y correo",
+  "url": "https://brechas.es/brecha/consum-2025-03-27/"
+ },
+ {
+  "fecha": "2025-03-24",
+  "nombre": "Ayuntamiento de Santiago-Pontones",
+  "riesgo": "A",
+  "datos": "Nóminas de empleados",
+  "url": "https://brechas.es/brecha/santiagopontones-2025-03-24/"
+ },
+ {
+  "fecha": "2025-03-20",
+  "nombre": "Hospital Los Madroños",
+  "riesgo": "MA",
+  "datos": "Historial clínico y DNI",
+  "url": "https://brechas.es/brecha/losmadronos-2025-03-20/"
+ },
+ {
+  "fecha": "2025-03-19",
+  "nombre": "Agencia EFE",
+  "riesgo": "M",
+  "datos": "Directorio corporativo",
+  "url": "https://brechas.es/brecha/efe-2025-03-19/"
+ },
+ {
+  "fecha": "2025-03-18",
+  "nombre": "Ayuntamiento de Parets del Vallès",
+  "riesgo": "M",
+  "datos": "Nombre y nacimiento de menores",
+  "url": "https://brechas.es/brecha/paretsdelvalles-2025-03-18/"
+ },
+ {
+  "fecha": "2025-03-14",
+  "nombre": "Fundación SEOM",
+  "riesgo": "MA",
+  "datos": "Correo, móvil y datos de salud",
+  "url": "https://brechas.es/brecha/seom-2025-03-14/"
+ },
+ {
+  "fecha": "2025-03-10",
+  "nombre": "Yoigo",
+  "riesgo": "A",
+  "datos": "Identidad, contacto y banco",
+  "url": "https://brechas.es/brecha/yoigo-2025-03-10/"
+ },
+ {
+  "fecha": "2025-03-06",
+  "nombre": "Generali",
+  "riesgo": "A",
+  "datos": "DNI, contacto e IBAN",
+  "url": "https://brechas.es/brecha/generali-2025-03-06/"
+ },
+ {
+  "fecha": "2025-03-06",
+  "nombre": "Ayuntamiento de Aguilar de la Frontera",
+  "riesgo": "A",
+  "datos": "Datos de multas de tráfico",
+  "url": "https://brechas.es/brecha/aguilardelafrontera-2025-03-06/"
+ },
+ {
+  "fecha": "2025-03-04",
+  "nombre": "GETECCU",
+  "riesgo": "MA",
+  "datos": "Contacto y datos de salud",
+  "url": "https://brechas.es/brecha/geteccu-2025-03-04/"
+ },
+ {
+  "fecha": "2025-03-03",
+  "nombre": "Ibermutua",
+  "riesgo": "MA",
+  "datos": "Bajas laborales y NIF",
+  "url": "https://brechas.es/brecha/ibermutua-2025-03-03/"
+ },
+ {
+  "fecha": "2025-03-03",
+  "nombre": "Comisiones Obreras",
+  "riesgo": "A",
+  "datos": "DNI, nóminas y claves",
+  "url": "https://brechas.es/brecha/ccoo-2025-03-03/"
+ },
+ {
+  "fecha": "2025-03-02",
+  "nombre": "El Corte Inglés",
+  "riesgo": "A",
+  "datos": "Contacto y tarjeta de compra",
+  "url": "https://brechas.es/brecha/elcorteingles-2025-03-02/"
+ },
+ {
+  "fecha": "2025-02-20",
+  "nombre": "Club Rápido de Bouzas",
+  "riesgo": "A",
+  "datos": "DNI, domicilio y foto de menores",
+  "url": "https://brechas.es/brecha/rapidodebouzas-2025-02-20/"
+ },
+ {
+  "fecha": "2025-02-17",
+  "nombre": "Recetario de Thermomix",
+  "riesgo": "M",
+  "datos": "Contacto, dirección y nacimiento",
+  "url": "https://brechas.es/brecha/recetario-2025-02-17/"
+ },
+ {
+  "fecha": "2025-02-13",
+  "nombre": "Grupo Caja Rural",
+  "riesgo": "A",
+  "datos": "Datos personales y financieros",
+  "url": "https://brechas.es/brecha/cajarural-2025-02-13/"
+ },
+ {
+  "fecha": "2025-02-11",
+  "nombre": "DKV Seguros",
+  "riesgo": "A",
+  "datos": "DNI, contacto y nacimiento",
+  "url": "https://brechas.es/brecha/dkv-2025-02-11/"
+ },
+ {
+  "fecha": "2025-01-24",
+  "nombre": "Ministerio de Defensa",
+  "riesgo": "M",
+  "datos": "Nombre y correo profesional",
+  "url": "https://brechas.es/brecha/defensa-2025-01-24/"
+ },
+ {
+  "fecha": "2025-01-22",
+  "nombre": "HOFF",
+  "riesgo": "M",
+  "datos": "Contacto e historial de pedidos",
+  "url": "https://brechas.es/brecha/hoff-2025-01-22/"
+ },
+ {
+  "fecha": "2025-01-14",
+  "nombre": "Asisa",
+  "riesgo": "A",
+  "datos": "Nombre, DNI e IBAN",
+  "url": "https://brechas.es/brecha/asisa-2025-01-14/"
+ },
+ {
+  "fecha": "2025-01-12",
+  "nombre": "CI Postal",
+  "riesgo": "M",
+  "datos": "Nombre y dirección postal",
+  "url": "https://brechas.es/brecha/cipostal-2025-01-12/"
+ },
+ {
+  "fecha": "2025-01-10",
+  "nombre": "Telefónica",
+  "riesgo": "M",
+  "datos": "Nombre y correo de plantilla",
+  "url": "https://brechas.es/brecha/telefonica-2025-01-10/"
+ },
+ {
+  "fecha": "2025-01-03",
+  "nombre": "Terravision",
+  "riesgo": "A",
+  "datos": "Correo, clave y algún domicilio",
+  "url": "https://brechas.es/brecha/terravision-2025-01-03/"
+ },
+ {
+  "fecha": "2024-12-12",
+  "nombre": "CNMC",
+  "riesgo": "M",
+  "datos": "Datos identificativos de líneas",
+  "url": "https://brechas.es/brecha/cnmc-2024-12-12/"
+ },
+ {
+  "fecha": "2024-12-05",
+  "nombre": "Siacyl",
+  "riesgo": "A",
+  "datos": "NIF, dirección y contacto",
+  "url": "https://brechas.es/brecha/siacyl-2024-12-05/"
+ },
+ {
+  "fecha": "2024-12-02",
+  "nombre": "Dimagaza",
+  "riesgo": "M",
+  "datos": "Nombre y despido de empleados",
+  "url": "https://brechas.es/brecha/dimagaza-2024-12-02/"
+ },
+ {
+  "fecha": "2024-11-29",
+  "nombre": "Infortisa",
+  "riesgo": "A",
+  "datos": "Contacto, NIF y cuenta bancaria",
+  "url": "https://brechas.es/brecha/infortisa-2024-11-29/"
+ },
+ {
+  "fecha": "2024-11-28",
+  "nombre": "Registro Andaluz de Identificación Animal",
+  "riesgo": "A",
+  "datos": "DNI, dirección y contacto",
+  "url": "https://brechas.es/brecha/raia-2024-11-28/"
+ },
+ {
+  "fecha": "2024-11-21",
+  "nombre": "La Meva Salut",
+  "riesgo": "MA",
+  "datos": "Acceso a un portal de salud",
+  "url": "https://brechas.es/brecha/lamevasalut-2024-11-21/"
+ },
+ {
+  "fecha": "2024-11-05",
+  "nombre": "Egarsat",
+  "riesgo": "MA",
+  "datos": "DNI, empresa y datos de salud",
+  "url": "https://brechas.es/brecha/egarsat-2024-11-05/"
+ },
+ {
+  "fecha": "2024-11-03",
+  "nombre": "Federación de Colombicultura de Castilla-La Mancha",
+  "riesgo": "A",
+  "datos": "DNI y fecha de nacimiento",
+  "url": "https://brechas.es/brecha/colombiculturaclm-2024-11-03/"
+ },
+ {
+  "fecha": "2024-10-10",
+  "nombre": "Pelayo",
+  "riesgo": "A",
+  "datos": "DNI, domicilio y contacto",
+  "url": "https://brechas.es/brecha/pelayo-2024-10-10/"
+ },
+ {
+  "fecha": "2024-10-08",
+  "nombre": "Tendam",
+  "riesgo": "A",
+  "datos": "DNI y datos de contacto",
+  "url": "https://brechas.es/brecha/tendam-2024-10-08/"
+ },
+ {
+  "fecha": "2024-10-01",
+  "nombre": "Ibermutua",
+  "riesgo": "A",
+  "datos": "DNI, correo y cuenta bancaria",
+  "url": "https://brechas.es/brecha/ibermutua-2024-10-01/"
+ },
+ {
+  "fecha": "2024-09-27",
+  "nombre": "Mutua Madrileña",
+  "riesgo": "M",
+  "datos": "Identificación y contacto",
+  "url": "https://brechas.es/brecha/mutuamadrilena-2024-09-27/"
+ },
+ {
+  "fecha": "2024-09-27",
+  "nombre": "Junta de Andalucía",
+  "riesgo": "A",
+  "datos": "DNI y dirección de parejas",
+  "url": "https://brechas.es/brecha/juntaandalucia-2024-09-27/"
+ },
+ {
+  "fecha": "2024-09-27",
+  "nombre": "Ayuntamiento de Cádiz",
+  "riesgo": "A",
+  "datos": "Nombre y DNI de autónomos",
+  "url": "https://brechas.es/brecha/cadiz-2024-09-27/"
+ },
+ {
+  "fecha": "2024-09-26",
+  "nombre": "Active Seguros",
+  "riesgo": "MA",
+  "datos": "DNI, salud y cuenta bancaria",
+  "url": "https://brechas.es/brecha/activeseguros-2024-09-26/"
+ },
+ {
+  "fecha": "2024-09-19",
+  "nombre": "Repsol",
+  "riesgo": "A",
+  "datos": "DNI, domicilio y CUPS",
+  "url": "https://brechas.es/brecha/repsol-2024-09-19/"
+ },
+ {
+  "fecha": "2024-09-13",
+  "nombre": "Ayuntamiento de Vélez-Rubio",
+  "riesgo": "A",
+  "datos": "Datos de multas de tráfico",
+  "url": "https://brechas.es/brecha/velezrubio-2024-09-13/"
+ },
+ {
+  "fecha": "2024-09-11",
+  "nombre": "Junta de Andalucía",
+  "riesgo": "A",
+  "datos": "Nombre y DNI de familias",
+  "url": "https://brechas.es/brecha/juntaandalucia-2024-09-11/"
+ },
+ {
+  "fecha": "2024-09-10",
+  "nombre": "Universidad Pontificia de Salamanca",
+  "riesgo": "M",
+  "datos": "Contacto, titulación y empleo",
+  "url": "https://brechas.es/brecha/upsa-2024-09-10/"
+ },
+ {
+  "fecha": "2024-09-10",
+  "nombre": "Ayuntamiento de Mairena del Aljarafe",
+  "riesgo": "A",
+  "datos": "Nóminas de empleados",
+  "url": "https://brechas.es/brecha/mairenadelaljarafe-2024-09-10/"
+ },
+ {
+  "fecha": "2024-09-02",
+  "nombre": "Real Federación Española de Balonmano",
+  "riesgo": "M",
+  "datos": "Datos de federados sin detallar",
+  "url": "https://brechas.es/brecha/rfebm-2024-09-02/"
+ },
+ {
+  "fecha": "2024-08-30",
+  "nombre": "Lookiero",
+  "riesgo": "M",
+  "datos": "Contacto y dirección postal",
+  "url": "https://brechas.es/brecha/lookiero-2024-08-30/"
+ },
+ {
+  "fecha": "2024-08-16",
+  "nombre": "Uniqlo",
+  "riesgo": "A",
+  "datos": "Nóminas, DNI y cuenta bancaria",
+  "url": "https://brechas.es/brecha/uniqlo-2024-08-16/"
+ },
+ {
+  "fecha": "2024-08-13",
+  "nombre": "Real Federación Española de Ciclismo",
+  "riesgo": "A",
+  "datos": "DNI, foto, domicilio y contacto",
+  "url": "https://brechas.es/brecha/rfec-2024-08-13/"
+ },
+ {
+  "fecha": "2024-08-07",
+  "nombre": "RTVE",
+  "riesgo": "A",
+  "datos": "DNI, justificantes y cuenta",
+  "url": "https://brechas.es/brecha/rtve-2024-08-07/"
+ },
+ {
+  "fecha": "2024-08-05",
+  "nombre": "Servicio Andaluz de Salud",
+  "riesgo": "A",
+  "datos": "DNI y claves de profesionales",
+  "url": "https://brechas.es/brecha/sas-2024-08-05/"
+ },
+ {
+  "fecha": "2024-07-20",
+  "nombre": "Vitaldent",
+  "riesgo": "MA",
+  "datos": "Posibles datos de pacientes",
+  "url": "https://brechas.es/brecha/vitaldent-2024-07-20/"
+ },
+ {
+  "fecha": "2024-07-16",
+  "nombre": "Barnaclínic",
+  "riesgo": "MA",
+  "datos": "Diagnósticos y pruebas médicas",
+  "url": "https://brechas.es/brecha/barnaclinic-2024-07-16/"
+ },
+ {
+  "fecha": "2024-07-12",
+  "nombre": "Servicio Andaluz de Salud",
+  "riesgo": "MA",
+  "datos": "Datos clínicos de pacientes",
+  "url": "https://brechas.es/brecha/sas-2024-07-12/"
+ },
+ {
+  "fecha": "2024-07-12",
+  "nombre": "Lopesan",
+  "riesgo": "A",
+  "datos": "DNI o pasaporte, contacto y firma",
+  "url": "https://brechas.es/brecha/lopesan-2024-07-12/"
+ },
+ {
+  "fecha": "2024-07-12",
+  "nombre": "Ayuntamiento de Jerez",
+  "riesgo": "A",
+  "datos": "Datos de ciudadanos y menores",
+  "url": "https://brechas.es/brecha/jerez-2024-07-12/"
+ },
+ {
+  "fecha": "2024-07-03",
+  "nombre": "TotalEnergies",
+  "riesgo": "A",
+  "datos": "DNI, contacto y datos bancarios",
+  "url": "https://brechas.es/brecha/totalenergies-2024-07-03/"
+ },
+ {
+  "fecha": "2024-07-02",
+  "nombre": "AXA Real Estate IM",
+  "riesgo": "A",
+  "datos": "Datos personales y de pago",
+  "url": "https://brechas.es/brecha/axaim-2024-07-02/"
+ },
+ {
+  "fecha": "2024-07-01",
+  "nombre": "GARSA",
+  "riesgo": "A",
+  "datos": "DNI, IBAN y contacto",
+  "url": "https://brechas.es/brecha/garsa-2024-07-01/"
+ },
+ {
+  "fecha": "2024-06-27",
+  "nombre": "Endesa",
+  "riesgo": "A",
+  "datos": "Datos de contrato y cuenta",
+  "url": "https://brechas.es/brecha/endesa-2024-06-27/"
+ },
+ {
+  "fecha": "2024-06-19",
+  "nombre": "Coinsoft (CIS21)",
+  "riesgo": "A",
+  "datos": "DNI, nóminas y cuenta",
+  "url": "https://brechas.es/brecha/cis21-2024-06-19/"
+ },
+ {
+  "fecha": "2024-06-17",
+  "nombre": "Esquerra Republicana (ERC)",
+  "riesgo": "A",
+  "datos": "DNI, dirección y contacto",
+  "url": "https://brechas.es/brecha/erc-2024-06-17/"
+ },
+ {
+  "fecha": "2024-06-14",
+  "nombre": "Ayuntamiento de Calvià",
+  "riesgo": "A",
+  "datos": "Datos, claves y pagos publicados",
+  "url": "https://brechas.es/brecha/calvia-2024-06-14/"
+ },
+ {
+  "fecha": "2024-06-12",
+  "nombre": "SEUR",
+  "riesgo": "M",
+  "datos": "Nombre, dirección, correo y tel.",
+  "url": "https://brechas.es/brecha/seur-2024-06-12/"
+ },
+ {
+  "fecha": "2024-06-12",
+  "nombre": "Ayuntamiento de Sant Climent de Llobregat",
+  "riesgo": "A",
+  "datos": "DNI de miembros de mesas",
+  "url": "https://brechas.es/brecha/santclimentdellobregat-2024-06-12/"
+ },
+ {
+  "fecha": "2024-06-12",
+  "nombre": "Ayuntamiento de Breda",
+  "riesgo": "A",
+  "datos": "DNI de miembros de mesas",
+  "url": "https://brechas.es/brecha/breda-2024-06-12/"
+ },
+ {
+  "fecha": "2024-06-04",
+  "nombre": "Ayesa",
+  "riesgo": "A",
+  "datos": "DNI, pasaporte y datos laborales",
+  "url": "https://brechas.es/brecha/ayesa-2024-06-04/"
+ },
+ {
+  "fecha": "2024-06-03",
+  "nombre": "Pillow Hotels",
+  "riesgo": "M",
+  "datos": "Nombre, contacto y reserva",
+  "url": "https://brechas.es/brecha/pillowhotels-2024-06-03/"
+ },
+ {
+  "fecha": "2024-05-31",
+  "nombre": "Medios de Prevención Externos",
+  "riesgo": "MA",
+  "datos": "Reconocimientos médicos",
+  "url": "https://brechas.es/brecha/mpepalma-2024-05-31/"
+ },
+ {
+  "fecha": "2024-05-31",
+  "nombre": "Dirección General de Tráfico",
+  "riesgo": "M",
+  "datos": "Posibles datos de titulares",
+  "url": "https://brechas.es/brecha/dgt-2024-05-31/"
+ },
+ {
+  "fecha": "2024-05-31",
+  "nombre": "Decathlon",
+  "riesgo": "B",
+  "datos": "Correos de empleados",
+  "url": "https://brechas.es/brecha/decathlon-2024-05-31/"
+ },
+ {
+  "fecha": "2024-05-29",
+  "nombre": "Iberdrola",
+  "riesgo": "A",
+  "datos": "Nombre, DNI y contacto",
+  "url": "https://brechas.es/brecha/iberdrola-2024-05-29/"
+ },
+ {
+  "fecha": "2024-05-17",
+  "nombre": "Avatel",
+  "riesgo": "MA",
+  "datos": "DNI, contacto y medios de pago",
+  "url": "https://brechas.es/brecha/avatel-2024-05-17/"
+ },
+ {
+  "fecha": "2024-05-16",
+  "nombre": "Conferencia Episcopal Española",
+  "riesgo": "A",
+  "datos": "Identidad de víctimas de abusos",
+  "url": "https://brechas.es/brecha/conferenciaepiscopal-2024-05-16/"
+ },
+ {
+  "fecha": "2024-05-16",
+  "nombre": "Codeoscopic",
+  "riesgo": "A",
+  "datos": "NIF, contacto y cuenta bancaria",
+  "url": "https://brechas.es/brecha/codeoscopic-2024-05-16/"
+ },
+ {
+  "fecha": "2024-05-14",
+  "nombre": "Banco Santander",
+  "riesgo": "M",
+  "datos": "Datos de clientes y empleados",
+  "url": "https://brechas.es/brecha/santander-2024-05-14/"
+ },
+ {
+  "fecha": "2024-05-10",
+  "nombre": "Universidad Complutense de Madrid",
+  "riesgo": "A",
+  "datos": "DNI, contacto y titulación",
+  "url": "https://brechas.es/brecha/ucm-2024-05-10/"
+ },
+ {
+  "fecha": "2024-05-10",
+  "nombre": "Dentalcuadros BCN",
+  "riesgo": "MA",
+  "datos": "Datos de salud y DNI",
+  "url": "https://brechas.es/brecha/dentalcuadros-2024-05-10/"
+ },
+ {
+  "fecha": "2024-05-08",
+  "nombre": "Vivus",
+  "riesgo": "A",
+  "datos": "DNI, IBAN y contacto",
+  "url": "https://brechas.es/brecha/vivus-2024-05-08/"
+ },
+ {
+  "fecha": "2024-05-03",
+  "nombre": "Synergym",
+  "riesgo": "A",
+  "datos": "DNI, contacto y nacimiento",
+  "url": "https://brechas.es/brecha/synergym-2024-05-03/"
+ },
+ {
+  "fecha": "2024-05-03",
+  "nombre": "Provis",
+  "riesgo": "A",
+  "datos": "DNI, contacto e IBAN",
+  "url": "https://brechas.es/brecha/provis-2024-05-03/"
+ },
+ {
+  "fecha": "2024-05-03",
+  "nombre": "Moonton",
+  "riesgo": "M",
+  "datos": "Nombre, correo e IP",
+  "url": "https://brechas.es/brecha/moonton-2024-05-03/"
+ },
+ {
+  "fecha": "2024-04-29",
+  "nombre": "Universidad de Alicante",
+  "riesgo": "A",
+  "datos": "DNI, correo y clave cifrada",
+  "url": "https://brechas.es/brecha/ua-2024-04-29/"
+ },
+ {
+  "fecha": "2024-04-29",
+  "nombre": "Tucasa.com",
+  "riesgo": "A",
+  "datos": "Contacto, nacimiento y claves",
+  "url": "https://brechas.es/brecha/tucasa-2024-04-29/"
+ },
+ {
+  "fecha": "2024-04-17",
+  "nombre": "Xunta de Galicia",
+  "riesgo": "A",
+  "datos": "Nombre, deudas y ayudas",
+  "url": "https://brechas.es/brecha/xunta-2024-04-17/"
+ },
+ {
+  "fecha": "2024-04-17",
+  "nombre": "Ocine",
+  "riesgo": "A",
+  "datos": "Nombre, contacto y DNI",
+  "url": "https://brechas.es/brecha/ocine-2024-04-17/"
+ },
+ {
+  "fecha": "2024-04-16",
+  "nombre": "Medios de Prevención Externos Sur",
+  "riesgo": "MA",
+  "datos": "Reconocimientos médicos y TIP",
+  "url": "https://brechas.es/brecha/mpe-2024-04-16/"
+ },
+ {
+  "fecha": "2024-04-14",
+  "nombre": "Ayuntamiento de Llucmajor",
+  "riesgo": "M",
+  "datos": "Nombre y absentismo laboral",
+  "url": "https://brechas.es/brecha/llucmajor-2024-04-14/"
+ },
+ {
+  "fecha": "2024-04-13",
+  "nombre": "EVO Banco",
+  "riesgo": "A",
+  "datos": "DNI, IBAN e ingresos",
+  "url": "https://brechas.es/brecha/evobanco-2024-04-13/"
+ },
+ {
+  "fecha": "2024-04-09",
+  "nombre": "Urquía & Bas",
+  "riesgo": "M",
+  "datos": "Datos de clientes de seguros",
+  "url": "https://brechas.es/brecha/urquiabas-2024-04-09/"
+ },
+ {
+  "fecha": "2024-04-09",
+  "nombre": "Catastro de Navarra",
+  "riesgo": "M",
+  "datos": "Datos catastrales sin detallar",
+  "url": "https://brechas.es/brecha/catastronavarra-2024-04-09/"
+ },
+ {
+  "fecha": "2024-04-08",
+  "nombre": "Afianza",
+  "riesgo": "A",
+  "datos": "Documentos de un caso penal",
+  "url": "https://brechas.es/brecha/afianza-2024-04-08/"
+ },
+ {
+  "fecha": "2024-04-01",
+  "nombre": "Ayuntamiento de Valencia",
+  "riesgo": "A",
+  "datos": "Nombre, DNI y dirección",
+  "url": "https://brechas.es/brecha/valencia-2024-04-01/"
+ },
+ {
+  "fecha": "2024-03-31",
+  "nombre": "Ayuntamiento de Torre Pacheco",
+  "riesgo": "M",
+  "datos": "Datos de vecinos sin detallar",
+  "url": "https://brechas.es/brecha/torrepacheco-2024-03-31/"
+ },
+ {
+  "fecha": "2024-03-27",
+  "nombre": "Podemos",
+  "riesgo": "M",
+  "datos": "Datos de inscritos en el partido",
+  "url": "https://brechas.es/brecha/podemos-2024-03-27/"
+ },
+ {
+  "fecha": "2024-03-22",
+  "nombre": "Air Europa",
+  "riesgo": "A",
+  "datos": "DNI, pasaporte y contacto",
+  "url": "https://brechas.es/brecha/aireuropa-2024-03-22/"
+ },
+ {
+  "fecha": "2024-03-18",
+  "nombre": "FIATC Seguros",
+  "riesgo": "M",
+  "datos": "Datos de clientes sin detallar",
+  "url": "https://brechas.es/brecha/fiatc-2024-03-18/"
+ },
+ {
+  "fecha": "2024-03-14",
+  "nombre": "Ayuntamiento de Mora",
+  "riesgo": "M",
+  "datos": "Expedientes municipales",
+  "url": "https://brechas.es/brecha/mora-2024-03-14/"
+ },
+ {
+  "fecha": "2024-03-14",
+  "nombre": "Dirección General de Tráfico",
+  "riesgo": "M",
+  "datos": "Nombre, dirección y vehículo",
+  "url": "https://brechas.es/brecha/dgt-2024-03-14/"
+ },
+ {
+  "fecha": "2024-03-04",
+  "nombre": "Laooal Vecindario",
+  "riesgo": "MA",
+  "datos": "Fotos íntimas de pacientes",
+  "url": "https://brechas.es/brecha/laooal-2024-03-04/"
+ },
+ {
+  "fecha": "2024-02-16",
+  "nombre": "Eléctrica Moro Benito",
+  "riesgo": "M",
+  "datos": "Titular, dirección y CUPS",
+  "url": "https://brechas.es/brecha/electricamorobenito-2024-02-16/"
+ },
+ {
+  "fecha": "2024-02-16",
+  "nombre": "Eléctrica Huebra",
+  "riesgo": "M",
+  "datos": "Titular, dirección y CUPS",
+  "url": "https://brechas.es/brecha/electricahuebra-2024-02-16/"
+ },
+ {
+  "fecha": "2024-02-15",
+  "nombre": "Mossos d’Esquadra",
+  "riesgo": "M",
+  "datos": "Identificación y teléfono",
+  "url": "https://brechas.es/brecha/mossos-2024-02-15/"
+ },
+ {
+  "fecha": "2024-02-14",
+  "nombre": "Consorcio de Transportes de Madrid",
+  "riesgo": "M",
+  "datos": "Contacto y compras de títulos",
+  "url": "https://brechas.es/brecha/crtm-2024-02-14/"
+ },
+ {
+  "fecha": "2024-02-13",
+  "nombre": "Scouts Independientes de Madrid",
+  "riesgo": "MA",
+  "datos": "Fichas médicas y DNI de menores",
+  "url": "https://brechas.es/brecha/scoutsmadrid-2024-02-13/"
+ },
+ {
+  "fecha": "2024-02-02",
+  "nombre": "FUDEN y SATSE",
+  "riesgo": "A",
+  "datos": "Contacto y copias del DNI",
+  "url": "https://brechas.es/brecha/fuden-2024-02-02/"
+ },
+ {
+  "fecha": "2024-02-01",
+  "nombre": "Ayuntamiento de Sant Antoni de Portmany",
+  "riesgo": "M",
+  "datos": "Datos sin confirmar",
+  "url": "https://brechas.es/brecha/santantoni-2024-02-01/"
+ },
+ {
+  "fecha": "2024-01-20",
+  "nombre": "Douglas",
+  "riesgo": "M",
+  "datos": "Datos de clientes sin detallar",
+  "url": "https://brechas.es/brecha/douglas-2024-01-20/"
+ },
+ {
+  "fecha": "2024-01-17",
+  "nombre": "Lanbide",
+  "riesgo": "A",
+  "datos": "Nombre, DNI y teléfono",
+  "url": "https://brechas.es/brecha/lanbide-2024-01-17/"
+ },
+ {
+  "fecha": "2024-01-12",
+  "nombre": "Unicaja",
+  "riesgo": "A",
+  "datos": "Extractos de otros clientes",
+  "url": "https://brechas.es/brecha/unicaja-2024-01-12/"
+ },
+ {
+  "fecha": "2023-12-19",
+  "nombre": "Diseños Hermanas Ortiz Cañón",
+  "riesgo": "A",
+  "datos": "Contacto, dirección y contraseña",
+  "url": "https://brechas.es/brecha/hermanasortizcanon-2023-12-19/"
+ },
+ {
+  "fecha": "2023-12-18",
+  "nombre": "Emagister",
+  "riesgo": "M",
+  "datos": "Contacto, nacimiento y domicilio",
+  "url": "https://brechas.es/brecha/emagister-2023-12-18/"
+ },
+ {
+  "fecha": "2023-12-15",
+  "nombre": "Xunta de Galicia",
+  "riesgo": "M",
+  "datos": "Nombre y acta de infracción",
+  "url": "https://brechas.es/brecha/xunta-2023-12-15/"
+ },
+ {
+  "fecha": "2023-12-14",
+  "nombre": "Reus Mobilitat i Serveis y Reus Transport",
+  "riesgo": "A",
+  "datos": "DNI, matrícula y cuenta",
+  "url": "https://brechas.es/brecha/reusmobilitattransport-2023-12-14/"
+ },
+ {
+  "fecha": "2023-12-14",
+  "nombre": "EasyPark",
+  "riesgo": "A",
+  "datos": "Contacto y parte del IBAN",
+  "url": "https://brechas.es/brecha/easypark-2023-12-14/"
+ },
+ {
+  "fecha": "2023-12-05",
+  "nombre": "Endesa",
+  "riesgo": "A",
+  "datos": "DNI, cuenta bancaria y consumo",
+  "url": "https://brechas.es/brecha/endesa-2023-12-05/"
+ },
+ {
+  "fecha": "2023-11-23",
+  "nombre": "Vodafone",
+  "riesgo": "M",
+  "datos": "Correo y, en parte, nombre",
+  "url": "https://brechas.es/brecha/vodafone-2023-11-23/"
+ },
+ {
+  "fecha": "2023-11-22",
+  "nombre": "Vodafone",
+  "riesgo": "A",
+  "datos": "DNI, contacto y cuenta bancaria",
+  "url": "https://brechas.es/brecha/vodafone-2023-11-22/"
+ },
+ {
+  "fecha": "2023-11-22",
+  "nombre": "Ayuntamiento de Ripollet",
+  "riesgo": "A",
+  "datos": "DNI de miembros de mesas",
+  "url": "https://brechas.es/brecha/ripollet-2023-11-22/"
+ },
+ {
+  "fecha": "2023-11-22",
+  "nombre": "Institut Català de la Salut",
+  "riesgo": "MA",
+  "datos": "Discapacidad de aspirantes",
+  "url": "https://brechas.es/brecha/ics-2023-11-22/"
+ },
+ {
+  "fecha": "2023-11-14",
+  "nombre": "Siacyl",
+  "riesgo": "A",
+  "datos": "NIF, dirección y teléfonos",
+  "url": "https://brechas.es/brecha/siacyl-2023-11-14/"
+ },
+ {
+  "fecha": "2023-11-11",
+  "nombre": "Vodafone",
+  "riesgo": "A",
+  "datos": "DNI, dirección y cuenta",
+  "url": "https://brechas.es/brecha/vodafone-2023-11-11/"
+ },
+ {
+  "fecha": "2023-11-06",
+  "nombre": "Banco Inversis",
+  "riesgo": "A",
+  "datos": "DNI, nacimiento y domicilio",
+  "url": "https://brechas.es/brecha/inversis-2023-11-06/"
+ },
+ {
+  "fecha": "2023-10-19",
+  "nombre": "Comunidad de Madrid",
+  "riesgo": "A",
+  "datos": "DNI, ingresos e hijos a cargo",
+  "url": "https://brechas.es/brecha/comunidadmadrid-2023-10-19/"
+ },
+ {
+  "fecha": "2023-10-18",
+  "nombre": "Real Sociedad",
+  "riesgo": "MA",
+  "datos": "DNI, cuenta y datos médicos",
+  "url": "https://brechas.es/brecha/realsociedad-2023-10-18/"
+ },
+ {
+  "fecha": "2023-10-10",
+  "nombre": "Sareb",
+  "riesgo": "M",
+  "datos": "Datos de antiguos empleados",
+  "url": "https://brechas.es/brecha/sareb-2023-10-10/"
+ },
+ {
+  "fecha": "2023-10-10",
+  "nombre": "Air Europa",
+  "riesgo": "MA",
+  "datos": "Tarjeta, caducidad y CVV",
+  "url": "https://brechas.es/brecha/aireuropa-2023-10-10/"
+ },
+ {
+  "fecha": "2023-10-03",
+  "nombre": "Xunta de Galicia",
+  "riesgo": "A",
+  "datos": "DNI escaneado y contacto",
+  "url": "https://brechas.es/brecha/xunta-2023-10-03/"
+ },
+ {
+  "fecha": "2023-10-03",
+  "nombre": "Registro Informático Valenciano de Identificación Animal",
+  "riesgo": "A",
+  "datos": "DNI y contacto",
+  "url": "https://brechas.es/brecha/rivia-2023-10-03/"
+ },
+ {
+  "fecha": "2023-10-03",
+  "nombre": "L’Oréal",
+  "riesgo": "A",
+  "datos": "DNI, dirección e incentivos",
+  "url": "https://brechas.es/brecha/loreal-2023-10-03/"
+ },
+ {
+  "fecha": "2023-09-30",
+  "nombre": "PTV Telecom",
+  "riesgo": "A",
+  "datos": "DNI, contacto y datos bancarios",
+  "url": "https://brechas.es/brecha/ptvtelecom-2023-09-30/"
+ },
+ {
+  "fecha": "2023-09-27",
+  "nombre": "Hospital Clínic de Barcelona",
+  "riesgo": "MA",
+  "datos": "Identidad, contacto y salud",
+  "url": "https://brechas.es/brecha/hospitalclinic-2023-09-27/"
+ },
+ {
+  "fecha": "2023-09-25",
+  "nombre": "Gobierno de Cantabria",
+  "riesgo": "A",
+  "datos": "DNI y contacto",
+  "url": "https://brechas.es/brecha/cantabria-2023-09-25/"
+ },
+ {
+  "fecha": "2023-08-30",
+  "nombre": "Stratesys",
+  "riesgo": "M",
+  "datos": "Datos de empleados",
+  "url": "https://brechas.es/brecha/stratesys-2023-08-30/"
+ },
+ {
+  "fecha": "2023-08-21",
+  "nombre": "Galp",
+  "riesgo": "M",
+  "datos": "Nombre, dirección y consumo",
+  "url": "https://brechas.es/brecha/galp-2023-08-21/"
+ },
+ {
+  "fecha": "2023-08-09",
+  "nombre": "Ayuntamiento de Arganda del Rey",
+  "riesgo": "A",
+  "datos": "Posibles datos económicos",
+  "url": "https://brechas.es/brecha/argandadelrey-2023-08-09/"
+ },
+ {
+  "fecha": "2023-07-12",
+  "nombre": "Joyería Rabat",
+  "riesgo": "A",
+  "datos": "DNI, pasaporte y compras",
+  "url": "https://brechas.es/brecha/rabat-2023-07-12/"
+ },
+ {
+  "fecha": "2023-07-05",
+  "nombre": "Hospital Clínic de Barcelona",
+  "riesgo": "MA",
+  "datos": "Datos de pacientes y personal",
+  "url": "https://brechas.es/brecha/hospitalclinic-2023-07-05/"
+ },
+ {
+  "fecha": "2023-07-04",
+  "nombre": "Fundación FIIAPP",
+  "riesgo": "M",
+  "datos": "Datos de plantilla y proveedores",
+  "url": "https://brechas.es/brecha/fiiapp-2023-07-04/"
+ },
+ {
+  "fecha": "2023-06-27",
+  "nombre": "Aqualia",
+  "riesgo": "A",
+  "datos": "DNI y cuenta bancaria en Lleida",
+  "url": "https://brechas.es/brecha/aqualia-2023-06-27/"
+ },
+ {
+  "fecha": "2023-06-27",
+  "nombre": "Aire Networks",
+  "riesgo": "A",
+  "datos": "DNI, contacto y cuenta bancaria",
+  "url": "https://brechas.es/brecha/airenetworks-2023-06-27/"
+ },
+ {
+  "fecha": "2023-06-26",
+  "nombre": "Euskaltel",
+  "riesgo": "A",
+  "datos": "DNI, IBAN y nómina de plantilla",
+  "url": "https://brechas.es/brecha/euskaltel-2023-06-26/"
+ },
+ {
+  "fecha": "2023-06-23",
+  "nombre": "Instituto de Salud Carlos III",
+  "riesgo": "MA",
+  "datos": "Identidad y datos de salud",
+  "url": "https://brechas.es/brecha/isciii-2023-06-23/"
+ },
+ {
+  "fecha": "2023-06-02",
+  "nombre": "Globalcaja",
+  "riesgo": "M",
+  "datos": "Datos sin confirmar",
+  "url": "https://brechas.es/brecha/globalcaja-2023-06-02/"
+ },
+ {
+  "fecha": "2023-06-01",
+  "nombre": "Ayuntamiento de Cangas",
+  "riesgo": "M",
+  "datos": "Sistemas de nóminas",
+  "url": "https://brechas.es/brecha/cangas-2023-06-01/"
+ },
+ {
+  "fecha": "2023-05-04",
+  "nombre": "Universitat Autònoma de Barcelona",
+  "riesgo": "M",
+  "datos": "Nombre y número de alumno",
+  "url": "https://brechas.es/brecha/uab-2023-05-04/"
+ },
+ {
+  "fecha": "2023-04-26",
+  "nombre": "Ayuntamiento de Cubelles",
+  "riesgo": "M",
+  "datos": "Posibles datos personales",
+  "url": "https://brechas.es/brecha/cubelles-2023-04-26/"
+ },
+ {
+  "fecha": "2023-04-22",
+  "nombre": "Alkora",
+  "riesgo": "MA",
+  "datos": "Salud, DNI y datos económicos",
+  "url": "https://brechas.es/brecha/alkora-2023-04-22/"
+ },
+ {
+  "fecha": "2023-04-21",
+  "nombre": "Digi",
+  "riesgo": "M",
+  "datos": "Parte de los datos personales",
+  "url": "https://brechas.es/brecha/digi-2023-04-21/"
+ },
+ {
+  "fecha": "2023-04-20",
+  "nombre": "Telepizza",
+  "riesgo": "A",
+  "datos": "Contratos de antiguos empleados",
+  "url": "https://brechas.es/brecha/telepizza-2023-04-20/"
+ },
+ {
+  "fecha": "2023-04-13",
+  "nombre": "Mad Cool",
+  "riesgo": "M",
+  "datos": "Contacto y dirección postal",
+  "url": "https://brechas.es/brecha/madcool-2023-04-13/"
+ },
+ {
+  "fecha": "2023-04-11",
+  "nombre": "INCIBE",
+  "riesgo": "M",
+  "datos": "Nombre, correo y ciudad",
+  "url": "https://brechas.es/brecha/incibe-2023-04-11/"
+ },
+ {
+  "fecha": "2023-04-02",
+  "nombre": "Yoigo",
+  "riesgo": "A",
+  "datos": "Nombre, DNI e IBAN",
+  "url": "https://brechas.es/brecha/yoigo-2023-04-02/"
+ },
+ {
+  "fecha": "2023-03-31",
+  "nombre": "Policía Nacional",
+  "riesgo": "A",
+  "datos": "DNI, nacimiento y teléfono",
+  "url": "https://brechas.es/brecha/policianacional-2023-03-31/"
+ },
+ {
+  "fecha": "2023-03-10",
+  "nombre": "Sagardoy Abogados",
+  "riesgo": "M",
+  "datos": "Posible acceso a datos de clientes",
+  "url": "https://brechas.es/brecha/sagardoy-2023-03-10/"
+ },
+ {
+  "fecha": "2023-03-06",
+  "nombre": "Parques Reunidos",
+  "riesgo": "M",
+  "datos": "Datos sin confirmar",
+  "url": "https://brechas.es/brecha/parquesreunidos-2023-03-06/"
+ },
+ {
+  "fecha": "2023-01-17",
+  "nombre": "Ayuntamiento de Vic",
+  "riesgo": "A",
+  "datos": "DNI, teléfono y dirección",
+  "url": "https://brechas.es/brecha/vic-2023-01-17/"
+ },
+ {
+  "fecha": "2022-12-20",
+  "nombre": "Ayuntamiento de Vilafranca del Penedès",
+  "riesgo": "A",
+  "datos": "Nombre y DNI de dependientes",
+  "url": "https://brechas.es/brecha/vilafranca-2022-12-20/"
+ },
+ {
+  "fecha": "2022-12-07",
+  "nombre": "Santander Consumer Finance",
+  "riesgo": "A",
+  "datos": "DNI, contacto e IBAN",
+  "url": "https://brechas.es/brecha/santanderconsumer-2022-12-07/"
+ },
+ {
+  "fecha": "2022-11-23",
+  "nombre": "BeeDigital",
+  "riesgo": "A",
+  "datos": "Nombre, DNI y contacto",
+  "url": "https://brechas.es/brecha/beedigital-2022-11-23/"
+ },
+ {
+  "fecha": "2022-11-16",
+  "nombre": "Generali",
+  "riesgo": "A",
+  "datos": "DNI, contacto e IBAN",
+  "url": "https://brechas.es/brecha/generali-2022-11-16/"
+ },
+ {
+  "fecha": "2022-11-08",
+  "nombre": "Holaluz",
+  "riesgo": "A",
+  "datos": "DNI, contacto, IBAN y facturas",
+  "url": "https://brechas.es/brecha/holaluz-2022-11-08/"
+ },
+ {
+  "fecha": "2022-11-08",
+  "nombre": "Consejo General del Poder Judicial",
+  "riesgo": "A",
+  "datos": "Datos bancarios y DNI",
+  "url": "https://brechas.es/brecha/cgpj-2022-11-08/"
+ },
+ {
+  "fecha": "2022-11-07",
+  "nombre": "Orange",
+  "riesgo": "A",
+  "datos": "DNI, contacto e IBAN",
+  "url": "https://brechas.es/brecha/orange-2022-11-07/"
+ },
+ {
+  "fecha": "2022-10-28",
+  "nombre": "Orange Bank",
+  "riesgo": "A",
+  "datos": "Datos de contrato e IBAN",
+  "url": "https://brechas.es/brecha/orangebank-2022-10-28/"
+ },
+ {
+  "fecha": "2022-10-28",
+  "nombre": "Movistar",
+  "riesgo": "A",
+  "datos": "Red wifi y contraseña",
+  "url": "https://brechas.es/brecha/movistar-2022-10-28/"
+ },
+ {
+  "fecha": "2022-10-11",
+  "nombre": "Consorci Sanitari Integral",
+  "riesgo": "MA",
+  "datos": "Informes médicos y DNI",
+  "url": "https://brechas.es/brecha/csi-2022-10-11/"
+ },
+ {
+  "fecha": "2022-10-03",
+  "nombre": "Menéame",
+  "riesgo": "A",
+  "datos": "Correo y contraseña cifrada",
+  "url": "https://brechas.es/brecha/meneame-2022-10-03/"
+ },
+ {
+  "fecha": "2022-06-21",
+  "nombre": "Institut Català de la Salut",
+  "riesgo": "A",
+  "datos": "Teléfono, dirección y tarjeta",
+  "url": "https://brechas.es/brecha/ics-2022-06-21/"
+ },
+ {
+  "fecha": "2022-06-17",
+  "nombre": "Atención Primaria de Toledo",
+  "riesgo": "MA",
+  "datos": "Datos de salud y profesionales",
+  "url": "https://brechas.es/brecha/saludtoledo-2022-06-17/"
+ },
+ {
+  "fecha": "2022-05-31",
+  "nombre": "Laboral Kutxa",
+  "riesgo": "A",
+  "datos": "Cartas, cuentas y movimientos",
+  "url": "https://brechas.es/brecha/laboralkutxa-2022-05-31/"
+ },
+ {
+  "fecha": "2022-05-27",
+  "nombre": "Ministerio del Interior",
+  "riesgo": "MA",
+  "datos": "DNI, atestados y salud",
+  "url": "https://brechas.es/brecha/interior-2022-05-27/"
+ },
+ {
+  "fecha": "2022-05-04",
+  "nombre": "Ayuntamiento de Villafranca de los Barros",
+  "riesgo": "A",
+  "datos": "DNI, vida laboral y cuentas",
+  "url": "https://brechas.es/brecha/villafrancabarros-2022-05-04/"
+ },
+ {
+  "fecha": "2022-05-03",
+  "nombre": "Ayuntamiento de Reus",
+  "riesgo": "A",
+  "datos": "Expedientes sociales y menores",
+  "url": "https://brechas.es/brecha/reus-2022-05-03/"
+ },
+ {
+  "fecha": "2022-04-19",
+  "nombre": "Ayuntamiento de Sevilla",
+  "riesgo": "M",
+  "datos": "Nombre y domicilio",
+  "url": "https://brechas.es/brecha/sevilla-2022-04-19/"
+ },
+ {
+  "fecha": "2022-04-12",
+  "nombre": "Universidad de Málaga",
+  "riesgo": "A",
+  "datos": "Nombre y DNI de alumnos",
+  "url": "https://brechas.es/brecha/uma-2022-04-12/"
+ },
+ {
+  "fecha": "2022-04-11",
+  "nombre": "Ayuntamiento de Castelló",
+  "riesgo": "M",
+  "datos": "Datos personales de vecinos",
+  "url": "https://brechas.es/brecha/castello-2022-04-11/"
+ },
+ {
+  "fecha": "2022-03-31",
+  "nombre": "Iberdrola",
+  "riesgo": "A",
+  "datos": "DNI, domicilio y contacto",
+  "url": "https://brechas.es/brecha/iberdrola-2022-03-31/"
+ },
+ {
+  "fecha": "2022-03-29",
+  "nombre": "Institut Marquès",
+  "riesgo": "MA",
+  "datos": "Salud, genética y pagos",
+  "url": "https://brechas.es/brecha/institutmarques-2022-03-29/"
+ },
+ {
+  "fecha": "2022-02-18",
+  "nombre": "Servei de Salut de les Illes Balears",
+  "riesgo": "MA",
+  "datos": "Listas de espera y consentimientos",
+  "url": "https://brechas.es/brecha/ibsalut-2022-02-18/"
+ },
+ {
+  "fecha": "2022-02-08",
+  "nombre": "Please Networks",
+  "riesgo": "M",
+  "datos": "Datos de clientes sin detallar",
+  "url": "https://brechas.es/brecha/pleasenetworks-2022-02-08/"
+ },
+ {
+  "fecha": "2022-02-02",
+  "nombre": "Ayuntamiento de Marchena",
+  "riesgo": "M",
+  "datos": "Nombre y turnos de policías",
+  "url": "https://brechas.es/brecha/marchena-2022-02-02/"
+ },
+ {
+  "fecha": "2022-01-12",
+  "nombre": "Hospital Centro de Andalucía",
+  "riesgo": "MA",
+  "datos": "Datos de pacientes y pruebas",
+  "url": "https://brechas.es/brecha/hospitalcentroandalucia-2022-01-12/"
+ },
+ {
+  "fecha": "2021-12-29",
+  "nombre": "MRW",
+  "riesgo": "M",
+  "datos": "Nombre, dirección y envío",
+  "url": "https://brechas.es/brecha/mrw-2021-12-29/"
+ },
+ {
+  "fecha": "2021-12-15",
+  "nombre": "Telcom Business Solutions",
+  "riesgo": "A",
+  "datos": "Identidad y datos económicos",
+  "url": "https://brechas.es/brecha/telcom-2021-12-15/"
+ },
+ {
+  "fecha": "2021-12-03",
+  "nombre": "YEGO",
+  "riesgo": "A",
+  "datos": "DNI y carné de conducir",
+  "url": "https://brechas.es/brecha/yego-2021-12-03/"
+ },
+ {
+  "fecha": "2021-12-02",
+  "nombre": "Mutua Intercomarcal",
+  "riesgo": "MA",
+  "datos": "Datos de salud cifrados",
+  "url": "https://brechas.es/brecha/intercomarcal-2021-12-02/"
+ },
+ {
+  "fecha": "2021-11-17",
+  "nombre": "IDC Games",
+  "riesgo": "A",
+  "datos": "Correo, usuario y contraseña",
+  "url": "https://brechas.es/brecha/idcgames-2021-11-17/"
+ },
+ {
+  "fecha": "2021-11-12",
+  "nombre": "Movistar",
+  "riesgo": "M",
+  "datos": "Contacto y productos contratados",
+  "url": "https://brechas.es/brecha/movistar-2021-11-12/"
+ },
+ {
+  "fecha": "2021-11-12",
+  "nombre": "Cáritas Diocesana de Segovia",
+  "riesgo": "M",
+  "datos": "Datos personales sin detallar",
+  "url": "https://brechas.es/brecha/caritassegovia-2021-11-12/"
+ },
+ {
+  "fecha": "2021-10-27",
+  "nombre": "Bricoman",
+  "riesgo": "M",
+  "datos": "Nombre y correo electrónico",
+  "url": "https://brechas.es/brecha/bricoman-2021-10-27/"
+ },
+ {
+  "fecha": "2021-10-07",
+  "nombre": "RTVE",
+  "riesgo": "M",
+  "datos": "Datos de empleados",
+  "url": "https://brechas.es/brecha/rtve-2021-10-07/"
+ },
+ {
+  "fecha": "2021-09-27",
+  "nombre": "Mediaset España",
+  "riesgo": "M",
+  "datos": "Datos de empleados",
+  "url": "https://brechas.es/brecha/mediaset-2021-09-27/"
+ },
+ {
+  "fecha": "2021-09-06",
+  "nombre": "SoyMomo",
+  "riesgo": "M",
+  "datos": "Datos sin detallar",
+  "url": "https://brechas.es/brecha/soymomo-2021-09-06/"
+ },
+ {
+  "fecha": "2021-09-01",
+  "nombre": "AMAE",
+  "riesgo": "M",
+  "datos": "Datos de socios y no socios",
+  "url": "https://brechas.es/brecha/amae-2021-09-01/"
+ },
+ {
+  "fecha": "2021-08-15",
+  "nombre": "Zurich Seguros",
+  "riesgo": "A",
+  "datos": "DNI, contacto y vehículo",
+  "url": "https://brechas.es/brecha/zurich-2021-08-15/"
+ },
+ {
+  "fecha": "2021-07-12",
+  "nombre": "Departament de Salut de Catalunya",
+  "riesgo": "A",
+  "datos": "Nombre, DNI y cita de vacuna",
+  "url": "https://brechas.es/brecha/salutcatalunya-2021-07-12/"
+ },
+ {
+  "fecha": "2021-07-08",
+  "nombre": "Comunidad de Madrid",
+  "riesgo": "MA",
+  "datos": "Contacto, domicilio y vacunación",
+  "url": "https://brechas.es/brecha/comunidadmadrid-2021-07-08/"
+ },
+ {
+  "fecha": "2021-06-24",
+  "nombre": "Codere",
+  "riesgo": "A",
+  "datos": "DNI, contacto, saldo y cuenta",
+  "url": "https://brechas.es/brecha/codere-2021-06-24/"
+ },
+ {
+  "fecha": "2021-06-18",
+  "nombre": "Telefónica",
+  "riesgo": "A",
+  "datos": "Correo y hash de contraseña",
+  "url": "https://brechas.es/brecha/telefonica-2021-06-18/"
+ },
+ {
+  "fecha": "2021-06-17",
+  "nombre": "Centro Médico Jacinto López",
+  "riesgo": "MA",
+  "datos": "DNI y datos de salud cifrados",
+  "url": "https://brechas.es/brecha/jacintolopez-2021-06-17/"
+ },
+ {
+  "fecha": "2021-06-15",
+  "nombre": "Vodafone",
+  "riesgo": "A",
+  "datos": "Claves, DNI y facturas",
+  "url": "https://brechas.es/brecha/vodafone-2021-06-15/"
+ },
+ {
+  "fecha": "2021-06-14",
+  "nombre": "Vodafone",
+  "riesgo": "A",
+  "datos": "DNI, correo y teléfonos",
+  "url": "https://brechas.es/brecha/vodafone-2021-06-14/"
+ },
+ {
+  "fecha": "2021-06-10",
+  "nombre": "Comunidad de Madrid",
+  "riesgo": "MA",
+  "datos": "DNI, contacto y vacunación",
+  "url": "https://brechas.es/brecha/comunidadmadrid-2021-06-10/"
+ },
+ {
+  "fecha": "2021-06-01",
+  "nombre": "Hive (patinetes)",
+  "riesgo": "M",
+  "datos": "Contacto y viajes en patinete",
+  "url": "https://brechas.es/brecha/hive-2021-06-01/"
+ },
+ {
+  "fecha": "2021-05-31",
+  "nombre": "REMPe",
+  "riesgo": "A",
+  "datos": "DNI, contacto y nº de colegiado",
+  "url": "https://brechas.es/brecha/rempe-2021-05-31/"
+ },
+ {
+  "fecha": "2021-05-27",
+  "nombre": "Urbaser",
+  "riesgo": "A",
+  "datos": "DNI y contacto",
+  "url": "https://brechas.es/brecha/urbaser-2021-05-27/"
+ },
+ {
+  "fecha": "2021-05-24",
+  "nombre": "Ayuntamiento de Albuixech",
+  "riesgo": "MA",
+  "datos": "DNI y datos de discapacidad",
+  "url": "https://brechas.es/brecha/albuixech-2021-05-24/"
+ },
+ {
+  "fecha": "2021-05-21",
+  "nombre": "Hexamob",
+  "riesgo": "A",
+  "datos": "DNI e IBAN",
+  "url": "https://brechas.es/brecha/hexamob-2021-05-21/"
+ },
+ {
+  "fecha": "2021-05-20",
+  "nombre": "Miltutus",
+  "riesgo": "MA",
+  "datos": "Salud e imágenes de menores",
+  "url": "https://brechas.es/brecha/miltutus-2021-05-20/"
+ },
+ {
+  "fecha": "2021-05-10",
+  "nombre": "ASAC Comunicaciones",
+  "riesgo": "M",
+  "datos": "Datos alojados por ayuntamientos",
+  "url": "https://brechas.es/brecha/asac-2021-05-10/"
+ },
+ {
+  "fecha": "2021-05-07",
+  "nombre": "A. E. Llorente",
+  "riesgo": "M",
+  "datos": "Contacto, matrícula e importes",
+  "url": "https://brechas.es/brecha/aellorente-2021-05-07/"
+ },
+ {
+  "fecha": "2021-05-04",
+  "nombre": "Glovo",
+  "riesgo": "A",
+  "datos": "DNI, contacto e IBAN",
+  "url": "https://brechas.es/brecha/glovo-2021-05-04/"
+ },
+ {
+  "fecha": "2021-04-28",
+  "nombre": "Job Digital Networks",
+  "riesgo": "A",
+  "datos": "Contacto, perfil laboral y claves",
+  "url": "https://brechas.es/brecha/jobdigitalnetworks-2021-04-28/"
+ },
+ {
+  "fecha": "2021-04-26",
+  "nombre": "Ayuntamiento de Valdeolmos-Alalpardo",
+  "riesgo": "M",
+  "datos": "Correos municipales, sin detalle",
+  "url": "https://brechas.es/brecha/valdeolmosalalpardo-2021-04-26/"
+ },
+ {
+  "fecha": "2021-04-23",
+  "nombre": "Phone House",
+  "riesgo": "A",
+  "datos": "DNI, contacto y cuenta bancaria",
+  "url": "https://brechas.es/brecha/phonehouse-2021-04-23/"
+ },
+ {
+  "fecha": "2021-04-19",
+  "nombre": "21 Buttons",
+  "riesgo": "A",
+  "datos": "DNI, facturas y cuenta bancaria",
+  "url": "https://brechas.es/brecha/21buttons-2021-04-19/"
+ },
+ {
+  "fecha": "2021-04-15",
+  "nombre": "Más Madrid",
+  "riesgo": "M",
+  "datos": "Datos de microcréditos",
+  "url": "https://brechas.es/brecha/masmadrid-2021-04-15/"
+ },
+ {
+  "fecha": "2021-04-14",
+  "nombre": "Real Madrid",
+  "riesgo": "A",
+  "datos": "Contratos y datos económicos",
+  "url": "https://brechas.es/brecha/realmadrid-2021-04-14/"
+ },
+ {
+  "fecha": "2021-04-06",
+  "nombre": "Facebook",
+  "riesgo": "M",
+  "datos": "Teléfono y datos del perfil",
+  "url": "https://brechas.es/brecha/facebook-2021-04-06/"
+ },
+ {
+  "fecha": "2021-03-31",
+  "nombre": "EDEM Escuela de Empresarios",
+  "riesgo": "M",
+  "datos": "Contacto, empleo y foto",
+  "url": "https://brechas.es/brecha/edem-2021-03-31/"
+ },
+ {
+  "fecha": "2021-03-31",
+  "nombre": "Avalia Aragón",
+  "riesgo": "A",
+  "datos": "DNI, domicilio e IRPF",
+  "url": "https://brechas.es/brecha/avalia-2021-03-31/"
+ },
+ {
+  "fecha": "2021-03-15",
+  "nombre": "Dexeus Mujer",
+  "riesgo": "MA",
+  "datos": "Datos personales de pacientes",
+  "url": "https://brechas.es/brecha/dexeusmujer-2021-03-15/"
+ },
+ {
+  "fecha": "2021-03-07",
+  "nombre": "Región de Murcia",
+  "riesgo": "M",
+  "datos": "Cuentas de acceso a Educarm",
+  "url": "https://brechas.es/brecha/regionmurcia-2021-03-07/"
+ },
+ {
+  "fecha": "2021-03-05",
+  "nombre": "Iberia",
+  "riesgo": "M",
+  "datos": "Nombre y número de viajero",
+  "url": "https://brechas.es/brecha/iberia-2021-03-05/"
+ },
+ {
+  "fecha": "2021-03-04",
+  "nombre": "EOI de Terrassa",
+  "riesgo": "M",
+  "datos": "Nombre y prueba de idioma",
+  "url": "https://brechas.es/brecha/eoiterrassa-2021-03-04/"
+ },
+ {
+  "fecha": "2021-02-23",
+  "nombre": "Feu Vert",
+  "riesgo": "MA",
+  "datos": "Tarjeta y CVV",
+  "url": "https://brechas.es/brecha/feuvert-2021-02-23/"
+ },
+ {
+  "fecha": "2021-02-12",
+  "nombre": "Ayuntamiento de San Javier",
+  "riesgo": "M",
+  "datos": "Nombre, cargo y productividad",
+  "url": "https://brechas.es/brecha/sanjavier-2021-02-12/"
+ },
+ {
+  "fecha": "2021-02-05",
+  "nombre": "Leroy Merlin",
+  "riesgo": "M",
+  "datos": "Nombre, dirección y teléfono",
+  "url": "https://brechas.es/brecha/leroymerlin-2021-02-05/"
+ },
+ {
+  "fecha": "2021-02-03",
+  "nombre": "Iberdrola",
+  "riesgo": "A",
+  "datos": "DNI y punto de suministro",
+  "url": "https://brechas.es/brecha/iberdrola-2021-02-03/"
+ },
+ {
+  "fecha": "2021-01-27",
+  "nombre": "Platanomelón",
+  "riesgo": "M",
+  "datos": "Dirección y compras íntimas",
+  "url": "https://brechas.es/brecha/platanomelon-2021-01-27/"
  }
 ]
