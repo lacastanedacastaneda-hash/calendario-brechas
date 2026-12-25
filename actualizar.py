@@ -1,42 +1,37 @@
-"""Añade a data.json las brechas nuevas o revisadas, consultando el registro público de brechas.es."""
-import datetime as dt, json, time, urllib.request
+"""Añade a data.json las novedades del canal RSS de brechas.es (sus 20 últimas fichas revisadas)."""
+import json, re, urllib.request
+import xml.etree.ElementTree as ET
 
-API = "https://brechas.es/mcp"
-RIESGO = {"very_high": "MA", "high": "A", "medium": "M", "low": "B"}
+RSS = "https://brechas.es/rss.xml"
+RIESGO = {"muy alto": "MA", "alto": "A", "medio": "M", "bajo": "B"}
 
-def pagina(desde, offset):
-    filtro = {"dateFrom": desde} if desde else {}
-    cuerpo = {"jsonrpc": "2.0", "id": 1, "method": "tools/call", "params": {
-        "name": "search_breaches",
-        "arguments": {**filtro, "limit": 20, "offset": offset}}}
-    req = urllib.request.Request(API, json.dumps(cuerpo).encode(), {
-        "Content-Type": "application/json", "Accept": "application/json, text/event-stream",
-        "User-Agent": "calendario-brechas (GitHub Actions)"})
-    with urllib.request.urlopen(req, timeout=60) as r:
-        res = json.load(r)["result"]
-    if res.get("isError"):
-        raise RuntimeError(res["content"][0]["text"])
-    return res["structuredContent"]
+def leer(xml):
+    for item in ET.fromstring(xml).iter("item"):
+        url = item.findtext("link", "")
+        fecha = re.search(r"-(\d{4}-\d\d-\d\d)/$", url)
+        desc = re.match(r"(.+?) · riesgo (muy alto|alto|medio|bajo)\. (.*)", item.findtext("description", ""), re.S)
+        if not (url.startswith("https://brechas.es/brecha/") and fecha and desc):
+            continue
+        datos = re.split(r"\.? Aviso del ", desc[3])[0].rstrip(".")
+        yield {"fecha": fecha[1], "nombre": desc[1], "riesgo": RIESGO[desc[2]], "datos": datos, "url": url}
 
 def main():
     actual = {b["url"]: b for b in json.load(open("data.json", encoding="utf-8"))}
-    # Sin historial anterior a diciembre de 2026 se descarga el registro completo.
-    completo = not any(b["fecha"] < "2026-12-01" for b in actual.values())
-    desde = None if completo else (dt.date.today() - dt.timedelta(days=45)).isoformat()
-    offset, vistas = 0, 0
-    while offset is not None:
-        res = pagina(desde, offset)
-        for n in res["notices"]:
-            previo = actual.get(n["url"], {})
-            actual[n["url"]] = {"fecha": n["notifiedOn"], "nombre": n["company"],
-                "riesgo": RIESGO[n["risk"]], "datos": previo.get("datos") or n["dataSummary"], "url": n["url"]}
-            vistas += 1
-        offset = res["nextOffset"]
-        time.sleep(3)  # el servicio limita a 30 consultas por minuto
+    req = urllib.request.Request(RSS, headers={"User-Agent": "calendario-brechas (GitHub Actions)"})
+    with urllib.request.urlopen(req, timeout=60) as r:
+        novedades = list(leer(r.read()))
+    if not novedades:
+        raise RuntimeError("El RSS no trae fichas reconocibles: puede que haya cambiado su formato")
+    nuevas = sum(b["url"] not in actual for b in novedades)
+    for b in novedades:
+        previo = actual.get(b["url"], {})
+        actual[b["url"]] = {**b, "datos": previo.get("datos") or b["datos"]}
     datos = sorted(actual.values(), key=lambda b: (b["fecha"], b["url"]), reverse=True)
     with open("data.json", "w", encoding="utf-8") as f:
         json.dump(datos, f, ensure_ascii=False, indent=1)
-    print(f"Consultadas {vistas}; total en data.json: {len(datos)}")
+    print(f"RSS: {len(novedades)} fichas, {nuevas} nuevas; total: {len(datos)}")
+    if nuevas == len(novedades):
+        print("::warning::Todas las fichas del RSS eran nuevas: puede faltar alguna intermedia")
 
 if __name__ == "__main__":
     main()
