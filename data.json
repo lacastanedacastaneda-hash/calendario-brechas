@@ -1,5 +1,82 @@
 [
  {
+  "fecha": "2026-12-25",
+  "nombre": "ZeroTier",
+  "riesgo": "A",
+  "datos": "Correo, clave cifrada y redes",
+  "url": "https://brechas.es/brecha/zerotier-2026-12-25/"
+ },
+ {
+  "fecha": "2026-12-25",
+  "nombre": "Check-in Scan",
+  "riesgo": "M",
+  "datos": "Nombre, correo y teléfono",
+  "url": "https://brechas.es/brecha/checkinscan-2026-12-25/"
+ },
+ {
+  "fecha": "2026-12-24",
+  "nombre": "Som Energia",
+  "riesgo": "A",
+  "datos": "NIF, contacto y contrato",
+  "url": "https://brechas.es/brecha/somenergia-2026-12-24/"
+ },
+ {
+  "fecha": "2026-12-24",
+  "nombre": "Sevibe Cells",
+  "riesgo": "M",
+  "datos": "Identificación y contacto",
+  "url": "https://brechas.es/brecha/sevibe-2026-12-24/"
+ },
+ {
+  "fecha": "2026-12-24",
+  "nombre": "Olistic",
+  "riesgo": "M",
+  "datos": "Contacto y pedidos",
+  "url": "https://brechas.es/brecha/olistic-2026-12-24/"
+ },
+ {
+  "fecha": "2026-12-24",
+  "nombre": "Mistral AI",
+  "riesgo": "A",
+  "datos": "Código, archivos y claves",
+  "url": "https://brechas.es/brecha/mistral-2026-12-24/"
+ },
+ {
+  "fecha": "2026-12-24",
+  "nombre": "Iberia",
+  "riesgo": "M",
+  "datos": "Contacto, vuelo y dirección",
+  "url": "https://brechas.es/brecha/iberia-2026-12-24/"
+ },
+ {
+  "fecha": "2026-12-24",
+  "nombre": "Dogfy Diet",
+  "riesgo": "M",
+  "datos": "Nombre, contacto y dirección",
+  "url": "https://brechas.es/brecha/dogfydiet-2026-12-24/"
+ },
+ {
+  "fecha": "2026-12-24",
+  "nombre": "Dibaq",
+  "riesgo": "A",
+  "datos": "Posible DNI, contacto y dirección",
+  "url": "https://brechas.es/brecha/dibaq-2026-12-24/"
+ },
+ {
+  "fecha": "2026-12-24",
+  "nombre": "Blue Sea Hotels",
+  "riesgo": "A",
+  "datos": "Reserva y posible DNI",
+  "url": "https://brechas.es/brecha/bluesea-2026-12-24/"
+ },
+ {
+  "fecha": "2026-12-23",
+  "nombre": "Visiotech",
+  "riesgo": "A",
+  "datos": "DNI, cuenta y contraseña",
+  "url": "https://brechas.es/brecha/visiotech-2026-12-23/"
+ },
+ {
   "fecha": "2026-12-23",
   "nombre": "Universidad Camilo José Cela",
   "riesgo": "A",
@@ -15,10 +92,31 @@
  },
  {
   "fecha": "2026-12-23",
+  "nombre": "TropiPay",
+  "riesgo": "M",
+  "datos": "Datos de identidad sin detallar",
+  "url": "https://brechas.es/brecha/tropipay-2026-12-23/"
+ },
+ {
+  "fecha": "2026-12-23",
+  "nombre": "Pixmania",
+  "riesgo": "M",
+  "datos": "Nombre, correo y teléfono",
+  "url": "https://brechas.es/brecha/pixmania-2026-12-23/"
+ },
+ {
+  "fecha": "2026-12-23",
   "nombre": "Heymondo",
   "riesgo": "A",
   "datos": "DNI o pasaporte y correo",
   "url": "https://brechas.es/brecha/heymondo-2026-12-23/"
+ },
+ {
+  "fecha": "2026-12-23",
+  "nombre": "Fideltour",
+  "riesgo": "M",
+  "datos": "Contacto profesional",
+  "url": "https://brechas.es/brecha/fideltour-2026-12-23/"
  },
  {
   "fecha": "2026-12-23",
@@ -155,6 +253,20 @@
  },
  {
   "fecha": "2026-12-21",
+  "nombre": "Ayuntamiento de Castell-Platja d'Aro",
+  "riesgo": "M",
+  "datos": "Contacto y datos de la cita",
+  "url": "https://brechas.es/brecha/platjadaro-2026-12-21/"
+ },
+ {
+  "fecha": "2026-12-21",
+  "nombre": "Parque Santiago",
+  "riesgo": "M",
+  "datos": "Datos afectados sin confirmar",
+  "url": "https://brechas.es/brecha/parquesantiago-2026-12-21/"
+ },
+ {
+  "fecha": "2026-12-21",
   "nombre": "La Fábrica",
   "riesgo": "M",
   "datos": "Contacto y comunicaciones",
@@ -201,6 +313,13 @@
   "riesgo": "A",
   "datos": "Email y pedidos",
   "url": "https://brechas.es/brecha/bricodepot-2026-12-21/"
+ },
+ {
+  "fecha": "2026-12-21",
+  "nombre": "Avanza Zaragoza",
+  "riesgo": "M",
+  "datos": "Datos afectados sin confirmar",
+  "url": "https://brechas.es/brecha/avanzazaragoza-2026-12-21/"
  },
  {
   "fecha": "2026-12-19",
@@ -250,6 +369,13 @@
   "riesgo": "A",
   "datos": "Email, usuario y contraseña",
   "url": "https://brechas.es/brecha/turismogalicia-2026-12-18/"
+ },
+ {
+  "fecha": "2026-12-18",
+  "nombre": "Shelly",
+  "riesgo": "A",
+  "datos": "Correo, clave cifrada y dispositivos",
+  "url": "https://brechas.es/brecha/shelly-2026-12-18/"
  },
  {
   "fecha": "2026-12-18",
@@ -337,10 +463,31 @@
  },
  {
   "fecha": "2026-12-17",
+  "nombre": "reMarkable",
+  "riesgo": "M",
+  "datos": "Nombre, correo y pedidos",
+  "url": "https://brechas.es/brecha/remarkable-2026-12-17/"
+ },
+ {
+  "fecha": "2026-12-17",
+  "nombre": "Ledger",
+  "riesgo": "M",
+  "datos": "Nombre, correo y pedidos",
+  "url": "https://brechas.es/brecha/ledger-2026-12-17/"
+ },
+ {
+  "fecha": "2026-12-17",
   "nombre": "Institut Marquès",
   "riesgo": "MA",
   "datos": "Posible acceso a datos médicos",
   "url": "https://brechas.es/brecha/institutmarques-2026-12-17/"
+ },
+ {
+  "fecha": "2026-12-17",
+  "nombre": "IKEA",
+  "riesgo": "M",
+  "datos": "Nombre, correo y pedido",
+  "url": "https://brechas.es/brecha/ikea-2026-12-17/"
  },
  {
   "fecha": "2026-12-17",
@@ -687,6 +834,13 @@
  },
  {
   "fecha": "2026-11-30",
+  "nombre": "R2 Hotels",
+  "riesgo": "M",
+  "datos": "Contacto y datos de la reserva",
+  "url": "https://brechas.es/brecha/r2hotels-2026-11-30/"
+ },
+ {
+  "fecha": "2026-11-30",
   "nombre": "Funtastyc",
   "riesgo": "A",
   "datos": "Contacto y posibles claves",
@@ -819,6 +973,13 @@
   "url": "https://brechas.es/brecha/winrar-2026-11-18/"
  },
  {
+  "fecha": "2026-11-18",
+  "nombre": "Destinia",
+  "riesgo": "MA",
+  "datos": "Tarjeta, caducidad y CVV",
+  "url": "https://brechas.es/brecha/destinia-2026-11-18/"
+ },
+ {
   "fecha": "2026-11-17",
   "nombre": "Torcal Autoescuelas",
   "riesgo": "A",
@@ -838,6 +999,13 @@
   "riesgo": "M",
   "datos": "Nombre, correo y dispositivo",
   "url": "https://brechas.es/brecha/hotmart-2026-11-13/"
+ },
+ {
+  "fecha": "2026-11-13",
+  "nombre": "Finutive",
+  "riesgo": "A",
+  "datos": "Documentos y certificado digital",
+  "url": "https://brechas.es/brecha/finutive-2026-11-13/"
  },
  {
   "fecha": "2026-11-12",
@@ -957,6 +1125,13 @@
   "riesgo": "MA",
   "datos": "DNI, salud y biometría",
   "url": "https://brechas.es/brecha/levanteud-2026-10-10/"
+ },
+ {
+  "fecha": "2026-10-06",
+  "nombre": "ASOS",
+  "riesgo": "M",
+  "datos": "Nombre y contacto",
+  "url": "https://brechas.es/brecha/asos-2026-10-06/"
  },
  {
   "fecha": "2026-10-02",
@@ -1622,6 +1797,13 @@
   "riesgo": "M",
   "datos": "Nombre, correo y nacimiento",
   "url": "https://brechas.es/brecha/travelclub-2025-12-03/"
+ },
+ {
+  "fecha": "2025-12-02",
+  "nombre": "Mancomunidad Centro Sur de Fuerteventura",
+  "riesgo": "A",
+  "datos": "Identidad y datos sensibles",
+  "url": "https://brechas.es/brecha/mancomunidadcentrosur-2025-12-02/"
  },
  {
   "fecha": "2025-11-30",
@@ -2973,6 +3155,13 @@
   "riesgo": "MA",
   "datos": "Identidad y datos de salud",
   "url": "https://brechas.es/brecha/isciii-2023-06-23/"
+ },
+ {
+  "fecha": "2023-06-12",
+  "nombre": "Hiberus",
+  "riesgo": "A",
+  "datos": "Contratos y nóminas de plantilla",
+  "url": "https://brechas.es/brecha/hiberus-2023-06-12/"
  },
  {
   "fecha": "2023-06-02",
