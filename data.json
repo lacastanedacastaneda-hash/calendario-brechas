@@ -8,6 +8,13 @@
  },
  {
   "fecha": "2026-12-25",
+  "nombre": "Donio",
+  "riesgo": "M",
+  "datos": "Correo, donaciones y parte de la tarjeta",
+  "url": "https://brechas.es/brecha/donio-2026-12-25/"
+ },
+ {
+  "fecha": "2026-12-25",
   "nombre": "Check-in Scan",
   "riesgo": "M",
   "datos": "Nombre, correo y teléfono",
@@ -155,10 +162,24 @@
  },
  {
   "fecha": "2026-12-22",
+  "nombre": "Scicon Sports",
+  "riesgo": "M",
+  "datos": "Contacto e importe de las compras",
+  "url": "https://brechas.es/brecha/scicon-2026-12-22/"
+ },
+ {
+  "fecha": "2026-12-22",
   "nombre": "Procomobel",
   "riesgo": "A",
   "datos": "Contacto, pedidos y contraseñas",
   "url": "https://brechas.es/brecha/procomobel-2026-12-22/"
+ },
+ {
+  "fecha": "2026-12-22",
+  "nombre": "L'Olivera",
+  "riesgo": "M",
+  "datos": "Posibles datos de clientes de la tienda",
+  "url": "https://brechas.es/brecha/olivera-2026-12-22/"
  },
  {
   "fecha": "2026-12-22",
@@ -243,6 +264,13 @@
   "riesgo": "M",
   "datos": "Contacto y pedidos",
   "url": "https://brechas.es/brecha/yepoda-2026-12-21/"
+ },
+ {
+  "fecha": "2026-12-21",
+  "nombre": "Ayuntamiento de Vélez-Málaga",
+  "riesgo": "M",
+  "datos": "Riesgo para quien visitó la web",
+  "url": "https://brechas.es/brecha/velezmalaga-2026-12-21/"
  },
  {
   "fecha": "2026-12-21",
@@ -679,6 +707,13 @@
   "url": "https://brechas.es/brecha/coamu-2026-12-13/"
  },
  {
+  "fecha": "2026-12-13",
+  "nombre": "Casa Rojo",
+  "riesgo": "M",
+  "datos": "Amenaza de difundir datos de clientes",
+  "url": "https://brechas.es/brecha/casarojo-2026-12-13/"
+ },
+ {
   "fecha": "2026-12-12",
   "nombre": "SEUR",
   "riesgo": "M",
@@ -749,6 +784,20 @@
   "url": "https://brechas.es/brecha/sorli-2026-12-10/"
  },
  {
+  "fecha": "2026-12-10",
+  "nombre": "Nestlé",
+  "riesgo": "M",
+  "datos": "Contacto y cargo de más de un millón de cuentas",
+  "url": "https://brechas.es/brecha/nestle-2026-12-10/"
+ },
+ {
+  "fecha": "2026-12-10",
+  "nombre": "DHL",
+  "riesgo": "M",
+  "datos": "Datos de empleados y clientes de empresa",
+  "url": "https://brechas.es/brecha/dhl-2026-12-10/"
+ },
+ {
   "fecha": "2026-12-09",
   "nombre": "Decántalo",
   "riesgo": "A",
@@ -761,6 +810,13 @@
   "riesgo": "M",
   "datos": "Aparece en un registro de morosos",
   "url": "https://brechas.es/brecha/ayvens-2026-12-09/"
+ },
+ {
+  "fecha": "2026-12-07",
+  "nombre": "TUSGSAL (Direxis)",
+  "riesgo": "M",
+  "datos": "Datos afectados sin confirmar",
+  "url": "https://brechas.es/brecha/tusgsal-2026-12-07/"
  },
  {
   "fecha": "2026-12-07",
@@ -810,6 +866,13 @@
   "riesgo": "MA",
   "datos": "Nombre, DNI y datos de salud",
   "url": "https://brechas.es/brecha/sanitas-2026-12-02/"
+ },
+ {
+  "fecha": "2026-12-02",
+  "nombre": "Crue Universidades Españolas",
+  "riesgo": "M",
+  "datos": "Reivindicación sin confirmar",
+  "url": "https://brechas.es/brecha/crue-2026-12-02/"
  },
  {
   "fecha": "2026-12-01",
@@ -1002,6 +1065,13 @@
  },
  {
   "fecha": "2026-11-13",
+  "nombre": "Uría Menéndez",
+  "riesgo": "M",
+  "datos": "Imágenes de cámaras de seguridad",
+  "url": "https://brechas.es/brecha/uria-2026-11-13/"
+ },
+ {
+  "fecha": "2026-11-13",
   "nombre": "Hotmart",
   "riesgo": "M",
   "datos": "Nombre, correo y dispositivo",
@@ -1020,6 +1090,13 @@
   "riesgo": "M",
   "datos": "Nombre y correo",
   "url": "https://brechas.es/brecha/smartbox-2026-11-12/"
+ },
+ {
+  "fecha": "2026-11-10",
+  "nombre": "Salvamento Marítimo",
+  "riesgo": "M",
+  "datos": "Posibles datos de identidad y contacto",
+  "url": "https://brechas.es/brecha/salvamentomaritimo-2026-11-10/"
  },
  {
   "fecha": "2026-11-10",
@@ -1253,6 +1330,13 @@
   "url": "https://brechas.es/brecha/puigdelesbasses-2026-09-03/"
  },
  {
+  "fecha": "2026-09-01",
+  "nombre": "Universitat de Barcelona",
+  "riesgo": "M",
+  "datos": "Sin datos afectados detectados",
+  "url": "https://brechas.es/brecha/ub-2026-09-01/"
+ },
+ {
   "fecha": "2026-08-28",
   "nombre": "Ayuntamiento de Velilla de San Antonio",
   "riesgo": "A",
@@ -1379,11 +1463,25 @@
   "url": "https://brechas.es/brecha/lidl-2026-07-10/"
  },
  {
+  "fecha": "2026-07-06",
+  "nombre": "Universidad de Alicante",
+  "riesgo": "M",
+  "datos": "Sin fuga de datos, según la universidad",
+  "url": "https://brechas.es/brecha/ua-2026-07-06/"
+ },
+ {
   "fecha": "2026-07-03",
   "nombre": "Acosol",
   "riesgo": "A",
   "datos": "DNI, contrato y posible IBAN",
   "url": "https://brechas.es/brecha/acosol-2026-07-03/"
+ },
+ {
+  "fecha": "2026-07-01",
+  "nombre": "Indra",
+  "riesgo": "M",
+  "datos": "Datos afectados sin confirmar",
+  "url": "https://brechas.es/brecha/indra-2026-07-01/"
  },
  {
   "fecha": "2026-06-30",
@@ -1454,6 +1552,13 @@
   "riesgo": "MA",
   "datos": "Historias clínicas e informes",
   "url": "https://brechas.es/brecha/hospitalelbierzo-2026-05-26/"
+ },
+ {
+  "fecha": "2026-05-25",
+  "nombre": "Universitat de València",
+  "riesgo": "M",
+  "datos": "Archivos de un equipo de investigación",
+  "url": "https://brechas.es/brecha/uv-2026-05-25/"
  },
  {
   "fecha": "2026-05-20",
@@ -1533,6 +1638,13 @@
   "url": "https://brechas.es/brecha/rituals-2026-04-22/"
  },
  {
+  "fecha": "2026-04-21",
+  "nombre": "Umiles",
+  "riesgo": "M",
+  "datos": "Datos de 2019 sin detallar",
+  "url": "https://brechas.es/brecha/umiles-2026-04-21/"
+ },
+ {
   "fecha": "2026-04-16",
   "nombre": "Inditex",
   "riesgo": "M",
@@ -1596,6 +1708,13 @@
   "url": "https://brechas.es/brecha/castillalamancha-2026-03-27/"
  },
  {
+  "fecha": "2026-03-24",
+  "nombre": "Autoridad Portuaria de Vigo",
+  "riesgo": "M",
+  "datos": "Datos afectados sin confirmar",
+  "url": "https://brechas.es/brecha/puertovigo-2026-03-24/"
+ },
+ {
   "fecha": "2026-03-19",
   "nombre": "Universidad Carlos III de Madrid",
   "riesgo": "M",
@@ -1622,6 +1741,13 @@
   "riesgo": "MA",
   "datos": "Notas de sesión y DNI",
   "url": "https://brechas.es/brecha/eholo-2026-03-16/"
+ },
+ {
+  "fecha": "2026-03-11",
+  "nombre": "Neinver (The Style Outlets)",
+  "riesgo": "MA",
+  "datos": "DNI, contacto y salud por accidentes",
+  "url": "https://brechas.es/brecha/neinver-2026-03-11/"
  },
  {
   "fecha": "2026-03-09",
@@ -1706,6 +1832,13 @@
   "riesgo": "A",
   "datos": "DNI, contacto y dirección",
   "url": "https://brechas.es/brecha/pccomponentes-2026-01-21/"
+ },
+ {
+  "fecha": "2026-01-21",
+  "nombre": "Ayuntamiento de Adeje",
+  "riesgo": "M",
+  "datos": "Sin datos de vecinos afectados",
+  "url": "https://brechas.es/brecha/adeje-2026-01-21/"
  },
  {
   "fecha": "2026-01-16",
@@ -1839,6 +1972,13 @@
   "riesgo": "A",
   "datos": "DNI y cuenta bancaria",
   "url": "https://brechas.es/brecha/fuam-2025-11-28/"
+ },
+ {
+  "fecha": "2025-11-20",
+  "nombre": "Ayuntamiento de Béjar",
+  "riesgo": "M",
+  "datos": "Filtración sin confirmar",
+  "url": "https://brechas.es/brecha/bejar-2025-11-20/"
  },
  {
   "fecha": "2025-11-11",
@@ -2940,6 +3080,13 @@
   "url": "https://brechas.es/brecha/unicaja-2024-01-12/"
  },
  {
+  "fecha": "2024-01-03",
+  "nombre": "Orange",
+  "riesgo": "M",
+  "datos": "Sin datos de clientes afectados",
+  "url": "https://brechas.es/brecha/orange-2024-01-03/"
+ },
+ {
   "fecha": "2023-12-19",
   "nombre": "Diseños Hermanas Ortiz Cañón",
   "riesgo": "A",
@@ -3099,6 +3246,13 @@
   "riesgo": "A",
   "datos": "DNI y contacto",
   "url": "https://brechas.es/brecha/cantabria-2023-09-25/"
+ },
+ {
+  "fecha": "2023-09-05",
+  "nombre": "Ayuntamiento de Sevilla",
+  "riesgo": "M",
+  "datos": "Sin indicios de acceso a datos",
+  "url": "https://brechas.es/brecha/sevilla-2023-09-05/"
  },
  {
   "fecha": "2023-08-30",
@@ -3379,6 +3533,13 @@
   "riesgo": "MA",
   "datos": "DNI, atestados y salud",
   "url": "https://brechas.es/brecha/interior-2022-05-27/"
+ },
+ {
+  "fecha": "2022-05-18",
+  "nombre": "Ayuntamiento de Telde",
+  "riesgo": "M",
+  "datos": "Datos sin confirmar",
+  "url": "https://brechas.es/brecha/telde-2022-05-18/"
  },
  {
   "fecha": "2022-05-04",
