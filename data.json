@@ -288,6 +288,13 @@
  },
  {
   "fecha": "2026-12-21",
+  "nombre": "Eventbrite",
+  "riesgo": "M",
+  "datos": "Contacto y dirección de la plantilla",
+  "url": "https://brechas.es/brecha/eventbrite-2026-12-21/"
+ },
+ {
+  "fecha": "2026-12-21",
   "nombre": "Diputación de Badajoz",
   "riesgo": "M",
   "datos": "Datos sin confirmar",
@@ -2434,6 +2441,13 @@
   "riesgo": "MA",
   "datos": "DNI, salud y cuenta bancaria",
   "url": "https://brechas.es/brecha/activeseguros-2024-09-26/"
+ },
+ {
+  "fecha": "2024-09-20",
+  "nombre": "GMR Canarias",
+  "riesgo": "M",
+  "datos": "Datos sin confirmar",
+  "url": "https://brechas.es/brecha/gmrcanarias-2024-09-20/"
  },
  {
   "fecha": "2024-09-19",
