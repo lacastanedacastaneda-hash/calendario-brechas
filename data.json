@@ -1,10 +1,38 @@
 [
  {
+  "fecha": "2026-12-27",
+  "nombre": "Beneste Hoteles",
+  "riesgo": "A",
+  "datos": "Documento de identidad y contacto",
+  "url": "https://brechas.es/brecha/beneste-2026-12-27/"
+ },
+ {
+  "fecha": "2026-12-27",
+  "nombre": "ADT España",
+  "riesgo": "A",
+  "datos": "Dirección y claves de la alarma",
+  "url": "https://brechas.es/brecha/adt-2026-12-27/"
+ },
+ {
+  "fecha": "2026-12-26",
+  "nombre": "Hornby Hobbies",
+  "riesgo": "M",
+  "datos": "Nombre, correo y pedidos",
+  "url": "https://brechas.es/brecha/hornby-2026-12-26/"
+ },
+ {
   "fecha": "2026-12-26",
   "nombre": "Blackboard",
   "riesgo": "M",
   "datos": "Acceso a datos sin confirmar",
   "url": "https://brechas.es/brecha/blackboard-2026-12-26/"
+ },
+ {
+  "fecha": "2026-12-26",
+  "nombre": "Barceló Hotel Group",
+  "riesgo": "M",
+  "datos": "Identificación y contacto",
+  "url": "https://brechas.es/brecha/barcelo-2026-12-26/"
  },
  {
   "fecha": "2026-12-25",
