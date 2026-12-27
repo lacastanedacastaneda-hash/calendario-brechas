@@ -1,5 +1,12 @@
 [
  {
+  "fecha": "2026-12-26",
+  "nombre": "Blackboard",
+  "riesgo": "M",
+  "datos": "Acceso a datos sin confirmar",
+  "url": "https://brechas.es/brecha/blackboard-2026-12-26/"
+ },
+ {
   "fecha": "2026-12-25",
   "nombre": "ZeroTier",
   "riesgo": "A",
@@ -355,6 +362,13 @@
   "riesgo": "M",
   "datos": "Datos afectados sin confirmar",
   "url": "https://brechas.es/brecha/avanzazaragoza-2026-12-21/"
+ },
+ {
+  "fecha": "2026-12-20",
+  "nombre": "videoedicion.org",
+  "riesgo": "A",
+  "datos": "Posible correo y clave cifrada",
+  "url": "https://brechas.es/brecha/videoedicion-2026-12-20/"
  },
  {
   "fecha": "2026-12-19",
