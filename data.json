@@ -1,5 +1,12 @@
 [
  {
+  "fecha": "2026-12-28",
+  "nombre": "Fnac",
+  "riesgo": "M",
+  "datos": "Nombre, correo y número de socio",
+  "url": "https://brechas.es/brecha/fnac-2026-12-28/"
+ },
+ {
   "fecha": "2026-12-27",
   "nombre": "Beneste Hoteles",
   "riesgo": "A",
@@ -71,6 +78,13 @@
  },
  {
   "fecha": "2026-12-24",
+  "nombre": "On That Ass",
+  "riesgo": "M",
+  "datos": "Datos personales sin concretar",
+  "url": "https://brechas.es/brecha/onthatass-2026-12-24/"
+ },
+ {
+  "fecha": "2026-12-24",
   "nombre": "Olistic",
   "riesgo": "M",
   "datos": "Contacto y pedidos",
@@ -92,6 +106,13 @@
  },
  {
   "fecha": "2026-12-24",
+  "nombre": "Ecoarrels",
+  "riesgo": "MA",
+  "datos": "Datos bancarios y de salud",
+  "url": "https://brechas.es/brecha/ecoarrels-2026-12-24/"
+ },
+ {
+  "fecha": "2026-12-24",
   "nombre": "Dogfy Diet",
   "riesgo": "M",
   "datos": "Nombre, contacto y dirección",
@@ -103,6 +124,13 @@
   "riesgo": "A",
   "datos": "Posible DNI, contacto y dirección",
   "url": "https://brechas.es/brecha/dibaq-2026-12-24/"
+ },
+ {
+  "fecha": "2026-12-24",
+  "nombre": "Consell de Col·legis Veterinaris de Catalunya",
+  "riesgo": "A",
+  "datos": "NIF, cuenta bancaria y contacto",
+  "url": "https://brechas.es/brecha/ccvc-2026-12-24/"
  },
  {
   "fecha": "2026-12-24",
@@ -2161,6 +2189,13 @@
   "riesgo": "A",
   "datos": "DNI, contacto y situación laboral",
   "url": "https://brechas.es/brecha/aragon-2025-07-23/"
+ },
+ {
+  "fecha": "2025-07-06",
+  "nombre": "Housfy",
+  "riesgo": "A",
+  "datos": "DNI, nombre y contacto",
+  "url": "https://brechas.es/brecha/housfy-2025-07-06/"
  },
  {
   "fecha": "2025-06-27",
