@@ -1,10 +1,38 @@
 [
  {
   "fecha": "2026-12-28",
+  "nombre": "TDTprofesional",
+  "riesgo": "A",
+  "datos": "NIF, contraseña y pedidos",
+  "url": "https://brechas.es/brecha/tdtprofesional-2026-12-28/"
+ },
+ {
+  "fecha": "2026-12-28",
+  "nombre": "Newskill",
+  "riesgo": "A",
+  "datos": "Contraseña, DNI y contacto",
+  "url": "https://brechas.es/brecha/newskill-2026-12-28/"
+ },
+ {
+  "fecha": "2026-12-28",
   "nombre": "Fnac",
   "riesgo": "M",
   "datos": "Nombre, correo y número de socio",
   "url": "https://brechas.es/brecha/fnac-2026-12-28/"
+ },
+ {
+  "fecha": "2026-12-28",
+  "nombre": "Elestio",
+  "riesgo": "A",
+  "datos": "Contacto, facturación y claves",
+  "url": "https://brechas.es/brecha/elestio-2026-12-28/"
+ },
+ {
+  "fecha": "2026-12-28",
+  "nombre": "Alstom",
+  "riesgo": "A",
+  "datos": "NIF, contacto, IBAN y facturas",
+  "url": "https://brechas.es/brecha/alstom-2026-12-28/"
  },
  {
   "fecha": "2026-12-27",
@@ -180,6 +208,13 @@
   "riesgo": "A",
   "datos": "DNI o pasaporte y correo",
   "url": "https://brechas.es/brecha/heymondo-2026-12-23/"
+ },
+ {
+  "fecha": "2026-12-23",
+  "nombre": "Freshdesk",
+  "riesgo": "A",
+  "datos": "Credenciales y consultas",
+  "url": "https://brechas.es/brecha/freshdesk-2026-12-23/"
  },
  {
   "fecha": "2026-12-23",
@@ -754,6 +789,13 @@
   "riesgo": "M",
   "datos": "Nombre y email",
   "url": "https://brechas.es/brecha/ilovepdf-2026-12-14/"
+ },
+ {
+  "fecha": "2026-12-14",
+  "nombre": "Exoticca",
+  "riesgo": "M",
+  "datos": "Nombre y datos de la reserva",
+  "url": "https://brechas.es/brecha/exoticca-2026-12-14/"
  },
  {
   "fecha": "2026-12-14",
