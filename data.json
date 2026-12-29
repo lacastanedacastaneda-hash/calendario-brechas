@@ -1,6 +1,20 @@
 [
  {
   "fecha": "2026-12-29",
+  "nombre": "Wonderbox",
+  "riesgo": "M",
+  "datos": "Datos afectados sin confirmar",
+  "url": "https://brechas.es/brecha/wonderbox-2026-12-29/"
+ },
+ {
+  "fecha": "2026-12-29",
+  "nombre": "Rúa Abogados",
+  "riesgo": "A",
+  "datos": "DNI, contraseña y documentos",
+  "url": "https://brechas.es/brecha/ruaabogados-2026-12-29/"
+ },
+ {
+  "fecha": "2026-12-29",
   "nombre": "Omnia",
   "riesgo": "M",
   "datos": "Nombre, correo y conversaciones",
@@ -15,10 +29,31 @@
  },
  {
   "fecha": "2026-12-29",
+  "nombre": "Intelier Hotels & Suites",
+  "riesgo": "A",
+  "datos": "Documento de identidad y contacto",
+  "url": "https://brechas.es/brecha/intelier-2026-12-29/"
+ },
+ {
+  "fecha": "2026-12-29",
   "nombre": "Impress",
   "riesgo": "M",
   "datos": "Datos básicos de contacto",
   "url": "https://brechas.es/brecha/impress-2026-12-29/"
+ },
+ {
+  "fecha": "2026-12-29",
+  "nombre": "Colegio de Abogados de Valencia",
+  "riesgo": "A",
+  "datos": "Posibles certificados de antecedentes",
+  "url": "https://brechas.es/brecha/icav-2026-12-29/"
+ },
+ {
+  "fecha": "2026-12-29",
+  "nombre": "Colegio de la Abogacía de Madrid",
+  "riesgo": "A",
+  "datos": "Contacto y algunos NIF",
+  "url": "https://brechas.es/brecha/icam-2026-12-29/"
  },
  {
   "fecha": "2026-12-29",
@@ -29,10 +64,24 @@
  },
  {
   "fecha": "2026-12-29",
+  "nombre": "Energía Viva",
+  "riesgo": "A",
+  "datos": "NIF, cuenta bancaria y contraseña",
+  "url": "https://brechas.es/brecha/energiaviva-2026-12-29/"
+ },
+ {
+  "fecha": "2026-12-29",
   "nombre": "Amadeus",
   "riesgo": "M",
   "datos": "Reservas de hotel y contacto",
   "url": "https://brechas.es/brecha/amadeus-2026-12-29/"
+ },
+ {
+  "fecha": "2026-12-29",
+  "nombre": "Agencia Tributaria",
+  "riesgo": "A",
+  "datos": "Domicilio fiscal y nacimiento",
+  "url": "https://brechas.es/brecha/agenciatributaria-2026-12-29/"
  },
  {
   "fecha": "2026-12-28",
@@ -1328,6 +1377,13 @@
   "riesgo": "MA",
   "datos": "Información clínica",
   "url": "https://brechas.es/brecha/ses-2026-10-29/"
+ },
+ {
+  "fecha": "2026-10-29",
+  "nombre": "Sercotel",
+  "riesgo": "A",
+  "datos": "Documento, contacto y estancias",
+  "url": "https://brechas.es/brecha/sercotel-2026-10-29/"
  },
  {
   "fecha": "2026-10-27",
