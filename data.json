@@ -1,5 +1,40 @@
 [
  {
+  "fecha": "2026-12-29",
+  "nombre": "Omnia",
+  "riesgo": "M",
+  "datos": "Nombre, correo y conversaciones",
+  "url": "https://brechas.es/brecha/omnia-2026-12-29/"
+ },
+ {
+  "fecha": "2026-12-29",
+  "nombre": "Kiosko y Más",
+  "riesgo": "A",
+  "datos": "Contacto, dirección y NIF",
+  "url": "https://brechas.es/brecha/kioskoymas-2026-12-29/"
+ },
+ {
+  "fecha": "2026-12-29",
+  "nombre": "Impress",
+  "riesgo": "M",
+  "datos": "Datos básicos de contacto",
+  "url": "https://brechas.es/brecha/impress-2026-12-29/"
+ },
+ {
+  "fecha": "2026-12-29",
+  "nombre": "Famicordon (Ivida)",
+  "riesgo": "M",
+  "datos": "Identificación y contacto",
+  "url": "https://brechas.es/brecha/famicordon-2026-12-29/"
+ },
+ {
+  "fecha": "2026-12-29",
+  "nombre": "Amadeus",
+  "riesgo": "M",
+  "datos": "Reservas de hotel y contacto",
+  "url": "https://brechas.es/brecha/amadeus-2026-12-29/"
+ },
+ {
   "fecha": "2026-12-28",
   "nombre": "TDTprofesional",
   "riesgo": "A",
@@ -15,6 +50,13 @@
  },
  {
   "fecha": "2026-12-28",
+  "nombre": "FundingBox",
+  "riesgo": "A",
+  "datos": "Identificación fiscal, IBAN y contacto",
+  "url": "https://brechas.es/brecha/fundingbox-2026-12-28/"
+ },
+ {
+  "fecha": "2026-12-28",
   "nombre": "Fnac",
   "riesgo": "M",
   "datos": "Nombre, correo y número de socio",
@@ -26,6 +68,13 @@
   "riesgo": "A",
   "datos": "Contacto, facturación y claves",
   "url": "https://brechas.es/brecha/elestio-2026-12-28/"
+ },
+ {
+  "fecha": "2026-12-28",
+  "nombre": "Euskadiko Kirol Portuak",
+  "riesgo": "M",
+  "datos": "Datos afectados sin confirmar",
+  "url": "https://brechas.es/brecha/ekp-2026-12-28/"
  },
  {
   "fecha": "2026-12-28",
@@ -194,6 +243,13 @@
   "riesgo": "M",
   "datos": "Datos de identidad sin detallar",
   "url": "https://brechas.es/brecha/tropipay-2026-12-23/"
+ },
+ {
+  "fecha": "2026-12-23",
+  "nombre": "Ayuntamiento de Teruel",
+  "riesgo": "A",
+  "datos": "Contraseña y datos de contacto",
+  "url": "https://brechas.es/brecha/teruel-2026-12-23/"
  },
  {
   "fecha": "2026-12-23",
@@ -1260,6 +1316,13 @@
   "url": "https://brechas.es/brecha/pepper-2026-10-30/"
  },
  {
+  "fecha": "2026-10-30",
+  "nombre": "Amadeus",
+  "riesgo": "A",
+  "datos": "Reservas de avión y algún pasaporte",
+  "url": "https://brechas.es/brecha/amadeus-2026-10-30/"
+ },
+ {
   "fecha": "2026-10-29",
   "nombre": "Servicio Extremeño de Salud",
   "riesgo": "MA",
@@ -1555,6 +1618,13 @@
  },
  {
   "fecha": "2026-07-15",
+  "nombre": "Secureholiday",
+  "riesgo": "M",
+  "datos": "Contacto y datos de la reserva",
+  "url": "https://brechas.es/brecha/secureholiday-2026-07-15/"
+ },
+ {
+  "fecha": "2026-07-15",
   "nombre": "ECG Médica",
   "riesgo": "MA",
   "datos": "Informes médicos y DNI",
@@ -1755,6 +1825,13 @@
   "riesgo": "M",
   "datos": "Datos de 2019 sin detallar",
   "url": "https://brechas.es/brecha/umiles-2026-04-21/"
+ },
+ {
+  "fecha": "2026-04-16",
+  "nombre": "McGraw Hill",
+  "riesgo": "M",
+  "datos": "Correo y otros datos de contacto",
+  "url": "https://brechas.es/brecha/mcgrawhill-2026-04-16/"
  },
  {
   "fecha": "2026-04-16",
