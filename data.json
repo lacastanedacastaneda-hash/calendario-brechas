@@ -1,5 +1,19 @@
 [
  {
+  "fecha": "2026-12-30",
+  "nombre": "Metricool",
+  "riesgo": "A",
+  "datos": "NIF, contacto y pagos",
+  "url": "https://brechas.es/brecha/metricool-2026-12-30/"
+ },
+ {
+  "fecha": "2026-12-30",
+  "nombre": "Banco BiG",
+  "riesgo": "M",
+  "datos": "Datos afectados sin confirmar",
+  "url": "https://brechas.es/brecha/bancobig-2026-12-30/"
+ },
+ {
   "fecha": "2026-12-29",
   "nombre": "Wonderbox",
   "riesgo": "M",
@@ -68,6 +82,20 @@
   "riesgo": "A",
   "datos": "NIF, cuenta bancaria y contraseña",
   "url": "https://brechas.es/brecha/energiaviva-2026-12-29/"
+ },
+ {
+  "fecha": "2026-12-29",
+  "nombre": "Crédito y Caución",
+  "riesgo": "M",
+  "datos": "Datos afectados sin confirmar",
+  "url": "https://brechas.es/brecha/creditoycaucion-2026-12-29/"
+ },
+ {
+  "fecha": "2026-12-29",
+  "nombre": "Coral",
+  "riesgo": "A",
+  "datos": "DNI, dirección y donaciones",
+  "url": "https://brechas.es/brecha/coral-2026-12-29/"
  },
  {
   "fecha": "2026-12-29",
@@ -1433,6 +1461,13 @@
   "riesgo": "MA",
   "datos": "Informes médicos y DNI",
   "url": "https://brechas.es/brecha/tmb-2026-10-14/"
+ },
+ {
+  "fecha": "2026-10-11",
+  "nombre": "Avantio",
+  "riesgo": "M",
+  "datos": "Contacto y reservas",
+  "url": "https://brechas.es/brecha/avantio-2026-10-11/"
  },
  {
   "fecha": "2026-10-10",
