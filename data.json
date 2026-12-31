@@ -1,10 +1,80 @@
 [
  {
+  "fecha": "2026-12-31",
+  "nombre": "Villarreal CF",
+  "riesgo": "A",
+  "datos": "IBAN, PIN de abonado y contacto",
+  "url": "https://brechas.es/brecha/villarreal-2026-12-31/"
+ },
+ {
+  "fecha": "2026-12-31",
+  "nombre": "Microfusa",
+  "riesgo": "A",
+  "datos": "DNI, contacto e IBAN",
+  "url": "https://brechas.es/brecha/microfusa-2026-12-31/"
+ },
+ {
+  "fecha": "2026-12-31",
+  "nombre": "Bixoto",
+  "riesgo": "M",
+  "datos": "Contacto, compra y parte de la tarjeta",
+  "url": "https://brechas.es/brecha/bixoto-2026-12-31/"
+ },
+ {
+  "fecha": "2026-12-30",
+  "nombre": "Ayuntamiento de Valladolid",
+  "riesgo": "M",
+  "datos": "Datos de empleados municipales",
+  "url": "https://brechas.es/brecha/valladolid-2026-12-30/"
+ },
+ {
   "fecha": "2026-12-30",
   "nombre": "Timón Hotel",
   "riesgo": "M",
   "datos": "Datos afectados sin confirmar",
   "url": "https://brechas.es/brecha/timonhotel-2026-12-30/"
+ },
+ {
+  "fecha": "2026-12-30",
+  "nombre": "Real Federación Española de Fútbol",
+  "riesgo": "M",
+  "datos": "Datos afectados sin confirmar",
+  "url": "https://brechas.es/brecha/rfef-2026-12-30/"
+ },
+ {
+  "fecha": "2026-12-30",
+  "nombre": "Properstar",
+  "riesgo": "A",
+  "datos": "Contacto y contraseña cifrada",
+  "url": "https://brechas.es/brecha/properstar-2026-12-30/"
+ },
+ {
+  "fecha": "2026-12-30",
+  "nombre": "Platanomelón",
+  "riesgo": "M",
+  "datos": "Contacto y compras íntimas",
+  "url": "https://brechas.es/brecha/platanomelon-2026-12-30/"
+ },
+ {
+  "fecha": "2026-12-30",
+  "nombre": "Olin",
+  "riesgo": "A",
+  "datos": "NIF, IBAN y contacto",
+  "url": "https://brechas.es/brecha/olin-2026-12-30/"
+ },
+ {
+  "fecha": "2026-12-30",
+  "nombre": "Odeon Multicines",
+  "riesgo": "A",
+  "datos": "Contacto, compras y NIF de facturas",
+  "url": "https://brechas.es/brecha/odeonmulticines-2026-12-30/"
+ },
+ {
+  "fecha": "2026-12-30",
+  "nombre": "Milanuncios",
+  "riesgo": "M",
+  "datos": "Correo y dirección IP",
+  "url": "https://brechas.es/brecha/milanuncios-2026-12-30/"
  },
  {
   "fecha": "2026-12-30",
@@ -15,10 +85,66 @@
  },
  {
   "fecha": "2026-12-30",
+  "nombre": "Hotelinking",
+  "riesgo": "M",
+  "datos": "Datos afectados sin confirmar",
+  "url": "https://brechas.es/brecha/hotelinking-2026-12-30/"
+ },
+ {
+  "fecha": "2026-12-30",
+  "nombre": "Gameria",
+  "riesgo": "MA",
+  "datos": "Tarjeta, contraseña y contacto",
+  "url": "https://brechas.es/brecha/gameria-2026-12-30/"
+ },
+ {
+  "fecha": "2026-12-30",
+  "nombre": "Funko",
+  "riesgo": "M",
+  "datos": "Contacto, pedidos y mensajes",
+  "url": "https://brechas.es/brecha/funko-2026-12-30/"
+ },
+ {
+  "fecha": "2026-12-30",
+  "nombre": "Edelvives",
+  "riesgo": "A",
+  "datos": "Datos escolares y claves",
+  "url": "https://brechas.es/brecha/edelvives-2026-12-30/"
+ },
+ {
+  "fecha": "2026-12-30",
+  "nombre": "Ayuntamiento de Castelldans",
+  "riesgo": "M",
+  "datos": "Datos afectados sin confirmar",
+  "url": "https://brechas.es/brecha/castelldans-2026-12-30/"
+ },
+ {
+  "fecha": "2026-12-30",
   "nombre": "Banco BiG",
   "riesgo": "M",
   "datos": "Datos afectados sin confirmar",
   "url": "https://brechas.es/brecha/bancobig-2026-12-30/"
+ },
+ {
+  "fecha": "2026-12-30",
+  "nombre": "Appian",
+  "riesgo": "M",
+  "datos": "Contacto y perfil profesional",
+  "url": "https://brechas.es/brecha/appian-2026-12-30/"
+ },
+ {
+  "fecha": "2026-12-30",
+  "nombre": "Aire Networks",
+  "riesgo": "B",
+  "datos": "Correo electrónico",
+  "url": "https://brechas.es/brecha/airenetworks-2026-12-30/"
+ },
+ {
+  "fecha": "2026-12-30",
+  "nombre": "Abanca",
+  "riesgo": "M",
+  "datos": "Nombre, teléfono y correo",
+  "url": "https://brechas.es/brecha/abanca-2026-12-30/"
  },
  {
   "fecha": "2026-12-29",
@@ -229,6 +355,20 @@
   "riesgo": "M",
   "datos": "Nombre, correo y teléfono",
   "url": "https://brechas.es/brecha/checkinscan-2026-12-25/"
+ },
+ {
+  "fecha": "2026-12-25",
+  "nombre": "Atrápalo",
+  "riesgo": "M",
+  "datos": "Datos afectados sin confirmar",
+  "url": "https://brechas.es/brecha/atrapalo-2026-12-25/"
+ },
+ {
+  "fecha": "2026-12-25",
+  "nombre": "AMV",
+  "riesgo": "A",
+  "datos": "DNI, IBAN y claves del área de cliente",
+  "url": "https://brechas.es/brecha/amv-2026-12-25/"
  },
  {
   "fecha": "2026-12-24",
@@ -474,6 +614,13 @@
   "riesgo": "A",
   "datos": "DNI, domicilio y contacto",
   "url": "https://brechas.es/brecha/gofit-2026-12-22/"
+ },
+ {
+  "fecha": "2026-12-22",
+  "nombre": "Colegio de Farmacéuticos de la Región de Murcia",
+  "riesgo": "A",
+  "datos": "Número de DNI",
+  "url": "https://brechas.es/brecha/cofrm-2026-12-22/"
  },
  {
   "fecha": "2026-12-22",
@@ -922,6 +1069,13 @@
   "riesgo": "A",
   "datos": "Documento, contacto y reserva",
   "url": "https://brechas.es/brecha/alda-2026-12-15/"
+ },
+ {
+  "fecha": "2026-12-14",
+  "nombre": "Yunbit",
+  "riesgo": "M",
+  "datos": "Datos afectados sin confirmar",
+  "url": "https://brechas.es/brecha/yunbit-2026-12-14/"
  },
  {
   "fecha": "2026-12-14",
