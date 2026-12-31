@@ -8,10 +8,38 @@
  },
  {
   "fecha": "2026-12-31",
+  "nombre": "Synergym",
+  "riesgo": "A",
+  "datos": "DNI y contacto de socios",
+  "url": "https://brechas.es/brecha/synergym-2026-12-31/"
+ },
+ {
+  "fecha": "2026-12-31",
+  "nombre": "Skello",
+  "riesgo": "A",
+  "datos": "IBAN, Seguridad Social y claves",
+  "url": "https://brechas.es/brecha/skello-2026-12-31/"
+ },
+ {
+  "fecha": "2026-12-31",
   "nombre": "Microfusa",
   "riesgo": "A",
   "datos": "DNI, contacto e IBAN",
   "url": "https://brechas.es/brecha/microfusa-2026-12-31/"
+ },
+ {
+  "fecha": "2026-12-31",
+  "nombre": "Farmaciasdirect",
+  "riesgo": "A",
+  "datos": "NIF, dirección y contacto",
+  "url": "https://brechas.es/brecha/farmaciasdirect-2026-12-31/"
+ },
+ {
+  "fecha": "2026-12-31",
+  "nombre": "Desigual",
+  "riesgo": "M",
+  "datos": "Nombre, dirección y compras",
+  "url": "https://brechas.es/brecha/desigual-2026-12-31/"
  },
  {
   "fecha": "2026-12-31",
