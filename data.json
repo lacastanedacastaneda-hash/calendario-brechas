@@ -1,10 +1,52 @@
 [
  {
   "fecha": "2027-01-01",
+  "nombre": "ThingsBoard",
+  "riesgo": "A",
+  "datos": "Claves guardadas y posibles datos de cuenta",
+  "url": "https://brechas.es/brecha/thingsboard-2027-01-01/"
+ },
+ {
+  "fecha": "2027-01-01",
+  "nombre": "Sicnova",
+  "riesgo": "M",
+  "datos": "Posible acceso a nombre, dirección y correo",
+  "url": "https://brechas.es/brecha/sicnova-2027-01-01/"
+ },
+ {
+  "fecha": "2027-01-01",
+  "nombre": "QDivZero",
+  "riesgo": "M",
+  "datos": "Correo y datos de la cuenta",
+  "url": "https://brechas.es/brecha/qdivzero-2027-01-01/"
+ },
+ {
+  "fecha": "2027-01-01",
   "nombre": "Joyerías Sánchez",
   "riesgo": "A",
   "datos": "Contacto, pedidos y contraseña cifrada",
   "url": "https://brechas.es/brecha/joyeriassanchez-2027-01-01/"
+ },
+ {
+  "fecha": "2026-12-31",
+  "nombre": "Zapier",
+  "riesgo": "A",
+  "datos": "Correos y posibles claves de API",
+  "url": "https://brechas.es/brecha/zapier-2026-12-31/"
+ },
+ {
+  "fecha": "2026-12-31",
+  "nombre": "Vivaticket",
+  "riesgo": "M",
+  "datos": "Sin confirmar qué datos hay afectados",
+  "url": "https://brechas.es/brecha/vivaticket-2026-12-31/"
+ },
+ {
+  "fecha": "2026-12-31",
+  "nombre": "Ayuntamiento de Villena",
+  "riesgo": "A",
+  "datos": "Posible acceso a identidad, contacto y trámites",
+  "url": "https://brechas.es/brecha/villena-2026-12-31/"
  },
  {
   "fecha": "2026-12-31",
@@ -43,6 +85,13 @@
  },
  {
   "fecha": "2026-12-31",
+  "nombre": "Ayuntamiento de Paiporta",
+  "riesgo": "A",
+  "datos": "Posible robo de DNI, domicilio y denuncias",
+  "url": "https://brechas.es/brecha/paiporta-2026-12-31/"
+ },
+ {
+  "fecha": "2026-12-31",
   "nombre": "Microfusa",
   "riesgo": "A",
   "datos": "DNI, contacto e IBAN",
@@ -61,6 +110,13 @@
   "riesgo": "M",
   "datos": "Contacto e historial de compras",
   "url": "https://brechas.es/brecha/guess-2026-12-31/"
+ },
+ {
+  "fecha": "2026-12-31",
+  "nombre": "FIBES Sevilla",
+  "riesgo": "M",
+  "datos": "Ataque al proveedor de entradas",
+  "url": "https://brechas.es/brecha/fibes-2026-12-31/"
  },
  {
   "fecha": "2026-12-31",
@@ -187,6 +243,13 @@
   "riesgo": "M",
   "datos": "Datos afectados sin confirmar",
   "url": "https://brechas.es/brecha/castelldans-2026-12-30/"
+ },
+ {
+  "fecha": "2026-12-30",
+  "nombre": "Ayuntamiento de El Poble Nou de Benitatxell",
+  "riesgo": "A",
+  "datos": "Posible acceso a identidad, multas y denuncias",
+  "url": "https://brechas.es/brecha/benitatxell-2026-12-30/"
  },
  {
   "fecha": "2026-12-30",
@@ -474,6 +537,13 @@
   "riesgo": "A",
   "datos": "Código, archivos y claves",
   "url": "https://brechas.es/brecha/mistral-2026-12-24/"
+ },
+ {
+  "fecha": "2026-12-24",
+  "nombre": "Maisons du Monde",
+  "riesgo": "M",
+  "datos": "Datos de contacto, pedidos y vales",
+  "url": "https://brechas.es/brecha/maisonsdumonde-2026-12-24/"
  },
  {
   "fecha": "2026-12-24",
@@ -908,6 +978,13 @@
   "riesgo": "M",
   "datos": "Contacto, dirección y licencias",
   "url": "https://brechas.es/brecha/nativeinstruments-2026-12-18/"
+ },
+ {
+  "fecha": "2026-12-18",
+  "nombre": "M3 Global Research",
+  "riesgo": "MA",
+  "datos": "Posibles datos bancarios y de salud",
+  "url": "https://brechas.es/brecha/m3globalresearch-2026-12-18/"
  },
  {
   "fecha": "2026-12-18",
@@ -3085,6 +3162,13 @@
   "riesgo": "A",
   "datos": "DNI y datos de contacto",
   "url": "https://brechas.es/brecha/tendam-2024-10-08/"
+ },
+ {
+  "fecha": "2024-10-02",
+  "nombre": "Consell Comarcal del Baix Camp",
+  "riesgo": "B",
+  "datos": "Servicio parado, sin fuga de datos conocida",
+  "url": "https://brechas.es/brecha/baixcamp-2024-10-02/"
  },
  {
   "fecha": "2024-10-01",
