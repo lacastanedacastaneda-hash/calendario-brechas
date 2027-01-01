@@ -1,10 +1,24 @@
 [
  {
+  "fecha": "2027-01-01",
+  "nombre": "Joyerías Sánchez",
+  "riesgo": "A",
+  "datos": "Contacto, pedidos y contraseña cifrada",
+  "url": "https://brechas.es/brecha/joyeriassanchez-2027-01-01/"
+ },
+ {
   "fecha": "2026-12-31",
   "nombre": "Villarreal CF",
   "riesgo": "A",
   "datos": "IBAN, PIN de abonado y contacto",
   "url": "https://brechas.es/brecha/villarreal-2026-12-31/"
+ },
+ {
+  "fecha": "2026-12-31",
+  "nombre": "TIMP",
+  "riesgo": "M",
+  "datos": "Contacto y perfil de soporte",
+  "url": "https://brechas.es/brecha/timp-2026-12-31/"
  },
  {
   "fecha": "2026-12-31",
@@ -22,10 +36,31 @@
  },
  {
   "fecha": "2026-12-31",
+  "nombre": "Plaud",
+  "riesgo": "A",
+  "datos": "Grabaciones y transcripciones",
+  "url": "https://brechas.es/brecha/plaud-2026-12-31/"
+ },
+ {
+  "fecha": "2026-12-31",
   "nombre": "Microfusa",
   "riesgo": "A",
   "datos": "DNI, contacto e IBAN",
   "url": "https://brechas.es/brecha/microfusa-2026-12-31/"
+ },
+ {
+  "fecha": "2026-12-31",
+  "nombre": "Industrial Copera",
+  "riesgo": "M",
+  "datos": "Datos afectados sin confirmar",
+  "url": "https://brechas.es/brecha/industrialcopera-2026-12-31/"
+ },
+ {
+  "fecha": "2026-12-31",
+  "nombre": "GUESS",
+  "riesgo": "M",
+  "datos": "Contacto e historial de compras",
+  "url": "https://brechas.es/brecha/guess-2026-12-31/"
  },
  {
   "fecha": "2026-12-31",
@@ -47,6 +82,13 @@
   "riesgo": "M",
   "datos": "Contacto, compra y parte de la tarjeta",
   "url": "https://brechas.es/brecha/bixoto-2026-12-31/"
+ },
+ {
+  "fecha": "2026-12-30",
+  "nombre": "Zoho",
+  "riesgo": "A",
+  "datos": "Contacto, facturas y contratos",
+  "url": "https://brechas.es/brecha/zoho-2026-12-30/"
  },
  {
   "fecha": "2026-12-30",
@@ -859,6 +901,13 @@
   "riesgo": "M",
   "datos": "Email y tarjeta de fidelización",
   "url": "https://brechas.es/brecha/reciclaya-2026-12-18/"
+ },
+ {
+  "fecha": "2026-12-18",
+  "nombre": "Native Instruments",
+  "riesgo": "M",
+  "datos": "Contacto, dirección y licencias",
+  "url": "https://brechas.es/brecha/nativeinstruments-2026-12-18/"
  },
  {
   "fecha": "2026-12-18",
