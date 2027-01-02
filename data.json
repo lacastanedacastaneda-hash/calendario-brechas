@@ -22,10 +22,45 @@
  },
  {
   "fecha": "2027-01-01",
+  "nombre": "Mysterium VPN",
+  "riesgo": "M",
+  "datos": "Posibles correos y datos de cuenta",
+  "url": "https://brechas.es/brecha/mysterium-2027-01-01/"
+ },
+ {
+  "fecha": "2027-01-01",
+  "nombre": "Michelin",
+  "riesgo": "M",
+  "datos": "Sin confirmar si hay datos afectados",
+  "url": "https://brechas.es/brecha/michelin-2027-01-01/"
+ },
+ {
+  "fecha": "2027-01-01",
   "nombre": "Joyerías Sánchez",
   "riesgo": "A",
   "datos": "Contacto, pedidos y contraseña cifrada",
   "url": "https://brechas.es/brecha/joyeriassanchez-2027-01-01/"
+ },
+ {
+  "fecha": "2027-01-01",
+  "nombre": "Costa Serra",
+  "riesgo": "A",
+  "datos": "NIF, contacto y cuentas bancarias",
+  "url": "https://brechas.es/brecha/costaserra-2027-01-01/"
+ },
+ {
+  "fecha": "2027-01-01",
+  "nombre": "Centro Dramático Nacional",
+  "riesgo": "M",
+  "datos": "Incidente en la venta de entradas",
+  "url": "https://brechas.es/brecha/centrodramaticonacional-2027-01-01/"
+ },
+ {
+  "fecha": "2027-01-01",
+  "nombre": "Allianz",
+  "riesgo": "A",
+  "datos": "DNI y datos de pólizas",
+  "url": "https://brechas.es/brecha/allianz-2027-01-01/"
  },
  {
   "fecha": "2026-12-31",
@@ -138,6 +173,13 @@
   "riesgo": "M",
   "datos": "Contacto, compra y parte de la tarjeta",
   "url": "https://brechas.es/brecha/bixoto-2026-12-31/"
+ },
+ {
+  "fecha": "2026-12-31",
+  "nombre": "Alumbra Energía",
+  "riesgo": "M",
+  "datos": "Datos de clientes en un proveedor",
+  "url": "https://brechas.es/brecha/alumbra-2026-12-31/"
  },
  {
   "fecha": "2026-12-30",
